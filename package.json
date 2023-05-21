@@ -1,0 +1,24 @@
+{
+  "name": "ubud-little-sunshine",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "npx eleventy",
+    "start": "npx eleventy --serve",
+    "debug": "DEBUG=* npx eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ktutnik/ubud-little-sunshine.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ktutnik/ubud-little-sunshine/issues"
+  },
+  "homepage": "https://github.com/ktutnik/ubud-little-sunshine#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}
