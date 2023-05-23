@@ -23842,4 +23842,8 @@ textarea {
     }
 }
 
+.hero-link a {
+    color: inherit;
+}
+
 /*# sourceMappingURL=style.css.map */

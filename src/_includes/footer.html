@@ -14,13 +14,14 @@
                   data-width="6">
                   <div class="bt_bb_column_content">
                     <div class="bt_bb_column_content_inner">
+                      
                       <div
                         class="bt_bb_icon bt_bb_color_scheme_6 bt_bb_style_filled bt_bb_shape_circle bt_bb_size_normal bt_bb_align_inherit"
                         style="
                             --primary-color: #ffffff;
                             --secondary-color: var(--accent-color);
                           ">
-                        <a href="https://www.instagram.com/bold_themes/" target="_blank" data-ico-fontawesome=""
+                        <a href="{{ config.social.facebook }}" target="_blank" data-ico-fontawesome=""
                           class="bt_bb_icon_holder"></a>
                       </div>
                       <div
@@ -29,18 +30,20 @@
                             --primary-color: #ffffff;
                             --secondary-color: var(--accent-color);
                           ">
-                        <a href="https://www.facebook.com/boldthemes/" target="_blank" data-ico-fontawesome=""
+                        <a href="{{ config.social.instagram }}" target="_blank" data-ico-fontawesome=""
                           class="bt_bb_icon_holder"></a>
                       </div>
+                      {% if config.social.tiktok %}
                       <div
                         class="bt_bb_icon bt_bb_color_scheme_6 bt_bb_style_filled bt_bb_shape_circle bt_bb_size_normal bt_bb_align_inherit"
                         style="
                             --primary-color: #ffffff;
                             --secondary-color: var(--accent-color);
                           ">
-                        <a href="https://twitter.com/bold_themes" target="_blank" data-ico-fontawesome=""
+                        <a href="{{ config.social.tiktok }}" target="_blank" data-ico-fontawesome6brands=""
                           class="bt_bb_icon_holder"></a>
                       </div>
+                      {% endif %}
                       <div
                         class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_25 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
                         <div class="bt_bb_separator_v2_inner">
@@ -52,8 +55,7 @@
                       </div>
                       <div class="bt_bb_text" style="opacity: 0.8">
                         <p>
-                          *Please note that our weekend opening hours can
-                          be affected by scheduled Private Events.
+                         {{ config.about_us.content }}
                         </p>
                       </div>
                       <div
@@ -97,8 +99,9 @@
                                   class="bt_bb_separator_v2_inner_after"></span>
                               </div>
                             </div>
+                            {% for key, item in config.working_hours %}
                             <div class="bt_bb_text" style="opacity: 0.8; line-height: 1">
-                              <p>Tue – Fri: 9:30am – 6:00 pm</p>
+                              <p>{{ key }} : {{ item }}</p>
                             </div>
                             <div
                               class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
@@ -109,30 +112,8 @@
                                   class="bt_bb_separator_v2_inner_after"></span>
                               </div>
                             </div>
-                            <div class="bt_bb_text" style="opacity: 0.8; line-height: 1">
-                              <p>Weekend: 10:00am – 5:00 pm</p>
-                            </div>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
-                            <div class="bt_bb_text" style="opacity: 0.8; line-height: 1">
-                              <p>Monday: Closed</p>
-                            </div>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_hidden_md bt_bb_hidden_lg bt_bb_top_spacing_none bt_bb_bottom_spacing_medium bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
+                            {% endfor %}
+                            
                           </div>
                         </div>
                         <div
@@ -168,8 +149,7 @@
                                     --accent-color
                                   );
                                 ">
-                              <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>7110 3rd Ave, Brooklyn,
-                                  New York</span></span>
+                              <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>{{ config.location.address }}, {{ config.location.city }}</span></span>
                             </div>
                             <div
                               class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
@@ -190,8 +170,7 @@
                                     --accent-color
                                   );
                                 ">
-                              <span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>+2342 5446
-                                  67</span></span>
+                              <span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>{{ config.phone.number }}</span></span>
                             </div>
                             <div
                               class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
@@ -213,7 +192,7 @@
                                   );
                                 ">
                               <span data-ico-remixiconsbusiness=""
-                                class="bt_bb_icon_holder"><span>bambino@boldthemes.com</span></span>
+                                class="bt_bb_icon_holder"><span>{{ config.email }}</span></span>
                             </div>
                           </div>
                         </div>

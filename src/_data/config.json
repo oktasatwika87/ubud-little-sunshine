@@ -1,0 +1,29 @@
+{
+    "title": "<strong>Toddler Home School</strong> In Ubud",
+    "location": {
+        "address": "Jl. Sawah Indah No. 2",
+        "city": "Ubud - Bali",
+        "map": "https://goo.gl/maps/5qrTiCKztAvtorfn9"
+    },
+    "phone": {
+        "number": "082274843333",
+        "whatsapp": "https://wa.me/6282274843333"
+    },
+    "email": "info@ubudlittlesunshine.com",
+    "social": {
+        "facebook": "https://www.facebook.com/Ubudkidsclub",
+        "instagram": "https://www.instagram.com/ubudlittlesunshine",
+        "tiktok": ""
+    },
+    "about_us": {
+        "header": "Ubud Little Sunshine",
+        "content": "In today’s world most children would rather play video games than do physical activities. Our mission is to show children ways to enjoy themselves while they gain a love for physical play. This is taught to them without them even realizing it every time they come to Ubud Little Sunshine."
+    },
+    "working_hours": {
+        "Mon - Fri": "10 AM - 12 PM",
+        "Sat - Sun": "Closed"
+    },
+    "gallery": [
+        
+    ]
+}

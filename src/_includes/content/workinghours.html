@@ -83,56 +83,25 @@
                             class="bt_bb_working_hours"
                             style="max-width: 440px"
                           >
+                            {% for key, item in config.working_hours %}
                             <div class="bt_bb_working_hours_inner">
                               <div class="bt_bb_working_hours_inner_day">
                                 <div
                                   class="bt_bb_working_hours_inner_day_value"
                                 >
-                                  Mon - Thurs
+                                  {{ key }}
                                 </div>
                               </div>
                               <div class="bt_bb_working_hours_inner_time">
                                 <div
                                   class="bt_bb_working_hours_inner_time_value"
                                 >
-                                  9 AM - 5 PM
+                                  {{ item }}
                                 </div>
                               </div>
                             </div>
-                            <div
-                              class="bt_bb_working_hours_inner btCurrrentDay"
-                            >
-                              <div class="bt_bb_working_hours_inner_day">
-                                <div
-                                  class="bt_bb_working_hours_inner_day_value"
-                                >
-                                  Fri - Sun
-                                </div>
-                              </div>
-                              <div class="bt_bb_working_hours_inner_time">
-                                <div
-                                  class="bt_bb_working_hours_inner_time_value"
-                                >
-                                  9 AM - 6 PM
-                                </div>
-                              </div>
-                            </div>
-                            <div class="bt_bb_working_hours_inner">
-                              <div class="bt_bb_working_hours_inner_day">
-                                <div
-                                  class="bt_bb_working_hours_inner_day_value"
-                                >
-                                  Private Hire
-                                </div>
-                              </div>
-                              <div class="bt_bb_working_hours_inner_time">
-                                <div
-                                  class="bt_bb_working_hours_inner_time_value"
-                                >
-                                  6:30 PM - 9:30 PM
-                                </div>
-                              </div>
-                            </div>
+                            {% endfor %}
+                            
                           </div>
                           <div
                             class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_ bt_bb_bottom_spacing_normal bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal"
@@ -152,42 +121,7 @@
                               ></span>
                             </div>
                           </div>
-                          <div
-                            class="bt_bb_image bt_bb_shape_square bt_bb_target_self bt_bb_hover_style_rotate bt_bb_content_display_always bt_bb_content_align_middle bt_bb_align_inherit"
-                          >
-                            <a
-                              href="/contact/"
-                              target="_self"
-                              title="Book now"
-                              ><img
-                                width="150"
-                                height="140"
-                                src="/assets/images/text_02.webp"
-                                class="attachment-full size-full"
-                                alt="Book now"
-                                decoding="async"
-                                
-                                title="Book now"
-                            /></a>
-                          </div>
-                          <div
-                            class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_bottom_spacing_medium bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content"
-                          >
-                            <div class="bt_bb_separator_v2_inner">
-                              <span
-                                class="bt_bb_separator_v2_inner_before"
-                              ></span
-                              ><span
-                                class="bt_bb_separator_v2_inner_content"
-                                ><span
-                                  data-ico-="&amp;#x;"
-                                  class="bt_bb_icon_holder"
-                                ></span></span
-                              ><span
-                                class="bt_bb_separator_v2_inner_after"
-                              ></span>
-                            </div>
-                          </div>
+                          
                         </div>
                       </div>
                     </div>
