@@ -149,7 +149,9 @@
                                     --accent-color
                                   );
                                 ">
-                              <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>{{ config.location.address }}, {{ config.location.city }}</span></span>
+                                <a href="{{ config.location.map }}">
+                                  <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>{{ config.location.address }}, {{ config.location.city }}</span></span>
+                                </a>
                             </div>
                             <div
                               class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
@@ -170,7 +172,7 @@
                                     --accent-color
                                   );
                                 ">
-                              <span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>{{ config.phone.number }}</span></span>
+                                <a href="{{ config.phone.whatsapp }}"><span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>{{ config.phone.number }}</span></span></a>
                             </div>
                             <div
                               class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
@@ -191,8 +193,10 @@
                                     --accent-color
                                   );
                                 ">
-                              <span data-ico-remixiconsbusiness=""
-                                class="bt_bb_icon_holder"><span>{{ config.email }}</span></span>
+                                <a href="mailto:{{ config.email }}">
+                                  <span data-ico-remixiconsbusiness=""
+                                  class="bt_bb_icon_holder"><span>{{ config.email }}</span></span></a>
+                              
                             </div>
                           </div>
                         </div>
