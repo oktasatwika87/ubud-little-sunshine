@@ -316,7 +316,7 @@ input[type='submit'] {
     -webkit-box-shadow: 0 0 0 rgba(0,0,0,.2);
     box-shadow: 0 0 0 rgba(0,0,0,.2);
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btButtonWeight_default input[type='submit'] {
     font-weight: 600;
@@ -374,7 +374,7 @@ input[type='submit']:hover {
     -webkit-box-shadow: 0 5px 10px rgba(0,0,0,.2);
     box-shadow: 0 5px 10px rgba(0,0,0,.2);
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 
 /* Fancy select */
@@ -512,7 +512,7 @@ input[type='submit']:hover {
     position: absolute;
     left: 0;
     top: .875em;
-    background: #21ac94;
+    background: #006633;
     -webkit-transform: translateX(-100%);
     -moz-transform: translateX(-100%);
     -ms-transform: translateX(-100%);
@@ -638,7 +638,7 @@ textarea,
 input:not([type='checkbox']):not([type='radio']):not([type='submit']):focus,
 textarea:focus,
 .fancy-select .trigger.open {
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 textarea {
     resize: vertical;
@@ -717,11 +717,11 @@ a {
     transition: 300ms ease all;
     }
 .btContent a {
-    color: #21ac94;
+    color: #006633;
     }
 a:hover {
     text-decoration: none;
-    color: #21ac94;
+    color: #006633;
     }
 .btContent a:hover {
     color: inherit;
@@ -730,7 +730,7 @@ a:hover {
     color: inherit;
     }
 .btText a {
-    color: #21ac94;
+    color: #006633;
     }
 .btText a:hover {
     text-decoration: underline;
@@ -828,7 +828,8 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
+    font-weight: 700;
     }
 h1:after,
 h2:after,
@@ -851,14 +852,6 @@ h6 {
     padding: 0 0 .4em;
     line-height: 1.2;
     margin: 0;
-    }
-.btHeadingWeight_default h1,
-.btHeadingWeight_default h2,
-.btHeadingWeight_default h3,
-.btHeadingWeight_default h4,
-.btHeadingWeight_default h5,
-.btHeadingWeight_default h6 {
-    font-weight: normal;
     }
 .btHeadingWeight_normal h1,
 .btHeadingWeight_normal h2,
@@ -1002,7 +995,7 @@ h6 {
 /* Blockquotes*/
 blockquote {
     display: block;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     margin: 1em 0;
     font-size: 1.6em;
     line-height: 1.6;
@@ -1068,7 +1061,7 @@ blockquote:before {
     line-height: 1;
     display: block;
     padding-bottom: 1rem;
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_align_right blockquote:before {
     right: 0;
@@ -1528,7 +1521,7 @@ body.rtl {
     flex: 0 0 2em;
     height: 2em;
     border-radius: 50%;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-animation: bounceDelay 1.4s infinite ease-in-out;
     -moz-animation: bounceDelay 1.4s infinite ease-in-out;
     animation: bounceDelay 1.4s infinite ease-in-out;
@@ -1543,7 +1536,7 @@ body.rtl {
     -webkit-animation-delay: -.16s;
     -moz-animation-delay: -.16s;
     animation-delay: -.16s;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btLoaderCircle.btLoaderCircle_three {
     background-color: #ff5753;
@@ -1628,8 +1621,8 @@ body.error404 .btErrorPage .port .bt_bb_button {
     }
 body.error404 .btErrorPage .port .bt_bb_button a {
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     display: -ms-flexbox;
     display: -webkit-flex;
     display: flex;
@@ -1651,8 +1644,8 @@ body.error404 .btErrorPage .port .bt_bb_button a {
     transition: all 300ms ease;
     }
 body.error404 .btErrorPage .port .bt_bb_button:hover a {
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset,0 3px 10px rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 4em #21ac94 inset,0 3px 10px rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 4em #006633 inset,0 3px 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 4em #006633 inset,0 3px 10px rgb(0 0 0 / 20%);
     }
 body.error404.btAccentButtonDarkText .btErrorPage .port .bt_bb_button a {
     color: #282828 !important;
@@ -1789,8 +1782,8 @@ body.btBelowMenu .btPageHeadline .bt_bb_port {
     line-height: 1;
     border: none;
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     -webkit-transition: all 300ms ease;
     -moz-transition: all 300ms ease;
     transition: all 300ms ease;
@@ -1853,8 +1846,8 @@ body.btBelowMenu .btPageHeadline .bt_bb_port {
 .btNoSearchResults .bt_bb_port #searchform input[type='submit']:hover {
     border: none;
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
     -webkit-transform: translateY(0);
     -moz-transform: translateY(0);
     -ms-transform: translateY(0);
@@ -1883,8 +1876,8 @@ body.btBelowMenu .btPageHeadline .bt_bb_port {
     -ms-flex-line-pack: start;
     align-content: flex-start;
     text-decoration: none;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     color: #fff;
     background-color: transparent;
     -webkit-transition: all 300ms ease;
@@ -1896,8 +1889,8 @@ body.btBelowMenu .btPageHeadline .bt_bb_port {
     }
 .btNoSearchResults .bt_bb_port .bt_bb_button.bt_bb_style_filled a:hover {
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
     -webkit-transform: translateY(-2px);
     -moz-transform: translateY(-2px);
     -ms-transform: translateY(-2px);
@@ -2106,7 +2099,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
 
 /* Logo and triggers */
 .btTextLogo {
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     font-size: 2em;
     font-weight: 800;
     z-index: 6;
@@ -2349,7 +2342,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
 .btAccentDarkHeader .btHorizontalMenuTrigger:hover .bt_bb_icon:after,
 .btLightDarkHeader .btHorizontalMenuTrigger:hover .bt_bb_icon:after,
 .btHasAltLogo.btStickyHeaderActive .btHorizontalMenuTrigger:hover .bt_bb_icon:after {
-    border-top-color: #21ac94;
+    border-top-color: #006633;
     }
 .btLightAccentHeader .btHorizontalMenuTrigger:hover .bt_bb_icon:before,
 .btLightAccentHeader .btHorizontalMenuTrigger:hover .bt_bb_icon:after {
@@ -2392,7 +2385,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
 .btAccentDarkHeader .btHorizontalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before,
 .btLightDarkHeader .btHorizontalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before,
 .btHasAltLogo.btStickyHeaderActive .btHorizontalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before {
-    border-top-color: #21ac94;
+    border-top-color: #006633;
     }
 .btLightAccentHeader .btHorizontalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before {
     border-top-color: #282828;
@@ -2409,7 +2402,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
     height: 2px;
     z-index: 5;
     pointer-events: none;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-transition: 300ms ease all;
     -moz-transition: 300ms ease all;
     transition: 300ms ease all;
@@ -2428,7 +2421,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
     }
 .btMenuHorizontal .menuPort nav > ul > li li.current-menu-ancestor > a,
 .btMenuHorizontal .menuPort nav > ul > li li.current-menu-item > a {
-    color: #21ac94;
+    color: #006633;
     }
 .btMenuHorizontal .menuPort nav > ul > li.current-menu-ancestor > a:after,
 .btMenuHorizontal .menuPort nav > ul > li.current-menu-item > a:after,
@@ -2460,7 +2453,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
     border-radius: 50%;
     z-index: 5;
     pointer-events: none;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-transition: 300ms ease all;
     -moz-transition: 300ms ease all;
     transition: 300ms ease all;
@@ -2520,7 +2513,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
     line-height: inherit;
     float: right;
     vertical-align: middle;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .rtl.btMenuHorizontal .menuPort nav > ul > li:not(.btMenuWideDropdown) > ul > li.menu-item-has-children > a:before {
     float: left;
@@ -2542,7 +2535,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
     color: #282828 !important;
     }
 .btMenuHorizontal .menuPort ul ul li a:hover {
-    color: #21ac94 !important;
+    color: #006633 !important;
     }
 .btMenuHorizontal .menuPort ul ul li .subToggler {
     color: #282828;
@@ -2955,7 +2948,7 @@ html:not(.touch) body.btMenuHorizontal .menuPort > nav > ul > li.btMenuWideDropd
     z-index: 5;
     pointer-events: none;
     border-radius: 20px;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 html:not(.touch) body.btMenuHorizontal .menuPort > nav > ul > li.btMenuWideDropdown > ul > li > ul > li > ul:before {
     display: none;
@@ -3000,7 +2993,7 @@ html:not(.touch) body.btMenuCenter.btMenuHorizontal .menuPort > nav.leftNav > ul
     width: 280%;
     }
 html:not(.touch) body.btMenuHorizontal .mainHeader li.btMenuWideDropdown.btMenuWideDropdownCols-0 > ul > li {
-    width: INF% !important;
+    width: 100% !important;
     }
 html:not(.touch) body.btMenuHorizontal .mainHeader li.btMenuWideDropdown.btMenuWideDropdownCols-1 > ul > li {
     width: 100% !important;
@@ -3134,7 +3127,7 @@ html.touch body.btMenuHorizontal .menuPort > nav > ul > li.btMenuWideDropdown > 
     align-items: center;
     }
 .btMenuHorizontal .topBar .topBarPort .topTools .btIconWidget.btAccentIconWidget.btWidgetWithText .btIconWidgetTitle {
-    color: #21ac94;
+    color: #006633;
     }
 .btMenuHorizontal .topBar .topBarPort:after,
 .btMenuHorizontal .topBar .topBarPort:before {
@@ -3347,7 +3340,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
 .btAccentLightHeader .btBelowLogoArea,
 .btAccentLightHeader .topBar {
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btAccentLightHeader .btBelowLogoArea a:hover,
 .btAccentLightHeader .topBar a:hover {
@@ -3384,7 +3377,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     }
 .btAlternateLightHeader .btBelowLogoArea a:hover,
 .btAlternateLightHeader .topBar a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btAlternateLightHeader .btBelowLogoArea .btAccentIconWidget.btIconWidget .btIconWidgetIcon,
 .btAlternateLightHeader .btBelowLogoArea .btAccentIconWidget.btIconWidget.btWidgetWithText .btIconWidgetContent .btIconWidgetText,
@@ -3392,7 +3385,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
 .btAlternateLightHeader .topBar .btAccentIconWidget.btIconWidget .btIconWidgetIcon,
 .btAlternateLightHeader .topBar .btAccentIconWidget.btIconWidget.btWidgetWithText .btIconWidgetContent .btIconWidgetText,
 .btAlternateLightHeader .topBar a.btIconWidget:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btAlternateLightHeader .btBelowLogoArea .topBarPort .topTools .btIconWidget.btAccentIconWidget.btWidgetWithText .btIconWidgetTitle,
 .btAlternateLightHeader .topBar .topBarPort .topTools .btIconWidget.btAccentIconWidget.btWidgetWithText .btIconWidgetTitle {
@@ -3416,7 +3409,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     }
 .btAccentDarkHeader .btBelowLogoArea,
 .btAccentDarkHeader .topBar {
-    background-color: #21ac94;
+    background-color: #006633;
     color: #fff;
     }
 .btAccentDarkHeader .btBelowLogoArea a:hover,
@@ -3439,7 +3432,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     color: #ffb129;
     }
 .btAccentDarkHeader .topBarInMenu .btIconWidget.btAccentIconWidget .btIconWidgetContent .btIconWidgetText {
-    color: #21ac94;
+    color: #006633;
     }
 .btAccentDarkHeader.btMenuHorizontal.btMenuBelowLogo .menuPort nav > ul > li > a:after {
     background: #ffb129;
@@ -3478,14 +3471,14 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     }
 .btLightAccentHeader .btLogoArea,
 .btLightAccentHeader .btVerticalHeaderTop {
-    background-color: #21ac94;
+    background-color: #006633;
     color: #fff;
     }
 .btLightAccentHeader.btMenuHorizontal .menuPort nav > ul > li > a:after {
     background: #ffb129;
     }
 .btLightAccentHeader.btMenuHorizontal.btMenuBelowLogo .menuPort nav > ul > li > a:after {
-    background: #21ac94;
+    background: #006633;
     }
 .btLightAccentHeader .btBelowLogoArea,
 .btLightAccentHeader .topBar {
@@ -3494,7 +3487,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     }
 .btLightAccentHeader .btBelowLogoArea a:hover,
 .btLightAccentHeader .topBar a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btLightAccentHeader .topBarInMenu .btIconWidget .btIconWidgetContent .btIconWidgetText {
     color: #ffb129;
@@ -3507,13 +3500,13 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
 .btLightAccentHeader.btMenuHorizontal.btMenuBelowLogo .topBarInMenu .btAccentIconWidget.btIconWidget .btIconWidgetIcon,
 .btLightAccentHeader.btMenuHorizontal.btMenuBelowLogo .topBarInMenu .btAccentIconWidget.btIconWidget.btWidgetWithText .btIconWidgetContent .btIconWidgetText,
 .btLightAccentHeader.btMenuHorizontal.btMenuBelowLogo .topBarInMenu a.btIconWidget:not(.btCartWidget):hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btLightAccentHeader.btMenuHorizontal.btBelowMenu .mainHeader {
     background-color: transparent;
     }
 .btLightAccentHeader.btMenuHorizontal.btBelowMenu .mainHeader .btLogoArea {
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btLightAccentHeader .topBarInLogoArea a:hover {
     color: #ffb129;
@@ -3803,7 +3796,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
 .btAccentDarkHeader .btVerticalMenuTrigger:hover .bt_bb_icon:after,
 .btLightDarkHeader .btVerticalMenuTrigger:hover .bt_bb_icon:after,
 .btHasAltLogo.btStickyHeaderActive .btVerticalMenuTrigger:hover .bt_bb_icon:after {
-    border-top-color: #21ac94;
+    border-top-color: #006633;
     }
 .btLightAccentHeader .btVerticalMenuTrigger:hover .bt_bb_icon:before,
 .btLightAccentHeader .btVerticalMenuTrigger:hover .bt_bb_icon:after {
@@ -3846,7 +3839,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
 .btAccentDarkHeader .btVerticalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before,
 .btLightDarkHeader .btVerticalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before,
 .btHasAltLogo.btStickyHeaderActive .btVerticalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before {
-    border-top-color: #21ac94;
+    border-top-color: #006633;
     }
 .btLightAccentHeader .btVerticalMenuTrigger:hover .bt_bb_icon .bt_bb_icon_holder:before {
     border-top-color: #282828;
@@ -3993,7 +3986,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     font-family: FontAwesome;
     }
 .btMenuVertical .mainHeader .btCloseVertical:hover:before {
-    color: #21ac94;
+    color: #006633;
     }
 .btMenuVertical .mainHeader .menuPort {
     display: -ms-flexbox;
@@ -4231,7 +4224,7 @@ body.btBelowMenu.btMenuHorizontal.btLightDarkHeader .mainHeader.gutter {
     float: left;
     }
 .btMenuHorizontal .topBarInLogoArea .topBarInLogoAreaCell {
-    border: 0 solid #21ac94;
+    border: 0 solid #006633;
     }
 
 /* iScroll */
@@ -4440,7 +4433,7 @@ html[data-useragent*='MSIE 10.0'] body.btMenuHorizontal .menuPort ul > li.on > u
 .btDarkSkin .btSiteFooterCopyMenu .port:before,
 .btLightSkin .btDarkSkin .btSiteFooterCopyMenu .port:before,
 .btDarkSkin.btLightSkin .btDarkSkin .btSiteFooterCopyMenu .port:before {
-    background-color: #21ac94;
+    background-color: #006633;
     }
 @media (max-width: 992px) {
 .btSiteFooter .port div .btFooterCopy,
@@ -4491,7 +4484,7 @@ html[data-useragent*='MSIE 10.0'] body.btMenuHorizontal .menuPort ul > li.on > u
 
 /* Title */
 .btContent .btArticleHeadline .bt_bb_headline a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 
 /* Single Article */
@@ -4639,8 +4632,8 @@ body.btNoSidebar .btPostListStandard.btPostSingleItemStandard:not(:last-child) .
     align-content: flex-start;
     text-decoration: none;
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     -webkit-transition: all 300ms ease;
     -moz-transition: all 300ms ease;
     transition: all 300ms ease;
@@ -4650,8 +4643,8 @@ body.btNoSidebar .btPostListStandard.btPostSingleItemStandard:not(:last-child) .
     }
 .btPostSingleItemStandard .btArticleShareEtc .btReadMoreColumn .bt_bb_button:hover a {
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
     -webkit-transform: translateY(-2px);
     -moz-transform: translateY(-2px);
     -ms-transform: translateY(-2px);
@@ -4790,7 +4783,7 @@ body.single .btPostSingleItemStandard .btArticleShareEtc > .btShareColumn:first-
     color: inherit;
     }
 .btAboutAuthor .aaTxt a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btAboutAuthor .aaTxt p {
     max-width: 780px;
@@ -4879,7 +4872,7 @@ body.single .btPostSingleItemStandard .btArticleShareEtc > .btShareColumn:first-
     left: 0;
     bottom: 0;
     right: 0;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btMediaBox.btQuote[style*="background-image"]:before,
 .btMediaBox.btLink[style*="background-image"]:before {
@@ -5165,7 +5158,7 @@ body.btNoSidebar.single .btPostSingleItemColumns:last-of-type {
     content: "\e91b";
     font-family: RemixIconsBusiness;
     margin: 0 .5em;
-    color: #21ac94;
+    color: #006633;
     }
 .rtl .sticky.btArticleListItem .btArticleHeadline h1 .bt_bb_headline_content span a:after,
 .rtl .sticky.btArticleListItem .btArticleHeadline h2 .bt_bb_headline_content span a:after,
@@ -5341,7 +5334,7 @@ article .post-password-form {
     cursor: pointer;
     padding: 1.25em 2em !important;
     color: #fff;
-    background: #21ac94;
+    background: #006633;
     }
 .btButtonWeight_default .post-password-form p:nth-child(2) input[type="submit"] {
     font-weight: 600;
@@ -5437,7 +5430,7 @@ article .post-password-form {
     color: inherit;
     }
 .btPagination .paging a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btPagination .paging p {
     margin: 0;
@@ -5473,8 +5466,8 @@ article .post-password-form {
     border-radius: 50px;
     }
 .btPagination .paging a:hover:after {
-    border-color: #21ac94;
-    color: #21ac94;
+    border-color: #006633;
+    color: #006633;
     }
 .btPagination .paging .pagePrev a:after {
     content: "\e92b";
@@ -5575,7 +5568,7 @@ body.btNoSidebar .btPrevNextNav {
 .btPrevNextNav .btPrevNext .btPrevNextItem .btPrevNextDir {
     font-size: .8rem;
     font-family: "Poppins",Arial,Helvetica,sans-serif;
-    color: #21ac94;
+    color: #006633;
     text-transform: uppercase;
     }
 .btSupertitleWeight_default .btPrevNextNav .btPrevNext .btPrevNextItem .btPrevNextDir {
@@ -5627,7 +5620,7 @@ body.btNoSidebar .btPrevNextNav {
     font-weight: 900;
     }
 .btPrevNextNav .btPrevNext .btPrevNextItem .btPrevNextTitle {
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     font-size: 1.2rem;
     -webkit-transition: color 200ms ease;
     -moz-transition: color 200ms ease;
@@ -5690,7 +5683,7 @@ body.btNoSidebar .btPrevNextNav {
     font-weight: 900;
     }
 .btPrevNextNav .btPrevNext:hover .btPrevNextTitle {
-    color: #21ac94;
+    color: #006633;
     }
 .btPrevNextNav .btPrevNext.btNext {
     -webkit-flex-direction: row-reverse;
@@ -5813,12 +5806,12 @@ body.btNoSidebar .btPrevNextNav {
     }
 .btLinkPages ul a.post-page-numbers:hover {
     color: #fff;
-    background: #21ac94;
+    background: #006633;
     }
 .btLinkPages ul span.post-page-numbers {
     pointer-events: none;
     color: #fff;
-    background: #21ac94;
+    background: #006633;
     }
 .btSoftRoundedButtons .btLinkPages ul span.post-page-numbers {
     border-radius: 5px;
@@ -5849,10 +5842,10 @@ body.btNoSidebar .btPrevNextNav {
     color: #282828 !important;
     }
 .btArticleCategories a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btAccentButtonDarkText .btArticleCategories a:hover {
-    color: #21ac94 !important;
+    color: #006633 !important;
     }
 .btArticleCategories a:not(:first-child):before {
     content: "";
@@ -5864,7 +5857,7 @@ body.btNoSidebar .btPrevNextNav {
     border-radius: 50%;
     line-height: inherit;
     vertical-align: middle;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btArticleDate:not(:last-child):after,
 .btArticleAuthor:not(:last-child):after,
@@ -5940,7 +5933,7 @@ body.btNoSidebar .btPrevNextNav {
     color: #fff;
     }
 .btArticleAuthor a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btLightSkin .btArticleComments,
 .btDarkSkin .btLightSkin .btArticleComments,
@@ -5953,7 +5946,7 @@ body.btNoSidebar .btPrevNextNav {
     color: #fff;
     }
 .btArticleComments:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btArticleComments:before {
     content: "\e901";
@@ -6107,7 +6100,7 @@ body.btNoSidebar .bt-comments-box .comment-respond .comment-form {
     max-width: 600px;
     }
 .bt-comments-box .comment-respond .comment-form .logged-in-as a {
-    color: #21ac94;
+    color: #006633;
     }
 .bt-comments-box .comment-respond .comment-form .logged-in-as a:hover {
     color: inherit;
@@ -6193,7 +6186,7 @@ body.btNoSidebar .bt-comments-box .comment-respond .comment-form {
     margin-bottom: 0;
     }
 .bt-comments-box ul.comments li > article .commentTxt .comment a {
-    color: #21ac94;
+    color: #006633;
     }
 .bt-comments-box ul.comments li > article .commentTxt .comment a:hover {
     color: inherit;
@@ -6452,7 +6445,7 @@ body.btNoSidebar .bt-comments-box .comment-respond .comment-form {
 .bt-comments-box .vcard h6.author a:hover,
 .bt-comments-box .vcard h7.author a:hover,
 .bt-comments-box .vcard h8.author a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .bt-comments-box .vcard .posted {
     font-size: .86666666em;
@@ -6604,13 +6597,13 @@ body.page .boldSection.bt-comments {
     margin-top: 2em;
     }
 .comment-awaiting-moderation {
-    color: #21ac94;
+    color: #006633;
     }
 a#cancel-comment-reply-link {
     font-family: "Poppins",Arial,Helvetica,sans-serif;
     display: inline-block;
     margin: 0 0 0 2em;
-    color: #21ac94;
+    color: #006633;
     }
 .btButtonWeight_default a#cancel-comment-reply-link {
     font-weight: 600;
@@ -6672,8 +6665,8 @@ a#cancel-comment-reply-link:hover {
     margin-top: .5em;
     border: none;
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     -webkit-transition: all 300ms ease;
     -moz-transition: all 300ms ease;
     transition: all 300ms ease;
@@ -6749,8 +6742,8 @@ a#cancel-comment-reply-link:hover {
     }
 .btCommentSubmit:hover {
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 4em #21ac94 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 4em #006633 inset,0 5px 0 0 rgb(24 24 24 / 15%) inset,0 3px 10px rgb(0 0 0 / 20%);
     -webkit-transform: translateY(-2px);
     -moz-transform: translateY(-2px);
     -ms-transform: translateY(-2px);
@@ -6911,7 +6904,7 @@ a#cancel-comment-reply-link:hover {
 .sidebar .widget_bt_bb_recent_posts ul li a:hover,
 .btSidebar .widget_bt_bb_recent_posts ul li a:hover,
 .btSiteFooterWidgets .widget_bt_bb_recent_posts ul li a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .widget_block .wp-block-group .wp-block-group__inner-container > h2 {
     font-size: 1.8em;
@@ -6942,7 +6935,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     clear: both;
     width: 1.5em;
     display: block;
-    border-bottom: 2px solid #21ac94;
+    border-bottom: 2px solid #006633;
     margin: .8em 0 0;
     }
 .btBox label,
@@ -7045,7 +7038,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .btBox ul li.current-menu-item > a,
 .btCustomMenu ul li.current-menu-item > a,
 .btTopBox ul li.current-menu-item > a {
-    color: #21ac94;
+    color: #006633;
     }
 .btBox ul li:after,
 .btCustomMenu ul li:after,
@@ -7250,7 +7243,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .btBox .btImageTextWidget .btImageTextWidgetText .bt_bb_headline_content span a:hover,
 .btCustomMenu .btImageTextWidget .btImageTextWidgetText .bt_bb_headline_content span a:hover,
 .btTopBox .btImageTextWidget .btImageTextWidgetText .bt_bb_headline_content span a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btBox p.posted,
 .btBox .quantity,
@@ -7397,7 +7390,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .btCustomMenu.widget_bt_bb_recent_posts .btImageTextWidgetText .bt_bb_size_small.bt_bb_headline .bt_bb_headline_superheadline,
 .btTopBox.widget_bt_bb_recent_posts .btImageTextWidgetText .bt_bb_size_small.bt_bb_headline .bt_bb_headline_superheadline {
     font-size: .8667rem;
-    color: #21ac94;
+    color: #006633;
     letter-spacing: 1px;
     margin-bottom: .25em;
     }
@@ -7427,10 +7420,10 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     border-collapse: collapse;
     }
 .widget_calendar table caption {
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     padding: 5px;
     color: #fff;
-    background: #21ac94;
+    background: #006633;
     }
 .btHeadingWeight_default .widget_calendar table caption {
     font-weight: normal;
@@ -7504,7 +7497,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     background: #fff;
     }
 .widget_calendar table tbody tr td#today {
-    color: #21ac94;
+    color: #006633;
     }
 .widget_calendar table tbody td {
     text-align: center;
@@ -7580,7 +7573,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .widget_rss li a.rsswidget {
     font-size: 1.2rem;
     line-height: 1.2;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .btHeadingWeight_default .widget_rss li a.rsswidget {
     font-weight: normal;
@@ -7818,7 +7811,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     display: block;
     float: left;
     text-align: center;
-    background: #21ac94;
+    background: #006633;
     color: #fff;
     }
 .btHardRoundedButtons .widget_shopping_cart .buttons .button {
@@ -7881,7 +7874,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     width: 1em;
     vertical-align: middle;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btHardRoundedButtons .widget_shopping_cart .widget_shopping_cart_content .mini_cart_item .ppRemove a.remove {
     border-radius: 50px;
@@ -7946,7 +7939,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     padding-right: .5em;
     width: 2em;
     height: 2.5em;
-    color: #21ac94;
+    color: #006633;
     }
 .btAccentDarkHeader .menuPort .widget_shopping_cart .widget_shopping_cart_content .btCartWidgetIcon .bt_bb_icon .bt_bb_icon_holder:before,
 .btAccentDarkHeader .topTools .widget_shopping_cart .widget_shopping_cart_content .btCartWidgetIcon .bt_bb_icon .bt_bb_icon_holder:before,
@@ -7997,7 +7990,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     width: 1.5em;
     border-radius: 50px;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .btTransparentLightHeader .menuPort .widget_shopping_cart .widget_shopping_cart_content .btCartWidgetIcon span.cart-contents,
 .btTransparentLightHeader .topTools .widget_shopping_cart .widget_shopping_cart_content .btCartWidgetIcon span.cart-contents,
@@ -8089,7 +8082,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     display: block;
     text-align: center;
     margin-bottom: 1em;
-    background-color: #21ac94;
+    background-color: #006633;
     color: #fff;
     border-radius: 5px;
     cursor: pointer;
@@ -8155,7 +8148,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 /* Product widgets */
 .widget_recent_reviews {
     font-size: 1em;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     line-height: 1.4;
     }
 .btHeadingWeight_default .widget_recent_reviews {
@@ -8292,7 +8285,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     z-index: 2;
     width: 1em;
     height: 1em;
-    background-color: #21ac94;
+    background-color: #006633;
     border-radius: 1em;
     cursor: ew-resize;
     outline: 0;
@@ -8455,7 +8448,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .widget_block .tagcloud a:before {
     content: "\e94b";
     font-family: RemixIconsFinance;
-    color: #21ac94;
+    color: #006633;
     padding-right: .5em;
     }
 .rtl .btBox .tagcloud a:before,
@@ -8468,7 +8461,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .btBox .tagcloud a:hover,
 .btTags ul a:hover,
 .widget_block .tagcloud a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btTags ul {
     list-style: none;
@@ -8575,7 +8568,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     }
 .topTools a.btIconWidget:hover,
 .topBarInMenu a.btIconWidget:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btAccentDarkHeader .topTools a.btIconWidget:hover,
 .btAccentDarkHeader .topBarInMenu a.btIconWidget:hover {
@@ -8731,7 +8724,7 @@ footer .btIconWidget.btCartWidget,
     float: left;
     }
 .btAccentIconWidget.btIconWidget .btIconWidgetIcon {
-    color: #21ac94;
+    color: #006633;
     }
 .btAccentDarkHeader .btAccentIconWidget.btIconWidget .btIconWidgetIcon {
     color: #fff;
@@ -8743,7 +8736,7 @@ footer .btIconWidget.btCartWidget,
     color: #ffb129;
     }
 a.btAccentIconWidget.btIconWidget:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .btAccentDarkHeader a.btAccentIconWidget.btIconWidget:hover {
     color: #fff;
@@ -8756,13 +8749,13 @@ a.btAccentIconWidget.btIconWidget:hover {
     }
 .btIconWidget.bt_bb_icon.bt_bb_style_filled.bt_bb_shape_circle.btAccentIconWidget .btIconWidgetIcon .bt_bb_icon_holder:before {
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     }
 .btIconWidget.bt_bb_icon.bt_bb_style_filled.bt_bb_shape_circle.btAccentIconWidget:hover .btIconWidgetIcon .bt_bb_icon_holder:before {
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset,0 3px 10px rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 4em #21ac94 inset,0 3px 10px rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 4em #006633 inset,0 3px 10px rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 4em #006633 inset,0 3px 10px rgb(0 0 0 / 20%);
     }
 .btIconWidget.bt_bb_icon.bt_bb_style_filled.bt_bb_shape_circle .btIconWidgetIcon .bt_bb_icon_holder:before {
     color: #fff;
@@ -8776,9 +8769,9 @@ a.btAccentIconWidget.btIconWidget:hover {
     }
 .btIconWidget.bt_bb_icon.bt_bb_style_gradient_filled.bt_bb_shape_circle.btAccentIconWidget .btIconWidgetIcon .bt_bb_icon_holder:before {
     color: #fff;
-    background: -webkit-linear-gradient(315deg,#21ac94 0%,#ff5753 100%) !important;
-    background: -moz-linear-gradient(315deg,#21ac94 0%,#ff5753 100%) !important;
-    background: linear-gradient(135deg,#21ac94 0%,#ff5753 100%) !important;
+    background: -webkit-linear-gradient(315deg,#006633 0%,#ff5753 100%) !important;
+    background: -moz-linear-gradient(315deg,#006633 0%,#ff5753 100%) !important;
+    background: linear-gradient(135deg,#006633 0%,#ff5753 100%) !important;
     }
 .btIconWidget.bt_bb_icon.bt_bb_style_gradient_filled.bt_bb_shape_circle.btAccentIconWidget:hover .btIconWidgetIcon .bt_bb_icon_holder:before {
     -webkit-transform: translateY(-2px);
@@ -8989,7 +8982,7 @@ a.btAccentIconWidget.btIconWidget:hover {
 .btSidebar .widget_search button,
 .widget_block.widget_search .wp-block-search__inside-wrapper button {
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-transition: all 300ms ease;
     -moz-transition: all 300ms ease;
     transition: all 300ms ease;
@@ -9171,7 +9164,7 @@ a.btAccentIconWidget.btIconWidget:hover {
     transition: none;
     }
 .btSearchInner.btFromTopBox .btSearchInnerClose .bt_bb_icon a.bt_bb_icon_holder {
-    color: #21ac94;
+    color: #006633;
     -webkit-transition: 300ms ease all;
     -moz-transition: 300ms ease all;
     transition: 300ms ease all;
@@ -9275,7 +9268,7 @@ a.btAccentIconWidget.btIconWidget:hover {
     color: rgba(255,255,255,.5);
     }
 .btSearchInner.btFromTopBox button:hover:before {
-    color: #21ac94;
+    color: #006633;
     -webkit-transition: color 300ms ease;
     -moz-transition: color 300ms ease;
     transition: color 300ms ease;
@@ -10264,7 +10257,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     border: 2px solid #fff;
     }
 .bt_bb_column.bt_bb_border_accent .bt_bb_column_content {
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 @media (max-width: 992px) {
 .bt_bb_column.bt_bb_shape_drop-rounded .bt_bb_column_content {
@@ -10338,7 +10331,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     border: 2px solid #fff;
     }
 .bt_bb_column_inner.bt_bb_border_accent .bt_bb_column_inner_content {
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 
 /* Columns & Inner Columns */
@@ -10954,7 +10947,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_headline h4 strong,
 .bt_bb_headline h5 strong,
 .bt_bb_headline h6 strong {
-    color: #21ac94;
+    color: #006633;
     font-weight: inherit;
     }
 .bt_bb_headline h1 em,
@@ -11061,7 +11054,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_dash_bottom.bt_bb_size_extrasmall.bt_bb_headline h6 .bt_bb_headline_content:before,
 .bt_bb_dash_bottom.bt_bb_size_extrasmall.bt_bb_headline h6 .bt_bb_headline_content:after {
     border-width: 1px 0 0;
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .bt_bb_size_small.bt_bb_headline h1,
 .bt_bb_size_small.bt_bb_headline h2,
@@ -11257,7 +11250,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_size_extrahuge.bt_bb_headline h4,
 .bt_bb_size_extrahuge.bt_bb_headline h5,
 .bt_bb_size_extrahuge.bt_bb_headline h6 {
-    font-size: 5.6667rem;
+    font-size: 6rem;
     line-height: 1;
     }
 .bt_bb_dash_top.bt_bb_headline h1 .bt_bb_headline_content:after,
@@ -11274,7 +11267,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_dash_top_bottom.bt_bb_headline h6 .bt_bb_headline_content:after {
     margin: .5em 0 .3em;
     width: 1.5em;
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .bt_bb_dash_top.bt_bb_headline h1 .bt_bb_headline_content:before,
 .bt_bb_dash_top_bottom.bt_bb_headline h1 .bt_bb_headline_content:before,
@@ -11288,7 +11281,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_dash_top_bottom.bt_bb_headline h5 .bt_bb_headline_content:before,
 .bt_bb_dash_top.bt_bb_headline h6 .bt_bb_headline_content:before,
 .bt_bb_dash_top_bottom.bt_bb_headline h6 .bt_bb_headline_content:before {
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .bt_bb_dash_bottom.bt_bb_headline h1 .bt_bb_headline_content:after,
 .bt_bb_dash_bottom.bt_bb_headline h2 .bt_bb_headline_content:after,
@@ -11298,7 +11291,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_dash_bottom.bt_bb_headline h6 .bt_bb_headline_content:after {
     margin-bottom: .4em;
     width: 1.5em;
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .bt_bb_dash_top.bt_bb_headline h1 .bt_bb_headline_content:before,
 .bt_bb_dash_top.bt_bb_headline h2 .bt_bb_headline_content:before,
@@ -11308,7 +11301,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_dash_top.bt_bb_headline h6 .bt_bb_headline_content:before {
     margin: .4em 0 .3em;
     width: 1.5em;
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .bt_bb_font_weight_normal.bt_bb_headline h1,
 .bt_bb_font_weight_normal.bt_bb_headline h2,
@@ -11656,8 +11649,8 @@ section.bt_bb_layout_boxed_limit_1400 {
     border-radius: 0% !important;
     }
 .bt_bb_button.bt_bb_style_underline a:hover {
-    border-color: #21ac94;
-    color: #21ac94;
+    border-color: #006633;
+    color: #006633;
     }
 .bt_bb_align_left .bt_bb_align_right.bt_bb_button.bt_bb_style_underline,.bt_bb_align_center .bt_bb_align_right.bt_bb_button.bt_bb_style_underline,.bt_bb_align_left .bt_bb_align_right .bt_bb_button.bt_bb_style_underline,.bt_bb_align_center .bt_bb_align_right .bt_bb_button.bt_bb_style_underline,.bt_bb_align_right.bt_bb_button.bt_bb_style_underline,.bt_bb_align_right .bt_bb_button.bt_bb_style_underline {
     margin-left: 3em;
@@ -11667,9 +11660,9 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .bt_bb_button.bt_bb_style_gradient_filled a {
     color: #fff !important;
-    background: -webkit-linear-gradient(315deg,#ffb129 0%,#21ac94 100%);
-    background: -moz-linear-gradient(315deg,#ffb129 0%,#21ac94 100%);
-    background: linear-gradient(135deg,#ffb129 0%,#21ac94 100%);
+    background: -webkit-linear-gradient(315deg,#ffb129 0%,#006633 100%);
+    background: -moz-linear-gradient(315deg,#ffb129 0%,#006633 100%);
+    background: linear-gradient(135deg,#ffb129 0%,#006633 100%);
     }
 .bt_bb_button.bt_bb_style_gradient_filled a:hover {
     -webkit-transform: translateY(-2px);
@@ -11737,7 +11730,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     border-color: #282828;
     }
 .bt_bb_button.bt_bb_icon_style_border.btWithIcon.bt_bb_style_underline a:hover .bt_bb_icon_holder {
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .bt_bb_button.bt_bb_icon_style_border.btWithIcon.bt_bb_style_gradient_filled .bt_bb_icon_holder {
     border-color: #fff;
@@ -11834,13 +11827,13 @@ section.bt_bb_layout_boxed_limit_1400 {
     pointer-events: none;
     }
 .bt_bb_service .bt_bb_service_colored_icon svg .cls-1 {
-    fill: #21ac94;
+    fill: #006633;
     }
 .bt_bb_service .bt_bb_service_colored_icon svg line.cls-1,
 .bt_bb_service .bt_bb_service_colored_icon svg rect.cls-1 {
     fill: none;
     stroke-width: 6px;
-    stroke: #21ac94;
+    stroke: #006633;
     }
 .bt_bb_service .bt_bb_service_colored_icon svg line.cls-2,
 .bt_bb_service .bt_bb_service_colored_icon svg rect.cls-2 {
@@ -11982,7 +11975,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_service .bt_bb_service_content .bt_bb_service_content_title {
     font-size: 1rem;
     line-height: 1.4;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans';
     }
 .btHeadingWeight_default .bt_bb_service .bt_bb_service_content .bt_bb_service_content_title {
     font-weight: normal;
@@ -12200,7 +12193,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     padding: 0 !important;
     }
 .bt_bb_icon .bt_bb_icon_holder_inner svg .cls-1 {
-    fill: #21ac94;
+    fill: #006633;
     }
 .bt_bb_icon .bt_bb_icon_holder_inner svg .cls-2 {
     fill: #282828;
@@ -12209,7 +12202,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_icon .bt_bb_icon_holder_inner svg rect.cls-1 {
     fill: none !important;
     stroke-width: 6px;
-    stroke: #21ac94;
+    stroke: #006633;
     }
 .bt_bb_icon .bt_bb_icon_holder_inner svg line.cls-2,
 .bt_bb_icon .bt_bb_icon_holder_inner svg rect.cls-2 {
@@ -12497,9 +12490,9 @@ section.bt_bb_layout_boxed_limit_1400 {
     -webkit-box-shadow: 0 0 0 rgb(0 0 0 / 30%);
     box-shadow: 0 0 0 rgb(0 0 0 / 30%);
     color: #fff !important;
-    background: -webkit-linear-gradient(315deg,#21ac94 0%,#ffb129 100%);
-    background: -moz-linear-gradient(315deg,#21ac94 0%,#ffb129 100%);
-    background: linear-gradient(135deg,#21ac94 0%,#ffb129 100%);
+    background: -webkit-linear-gradient(315deg,#006633 0%,#ffb129 100%);
+    background: -moz-linear-gradient(315deg,#006633 0%,#ffb129 100%);
+    background: linear-gradient(135deg,#006633 0%,#ffb129 100%);
     }
 .bt_bb_icon.bt_bb_style_gradient_filled:hover .bt_bb_icon_holder:before {
     -webkit-box-shadow: 0 0 0 rgb(0 0 0 / 30%);
@@ -12643,7 +12636,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .bt_bb_price_list .bt_bb_price_list_content .bt_bb_price_list_title {
     font-size: 1.8rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     display: block;
     background-color: transparent !important;
     padding: 0 0 1.5rem;
@@ -12720,7 +12713,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     width: 5em;
     }
 .bt_bb_price_list .bt_bb_price_list_content .bt_bb_price_list_colored_icon svg .cls-1 {
-    fill: #21ac94;
+    fill: #006633;
     }
 .bt_bb_price_list .bt_bb_price_list_content .bt_bb_price_list_colored_icon svg .cls-2 {
     fill: #282828;
@@ -12791,7 +12784,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .bt_bb_price_list .bt_bb_price_list_price {
     margin: 0;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .btHeadingWeight_default .bt_bb_price_list .bt_bb_price_list_price {
     font-weight: normal;
@@ -12924,7 +12917,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     transform: scale3d(1,1,1);
     }
 .bt_bb_image.bt_bb_border_accent {
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     padding: .9em;
     }
 .bt_bb_image.bt_bb_right_negative_margin_small {
@@ -13113,7 +13106,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     box-shadow: 0 0 0 2px #ebebeb inset;
     }
 .bt_bb_style_filled.bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner {
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .bt_bb_style_filled_gray.bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner {
     background-color: #f9f9f7;
@@ -13178,13 +13171,13 @@ section.bt_bb_layout_boxed_limit_1400 {
     opacity: .9;
     }
 .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_media .bt_bb_latest_posts_item_date {
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     padding: 1em;
     position: absolute;
     top: 0;
     right: 1.5em;
     max-width: 60px;
-    background: #21ac94;
+    background: #006633;
     }
 .btSoftRoundedButtons .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_media .bt_bb_latest_posts_item_date {
     border-bottom-left-radius: 10px;
@@ -13396,16 +13389,16 @@ section.bt_bb_layout_boxed_limit_1400 {
     font-family: Dripicons;
     font-weight: 400;
     padding-right: .3em;
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_content .bt_bb_latest_posts_item_meta .bt_bb_latest_posts_item_author:before {
     content: "\e9b4";
-    color: #21ac94;
+    color: #006633;
     font-family: Dripicons;
     }
 .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_content .bt_bb_latest_posts_item_meta .bt_bb_latest_posts_item_comments:before {
     content: "\e97f";
-    color: #21ac94;
+    color: #006633;
     font-family: Dripicons;
     }
 .btLightSkin .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_content .bt_bb_latest_posts_item_meta a,
@@ -13425,7 +13418,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     color: #404040;
     }
 .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_content .bt_bb_latest_posts_item_meta a:hover {
-    color: opacity: .8;
+    opacity: .8;
     }
 .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_content .bt_bb_latest_posts_item_title {
     font-size: 1.6em;
@@ -13553,7 +13546,7 @@ section.bt_bb_layout_boxed_limit_1400 {
 .bt_bb_masonry_post_grid .bt_bb_post_grid_filter .bt_bb_post_grid_filter_item.active,
 .bt_bb_masonry_post_grid .bt_bb_post_grid_filter .bt_bb_post_grid_filter_item:hover {
     opacity: 1;
-    color: #21ac94;
+    color: #006633;
     }
 .btSoftRoundedButtons .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner {
     border-radius: 5px;
@@ -13644,7 +13637,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     color: #fff;
     }
 .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner .bt_bb_grid_item_post_content .bt_bb_grid_item_meta a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner .bt_bb_grid_item_post_content .bt_bb_grid_item_meta .bt_bb_grid_item_category {
     padding: 0;
@@ -13669,7 +13662,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     color: #fff;
     }
 .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner .bt_bb_grid_item_post_content .bt_bb_grid_item_meta .bt_bb_grid_item_category ul.post-categories li a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner .bt_bb_grid_item_post_content .bt_bb_grid_item_meta .bt_bb_grid_item_category ul.post-categories li:not(:first-child) a:before {
     content: "";
@@ -13709,7 +13702,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     color: inherit;
     }
 .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner .bt_bb_grid_item_post_content .bt_bb_grid_item_post_title a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_masonry_post_grid .bt_bb_grid_item .bt_bb_grid_item_inner .bt_bb_grid_item_post_content .bt_bb_grid_item_post_share {
     margin-top: .5em;
@@ -13719,7 +13712,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .bt_bb_masonry_post_grid .bt_bb_post_grid_loader {
     margin-top: 4em;
-    border-top: .4em solid #21ac94;
+    border-top: .4em solid #006633;
     }
 @media screen and (max-width: 1300px) {
 .bt_bb_grid_container.bt_bb_columns_4 .bt_bb_grid_sizer,
@@ -13778,8 +13771,8 @@ section.bt_bb_layout_boxed_limit_1400 {
     height: 100%;
     width: 100%;
     z-index: 1;
-    -webkit-box-shadow: 0 0 0 5px #21ac94 inset;
-    box-shadow: 0 0 0 5px #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 5px #006633 inset;
+    box-shadow: 0 0 0 5px #006633 inset;
     }
 .bt_bb_shape_rounded:not(.bt_bb_style_filled).bt_bb_style_line.bt_bb_progress_bar .bt_bb_progress_bar_content:after {
     border-radius: 50px;
@@ -13885,7 +13878,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .slick-dots li {
     border: none;
-    background: #21ac94;
+    background: #006633;
     }
 .slick-dots li.slick-active,
 .slick-dots li:hover {
@@ -13930,7 +13923,7 @@ button.slick-arrow:before {
     color: #282828;
     }
 .bt_bb_arrows_color_accent button.slick-arrow:before {
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_arrows_color_alternate button.slick-arrow:before {
     color: #ffb129;
@@ -14504,7 +14497,7 @@ button.slick-arrow.slick-prev:before {
 
 /* Countdown */
 .bt_bb_countdown.btCounterHolder {
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .bt_bb_countdown.btCounterHolder > span > span {
     vertical-align: middle;
@@ -14561,7 +14554,7 @@ button.slick-arrow.slick-prev:before {
     font-size: 4rem;
     }
 .bt_bb_countdown.btCounterHolder span[class$="_text"] {
-    color: #21ac94;
+    color: #006633;
     letter-spacing: 1px;
     font-family: "Poppins",Arial,Helvetica,sans-serif;
     }
@@ -14790,12 +14783,12 @@ button.slick-arrow.slick-prev:before {
     box-shadow: 0 0 0 3em #ffb129 inset;
     }
 .bt_bb_icon_style_outline.bt_bb_accordion .bt_bb_accordion_item .bt_bb_accordion_item_title_content .bt_bb_icon .bt_bb_icon_holder:before {
-    -webkit-box-shadow: 0 0 0 2px #21ac94 inset;
-    box-shadow: 0 0 0 2px #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 2px #006633 inset;
+    box-shadow: 0 0 0 2px #006633 inset;
     }
 .bt_bb_icon_style_borderless.bt_bb_accordion .bt_bb_accordion_item .bt_bb_accordion_item_title_content .bt_bb_icon .bt_bb_icon_holder:before {
-    -webkit-box-shadow: 0 0 0 0 #21ac94 inset !important;
-    box-shadow: 0 0 0 0 #21ac94 inset !important;
+    -webkit-box-shadow: 0 0 0 0 #006633 inset !important;
+    box-shadow: 0 0 0 0 #006633 inset !important;
     }
 .bt_bb_accordion .bt_bb_accordion_item .bt_bb_accordion_item_title_content .bt_bb_accordion_item_title {
     font-size: .9em;
@@ -15068,7 +15061,7 @@ button.mfp-arrow-right:after {
     fill: #ffb129;
     }
 .bt_bb_organic_animation_fill_accent.bt_bb_organic_animation .item .item__deco {
-    fill: #21ac94;
+    fill: #006633;
     }
 .bt_bb_organic_animation_fill_gray_transparent.bt_bb_organic_animation .item .item__deco {
     fill: rgba(0,0,0,.1);
@@ -15084,7 +15077,7 @@ button.mfp-arrow-right:after {
     stroke: #ffb129;
     }
 .bt_bb_organic_animation_stroke_accent.bt_bb_organic_animation .item .item__deco {
-    stroke: #21ac94;
+    stroke: #006633;
     }
 .bt_bb_organic_animation_stroke_dark.bt_bb_organic_animation .item .item__deco {
     stroke: #282828;
@@ -15463,8 +15456,8 @@ button.mfp-arrow-right:after {
     font-size: 2em;
     }
 .bt_bb_style_filled.bt_bb_organic_animation .item .item__meta .item__button_text a {
-    -webkit-box-shadow: 0 0 0 0 #21ac94 inset !important;
-    box-shadow: 0 0 0 0 #21ac94 inset !important;
+    -webkit-box-shadow: 0 0 0 0 #006633 inset !important;
+    box-shadow: 0 0 0 0 #006633 inset !important;
     padding: 1em 0 !important;
     }
 }
@@ -15509,7 +15502,7 @@ button.mfp-arrow-right:after {
     padding-bottom: 0 !important;
     }
 .bt_bb_card.bt_bb_border_accent {
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 .bt_bb_card.btWithLink:hover {
     -webkit-box-shadow: 0 10px 20px rgb(55 73 87 / 5%),0 15px 15px rgb(90 90 90 / 5%);
@@ -15977,7 +15970,7 @@ button.mfp-arrow-right:after {
 .bt_bb_progress_bar_advanced .bt_bb_progress_bar_advanced_bar_text span {
     font-size: 3em;
     line-height: 1;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .btHeadingWeight_default .bt_bb_progress_bar_advanced .bt_bb_progress_bar_advanced_bar_text span {
     font-weight: normal;
@@ -16035,7 +16028,7 @@ button.mfp-arrow-right:after {
     height: 4.5em;
     }
 .bt_bb_progress_bar_advanced .bt_bb_progress_bar_advanced_colored_icon svg .cls-1 {
-    fill: #21ac94;
+    fill: #006633;
     }
 .bt_bb_progress_bar_advanced .bt_bb_progress_bar_advanced_colored_icon svg .cls-2 {
     fill: #282828;
@@ -16153,11 +16146,11 @@ a.bt_bb_progress_bar_advanced_link:hover {
     }
 .bt_bb_single_product.bt_bb_style_outline_accent {
     padding: 2em;
-    border: 2px solid #21ac94;
+    border: 2px solid #006633;
     }
 .bt_bb_single_product.bt_bb_style_outline_accent .bt_bb_single_product_content .bt_bb_single_product_price_cart .add_to_cart_inline .added_to_cart:before {
-    -webkit-box-shadow: 0 0 0 2px #21ac94 inset,0 0 0 rgb(0 0 0 / 20%);
-    box-shadow: 0 0 0 2px #21ac94 inset,0 0 0 rgb(0 0 0 / 20%);
+    -webkit-box-shadow: 0 0 0 2px #006633 inset,0 0 0 rgb(0 0 0 / 20%);
+    box-shadow: 0 0 0 2px #006633 inset,0 0 0 rgb(0 0 0 / 20%);
     }
 .btSoftRoundedButtons .bt_bb_single_product.bt_bb_style_outline,
 .btSoftRoundedButtons .bt_bb_single_product.bt_bb_style_outline_light,
@@ -16186,7 +16179,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_title {
     font-size: 1.5334rem;
     line-height: 1.3;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     padding: .55em 0 .15em 0;
     }
 .btHeadingWeight_default .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_title {
@@ -16244,14 +16237,14 @@ a.bt_bb_progress_bar_advanced_link:hover {
     transition: all 300ms ease-in-out;
     }
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_title a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_details {
     padding-bottom: .25em;
     }
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_price {
     font-size: 1.5334rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     padding-bottom: .8em;
     color: #ffb129;
     }
@@ -16423,7 +16416,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
     }
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_price_cart .add_to_cart_inline .added_to_cart:hover:before {
     color: #fff !important;
-    background: #21ac94;
+    background: #006633;
     }
 .btLightSkin .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_price_cart .add_to_cart_inline .added_to_cart:hover:before,
 .btDarkSkin .btLightSkin .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_price_cart .add_to_cart_inline .added_to_cart:hover:before,
@@ -16477,7 +16470,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
     cursor: pointer;
     overflow: hidden;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-box-shadow: 0 0 0 rgba(0,0,0,.1);
     box-shadow: 0 0 0 rgba(0,0,0,.1);
     -webkit-transition: all 300ms ease;
@@ -16550,7 +16543,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
     -webkit-box-shadow: 0 5px 10px rgba(0,0,0,.2);
     box-shadow: 0 5px 10px rgba(0,0,0,.2);
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .bt_bb_align_center .wpcf7-form .wpcf7-submit {
     margin-left: auto;
@@ -16574,7 +16567,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
     width: 1.5em;
     height: 1.5em;
     margin-top: 1em;
-    border: 4px solid #21ac94;
+    border: 4px solid #006633;
     border-bottom-color: #ffb129;
     border-radius: 50%;
     -webkit-animation: rotation 1s linear infinite;
@@ -16629,10 +16622,10 @@ div.wpcf7 .ajax-loader {
     }
 div.wpcf7-validation-errors,
 div.wpcf7-acceptance-missing {
-    border: 2px solid #21ac94;
+    border: 2px solid #006633;
     }
 span.wpcf7-not-valid-tip {
-    color: #21ac94;
+    color: #006633;
     }
 
 /* Contact Form */
@@ -17248,7 +17241,7 @@ span.wpcf7-not-valid-tip {
 .bt_bb_working_hours .bt_bb_working_hours_inner .bt_bb_working_hours_inner_day_value,
 .bt_bb_working_hours .bt_bb_working_hours_inner .bt_bb_working_hours_inner_time_value {
     font-size: 1.8em;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     padding-bottom: .5em;
     }
 .btHeadingWeight_default .bt_bb_working_hours .bt_bb_working_hours_inner .bt_bb_working_hours_inner_day_value,
@@ -17441,7 +17434,7 @@ span.wpcf7-not-valid-tip {
     }
 .bt_bb_promo span:not(.bt_bb_promo_description) {
     font-size: 1.8rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .btHeadingWeight_default .bt_bb_promo span:not(.bt_bb_promo_description) {
     font-weight: normal;
@@ -17520,12 +17513,12 @@ span.wpcf7-not-valid-tip {
     font-size: 1.4rem;
     position: absolute;
     top: .2em;
-    color: #21ac94;
+    color: #006633;
     }
 .bt_bb_promo span.bt_bb_promo_new_price {
     font-size: 2.46666em;
     margin-left: .9rem;
-    color: #21ac94;
+    color: #006633;
     }
 .rtl .bt_bb_promo span.bt_bb_promo_new_price {
     margin-right: .9rem;
@@ -17533,7 +17526,7 @@ span.wpcf7-not-valid-tip {
 .bt_bb_promo span.bt_bb_promo_description {
     font-size: 1.06666rem;
     font-weight: 600;
-    color: #21ac94;
+    color: #006633;
     padding-left: 1em;
     }
 @media (max-width: 780px) {
@@ -17560,7 +17553,7 @@ span.wpcf7-not-valid-tip {
     padding: 2.25em 2em;
     border-bottom: 1px solid #282828;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .bt_bb_timetable .bt_bb_timetable_title_flex .bt_bb_size_medium.bt_bb_headline .bt_bb_headline_superheadline {
     margin-bottom: .5em;
@@ -17864,7 +17857,7 @@ ul.products li.product .btWooShopLoopItemInner .bt_bb_headline .bt_bb_headline_t
     }
 .products ul li.product .btWooShopLoopItemInner .bt_bb_headline .bt_bb_headline_content a:hover,
 ul.products li.product .btWooShopLoopItemInner .bt_bb_headline .bt_bb_headline_content a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 .products ul li.product .btWooShopLoopItemInner .bt_bb_headline.bt_bb_dash_bottom .bt_bb_headline_content:after,
 ul.products li.product .btWooShopLoopItemInner .bt_bb_headline.bt_bb_dash_bottom .bt_bb_headline_content:after {
@@ -18036,7 +18029,7 @@ ul.products li.product .btWooShopLoopItemInner .added_to_cart:hover {
 .products ul li.product .btWooShopLoopItemInner .added_to_cart:hover:before,
 ul.products li.product .btWooShopLoopItemInner .added_to_cart:hover:before {
     color: #fff !important;
-    background: #21ac94;
+    background: #006633;
     }
 .btAccentButtonDarkText .products ul li.product .btWooShopLoopItemInner .added_to_cart:hover:before,
 .btAccentButtonDarkText ul.products li.product .btWooShopLoopItemInner .added_to_cart:hover:before {
@@ -18126,7 +18119,7 @@ nav.woocommerce-pagination ul li a:hover,
 nav.woocommerce-pagination ul li a.next,
 nav.woocommerce-pagination ul li a.prev,
 nav.woocommerce-pagination ul li span.current {
-    color: #21ac94;
+    color: #006633;
     }
 body.btNoSidebar nav.woocommerce-pagination:last-child {
     margin-bottom: 6em;
@@ -18305,7 +18298,7 @@ div.product div.images .woocommerce-product-gallery__trigger:after {
     border-radius: 50%;
     width: 34.5px;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-box-shadow: none;
     box-shadow: none;
     -webkit-transition: 300ms ease all;
@@ -18335,7 +18328,7 @@ div.product div.summary .price {
     line-height: 1;
     font-weight: 800;
     margin-bottom: 2rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .btHeadingWeight_default div.product div.summary .price {
     font-weight: normal;
@@ -18423,7 +18416,7 @@ div.product div.summary .group_table .woocommerce-grouped-product-list-item__lab
     color: inherit;
     }
 div.product div.summary .group_table .woocommerce-grouped-product-list-item__label a:hover {
-    color: #21ac94;
+    color: #006633;
     }
 div.product div.summary .group_table .quantity {
     width: 80px !important;
@@ -18573,7 +18566,7 @@ table.shop_table .coupon label {
     }
 table.shop_table .coupon .input-text {
     margin-right: .5em;
-    color: #21ac94;
+    color: #006633;
     border: none !important;
     padding: 0;
     height: 2em;
@@ -18608,8 +18601,8 @@ table.shop_table td.product-remove a.remove {
     height: 1.5rem;
     line-height: 1.5;
     color: #fff;
-    -webkit-box-shadow: 0 0 0 3em #21ac94 inset;
-    box-shadow: 0 0 0 3em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 3em #006633 inset;
+    box-shadow: 0 0 0 3em #006633 inset;
     border-radius: 50%;
     }
 .btAccentButtonDarkText table.shop_table td.product-remove a.remove {
@@ -18750,7 +18743,7 @@ ul.wc_payment_methods li img {
     }
 ul.wc_payment_methods li .about_paypal {
     margin-left: .5em;
-    color: #21ac94;
+    color: #006633;
     }
 .rtl ul.wc_payment_methods li .about_paypal {
     margin-left: 0;
@@ -18851,7 +18844,7 @@ ul.woocommerce-shipping-methods li {
 .woocommerce-MyAccount-navigation ul li a {
     display: inline-block;
     padding: .5em 1em;
-    border-bottom: 2px solid #21ac94;
+    border-bottom: 2px solid #006633;
     }
 .woocommerce-MyAccount-navigation ul li.is-active a {
     color: #282828;
@@ -19036,13 +19029,13 @@ form .form-row:-ms-input-placeholder {
 .btDarkSkin .woocommerce-message,
 .btLightSkin .btDarkSkin .woocommerce-message,
 .btDarkSkin.btLightSkin .btDarkSkin .woocommerce-message {
-    border-top: 4px solid #21ac94;
+    border-top: 4px solid #006633;
     background-color: rgba(255,255,255,.3);
     }
 .woocommerce-info a:not(.button),
 .woocommerce-message a:not(.button) {
     margin-left: .5em;
-    color: #21ac94;
+    color: #006633;
     text-decoration: underline;
     }
 .woocommerce-error {
@@ -20872,7 +20865,7 @@ div.woocommerce input.alt,
 div.woocommerce a.button.alt {
     border: none;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-box-shadow: 0 0 0 rgba(0,0,0,.1);
     box-shadow: 0 0 0 rgba(0,0,0,.1);
     }
@@ -20999,7 +20992,7 @@ div.woocommerce button.alt:hover {
     transform: translateY(-2px);
     border: none;
     color: #fff;
-    background-color: #21ac94;
+    background-color: #006633;
     -webkit-box-shadow: 0 3px 10px rgb(0 0 0 / 20%);
     box-shadow: 0 3px 10px rgb(0 0 0 / 20%);
     }
@@ -21057,7 +21050,7 @@ span.btNoStarRating {
 .star-rating span:before {
     content: "\f005\f005\f005\f005\f005";
     letter-spacing: 3px;
-    color: #21ac94;
+    color: #006633;
     }
 .header.large .star-rating {
     line-height: inherit;
@@ -21117,7 +21110,7 @@ p.stars a[class^="star-"]:after {
     }
 p.stars a[class^="star-"].active:after,
 p.stars a[class^="star-"]:hover:after {
-    color: #21ac94;
+    color: #006633;
     }
 p.stars a.star-1 {
     width: 1em;
@@ -21303,7 +21296,7 @@ to {
     }
 .select2-container--default .select2-results__option--highlighted[aria-selected],
 .select2-container--default .select2-results__option--highlighted[data-selected] {
-    background-color: #21ac94;
+    background-color: #006633;
     }
 
 /* Accept terms */
@@ -21317,7 +21310,7 @@ to {
     -webkit-box-shadow: none;
     box-shadow: none;
     color: #fff !important;
-    background-color: #21ac94 !important;
+    background-color: #006633 !important;
     -webkit-transition: all 300ms ease;
     -moz-transition: all 300ms ease;
     transition: all 300ms ease;
@@ -21407,7 +21400,7 @@ to {
     text-decoration: none;
     }
 p.out-of-stock {
-    color: #21ac94;
+    color: #006633;
     }
 
 /* Lightbox */
@@ -21479,8 +21472,8 @@ p.demo_store {
     transform: translate(160px,0);
     background-color: transparent;
     color: #fff;
-    -webkit-box-shadow: 0 0 0 4em #21ac94 inset;
-    box-shadow: 0 0 0 4em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 4em #006633 inset;
+    box-shadow: 0 0 0 4em #006633 inset;
     }
 .btButtonWeight_default .btQuoteBooking .btContactNext {
     font-weight: 600;
@@ -21540,11 +21533,11 @@ p.demo_store {
     border-radius: 50px;
     }
 .btQuoteBooking .btContactNext:hover {
-    color: #21ac94;
+    color: #006633;
     background-color: transparent;
     border: none;
-    -webkit-box-shadow: 0 0 0 2px #21ac94 inset;
-    box-shadow: 0 0 0 2px #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 2px #006633 inset;
+    box-shadow: 0 0 0 2px #006633 inset;
     }
 .rtl .btQuoteBooking .btContactNext {
     margin: 0 30px 0 0;
@@ -21604,7 +21597,7 @@ p.demo_store {
     background: rgba(255,255,255,.5);
     }
 .btQuoteBooking .btQuoteSwitch.on .btQuoteSwitchInner {
-    background: #21ac94;
+    background: #006633;
     }
 .btQuoteBooking textarea,
 .btQuoteBooking input[type="text"],
@@ -21658,7 +21651,7 @@ p.demo_store {
 .btQuoteBooking .ddcommon.borderRadiusBtm .ddTitleText:focus {
     -webkit-box-shadow: none;
     box-shadow: none;
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 .btLightSkin .btQuoteBooking textarea,
 .btDarkSkin .btLightSkin .btQuoteBooking textarea,
@@ -21729,7 +21722,7 @@ p.demo_store {
 .btQuoteBooking .btQuoteItem textarea:focus {
     -webkit-box-shadow: none;
     box-shadow: none;
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 .btQuoteBooking .btQuoteItem textarea:hover {
     -webkit-box-shadow: none;
@@ -21745,9 +21738,9 @@ p.demo_store {
     }
 .btQuoteBooking .dd.ddcommon.borderRadiusTp .ddTitleText,
 .btQuoteBooking .dd.ddcommon.borderRadiusBtm .ddTitleText {
-    -webkit-box-shadow: 0 0 0 #21ac94 inset,0 2px 10px rgba(0,0,0,.1);
-    box-shadow: 0 0 0 #21ac94 inset,0 2px 10px rgba(0,0,0,.1);
-    border-color: #21ac94;
+    -webkit-box-shadow: 0 0 0 #006633 inset,0 2px 10px rgba(0,0,0,.1);
+    box-shadow: 0 0 0 #006633 inset,0 2px 10px rgba(0,0,0,.1);
+    border-color: #006633;
     }
 .btQuoteBooking .dd.ddcommon.borderRadius:hover .ddTitleText {
     -webkit-box-shadow: none;
@@ -21768,7 +21761,7 @@ p.demo_store {
     }
 .btQuoteBooking .ui-slider .ui-slider-handle {
     top: -15px;
-    background: #21ac94;
+    background: #006633;
     }
 .btQuoteBooking .btQuoteSliderValue {
     font-size: 1em !important;
@@ -21820,7 +21813,7 @@ p.demo_store {
     }
 .btQuoteBooking .btQuoteBookingForm .btQuoteTotal {
     color: #fff;
-    background: #21ac94;
+    background: #006633;
     font-size: 1em;
     border-radius: 0;
     display: block;
@@ -21834,7 +21827,7 @@ p.demo_store {
 .btQuoteBooking .btQuoteBookingForm .btQuoteTotal .btQuoteTotalCalc {
     border-radius: 0;
     font-size: 2.95rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     line-height: 1;
     background: transparent;
     }
@@ -21892,7 +21885,7 @@ p.demo_store {
 .btQuoteBooking .btQuoteBookingForm .btQuoteTotal .btQuoteTotalCurrency {
     border-radius: 0;
     font-size: 2.95rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     line-height: 1;
     padding-left: 0;
     background: transparent;
@@ -21950,7 +21943,7 @@ p.demo_store {
     }
 .btQuoteBooking .btQuoteContact .btQuoteItem .btContactFieldMandatory.btContactFieldError input,
 .btQuoteBooking .btQuoteContact .btQuoteItem .btContactFieldMandatory.btContactFieldError textarea {
-    border-color: #21ac94;
+    border-color: #006633;
     }
 .btLightSkin .btQuoteBooking .btQuoteContact .btQuoteItem .btContactFieldMandatory.btContactFieldError input:focus,
 .btDarkSkin .btLightSkin .btQuoteBooking .btQuoteContact .btQuoteItem .btContactFieldMandatory.btContactFieldError input:focus,
@@ -21969,30 +21962,30 @@ p.demo_store {
     border-color: #282828;
     }
 .btQuoteBooking .btQuoteContact .btQuoteItem .btContactFieldMandatory.btContactFieldError textarea.btContactMessage {
-    -webkit-box-shadow: 0 0 0 1px #21ac94 inset !important;
-    box-shadow: 0 0 0 1px #21ac94 inset !important;
-    border-color: #21ac94 !important;
+    -webkit-box-shadow: 0 0 0 1px #006633 inset !important;
+    box-shadow: 0 0 0 1px #006633 inset !important;
+    border-color: #006633 !important;
     }
 .btQuoteBooking .btQuoteContact .btQuoteItem .btContactFieldMandatory.btContactFieldError .dd.ddcommon.borderRadius .ddTitleText {
-    -webkit-box-shadow: 0 0 0 2px #21ac94 inset;
-    box-shadow: 0 0 0 2px #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 2px #006633 inset;
+    box-shadow: 0 0 0 2px #006633 inset;
     }
 .btQuoteBooking .btSubmitMessage {
-    color: #21ac94;
+    color: #006633;
     }
 .btQuoteBooking .dd.ddcommon.borderRadiusTp .ddTitleText,
 .btQuoteBooking .btQuoteBooking .dd.ddcommon.borderRadiusBtm .ddTitleText {
     -webkit-box-shadow: none !important;
     box-shadow: none !important;
-    border: 1px solid #21ac94;
+    border: 1px solid #006633;
     }
 .btQuoteBooking .btContactSubmit {
     font-size: .938em;
     font-family: "Poppins",Arial,Helvetica,sans-serif;
     line-height: inherit;
     letter-spacing: .5px;
-    -webkit-box-shadow: 0 0 0 5em #21ac94 inset;
-    box-shadow: 0 0 0 5em #21ac94 inset;
+    -webkit-box-shadow: 0 0 0 5em #006633 inset;
+    box-shadow: 0 0 0 5em #006633 inset;
     background-color: transparent;
     color: #fff;
     }
@@ -22045,9 +22038,9 @@ p.demo_store {
     font-weight: 900;
     }
 .btQuoteBooking .btContactSubmit:hover {
-    color: #21ac94;
-    -webkit-box-shadow: 0 0 0 2px #21ac94 inset;
-    box-shadow: 0 0 0 2px #21ac94 inset;
+    color: #006633;
+    -webkit-box-shadow: 0 0 0 2px #006633 inset;
+    box-shadow: 0 0 0 2px #006633 inset;
     background-color: transparent;
     text-shadow: none;
     }
@@ -22118,7 +22111,7 @@ p.demo_store {
     -ms-flex-item-align: center;
     align-self: center;
     display: block;
-    color: #21ac94;
+    color: #006633;
     text-transform: uppercase;
     }
 .rtl .btQuoteBooking .btQuoteTotalText {
@@ -22141,14 +22134,14 @@ p.demo_store {
     }
 .bt_cc_email_confirmation_container [type="checkbox"]:not(:checked) + label:before,
 .bt_cc_email_confirmation_container [type="checkbox"]:checked + label:before {
-    border: 2px solid #21ac94;
+    border: 2px solid #006633;
     background: transparent;
     border-radius: 2px;
     }
 
 /* Date picker */
 .btDatePicker .ui-datepicker-header {
-    background-color: #21ac94;
+    background-color: #006633;
     }
 
 /* Simple Cost Calculator */
@@ -22174,10 +22167,10 @@ p.demo_store {
     font-weight: 400;
     }
 .bt_bb_cost_calculator .bt_bb_cost_calculator_total {
-    background-color: #21ac94;
+    background-color: #006633;
     }
 .bt_bb_cost_calculator .bt_bb_cost_calculator_total .bt_bb_cost_calculator_total_text {
-    background-color: #21ac94;
+    background-color: #006633;
     color: #fff;
     }
 .bt_bb_cost_calculator .bt_bb_cost_calculator_total .bt_bb_cost_calculator_total_amount {
@@ -22660,7 +22653,7 @@ table.shop_table .quantity {
     background: #ffb129;
     }
 .btLuxBoard.btQuoteBooking.btLabelBoard .btQuoteItem .ui-slider .ui-slider-handle {
-    background: #21ac94;
+    background: #006633;
     }
 .btCocoBoard.btQuoteBooking.btLabelBoard .btQuoteItem .ui-slider .ui-slider-handle {
     background: #282828;
@@ -22669,7 +22662,7 @@ table.shop_table .quantity {
     margin-bottom: 0;
     }
 .btLuxBoard.btQuoteBooking.btLabelBoard .btQuoteBookingForm .btQuoteTotal {
-    color: #21ac94;
+    color: #006633;
     }
 .btQuoteBooking.btLabelBoard .btQuoteBookingForm .btQuoteTotal span {
     border-radius: 0 !important;
@@ -22828,7 +22821,7 @@ table.shop_table .quantity {
     --light-bg-font-color: #fff;
     --dark-font-color: #fff;
     --dark-bg-color: #282828;
-    --accent-color: #21ac94;
+    --accent-color: #006633;
     --alternate-color: #ffb129;
     --beige-color: #f7f6f5;
     --dark-gray-color: #7C7C7C;
@@ -23611,7 +23604,7 @@ figure.wp-caption.alignright .wp-caption-text {
     }
 .wp-block-pullquote p {
     font-size: 1.875rem;
-    font-family: "Paytone One",Arial,Helvetica,sans-serif;
+    font-family: 'Balsamiq Sans', cursive;
     }
 .wp-block-pullquote {
     text-align: left;
@@ -23688,7 +23681,7 @@ figure.wp-caption.alignright .wp-caption-text {
 .bt-content .wp-block-tag-cloud a:before {
     content: "\e94b";
     font-family: RemixIconsFinance;
-    color: #21ac94;
+    color: #006633;
     padding-right: .5em;
     }
 .rtl .bt-content .wp-block-tag-cloud a:before {
@@ -23846,4 +23839,9 @@ textarea {
     color: inherit;
 }
 
+@media(max-width: 800px) {
+    .btMenuHorizontal .topBarInMenu {
+        display: none;
+    }
+}
 /*# sourceMappingURL=style.css.map */

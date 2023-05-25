@@ -23,6 +23,11 @@
         "Mon - Fri": "10 AM - 12 PM",
         "Sat - Sun": "Closed"
     },
+    "services": [{
+        "icon": "",
+        "title": "",
+        "description": ""
+    }],
     "gallery": [
         "/assets/images/inner_image_01.webp",
         "/assets/images/inner_image_02.webp",
