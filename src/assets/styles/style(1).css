@@ -23844,4 +23844,10 @@ textarea {
         display: none;
     }
 }
+
+@media(max-width: 993px) {
+    header.bt_bb_headline {
+        margin-top: 100px;
+    }
+}
 /*# sourceMappingURL=style.css.map */
