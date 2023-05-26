@@ -23,11 +23,66 @@
         "Mon - Fri": "10 AM - 12 PM",
         "Sat - Sun": "Closed"
     },
-    "services": [{
-        "icon": "",
-        "title": "",
-        "description": ""
-    }],
+    "services": [
+        {
+            "icon": "fan",
+            "title": "Open Play",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        },
+        {
+            "icon": "birthday",
+            "title": "Birthday Parties",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        },
+        {
+            "icon": "ball",
+            "title": "Private Plays",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        },
+        {
+            "icon": "coffee",
+            "title": "Parents Corner",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        }
+    ],
+    "pricing": [
+        {
+            "subtitle": "Price",
+            "title": "Daily",
+            "features": [
+                "Open play",
+                "Unlimited playtime",
+                "Parent supervision",
+                "Adult entry is free"
+            ],
+            "price": "200.000",
+            "selected": false
+        },
+        {
+            "subtitle": "Price",
+            "title": "Monthly",
+            "features": [
+                "Open play",
+                "Unlimited playtime",
+                "Parent supervision",
+                "Adult entry is free"
+            ],
+            "price": "2.500.000",
+            "selected": true
+        },
+        {
+            "subtitle": "Price",
+            "title": "Per Term",
+            "features": [
+                "Open play",
+                "Unlimited playtime",
+                "Parent supervision",
+                "Adult entry is free"
+            ],
+            "price": "7.000.000",
+            "selected": false
+        }
+    ],
     "gallery": [
         "/assets/images/inner_image_01.webp",
         "/assets/images/inner_image_02.webp",

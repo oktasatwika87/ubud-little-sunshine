@@ -1,3 +1,5 @@
+{% from "icon/macro.html" import icon %}
+
 <section id="bt_bb_section6469e000ee639"
     class="bt_bb_section bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_top_spacing_medium bt_bb_bottom_spacing_none"
     style="background-color: rgb(250, 245, 242)">
@@ -10,15 +12,7 @@
                             data-width="3">
                             <div class="bt_bb_column_content">
                                 <div class="bt_bb_column_content_inner">
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_bottom_spacing_normal bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
+                                    {% include "separator.html" %}
                                     <header
                                         class="bt_bb_headline bt_bb_color_scheme_5 bt_bb_dash_none bt_bb_superheadline bt_bb_size_large bt_bb_align_inherit"
                                         style="
@@ -30,374 +24,47 @@
                                                 class="bt_bb_headline_content"><span>Entry Fees</span></span>
                                         </h2>
                                     </header>
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_20 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
+                                    {% include "separator.html" %}
                                     <div class="bt_bb_text">
                                         <p>
                                             Playspace is shared with other participants
                                             who make individual spot reservations.
                                         </p>
                                     </div>
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_bottom_spacing_normal bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
-                                    <div class="bt_bb_button bt_bb_color_scheme_6 bt_bb_icon_position_left bt_bb_style_filled bt_bb_width_inline bt_bb_shape_inherit bt_bb_target_self bt_bb_size_medium bt_bb_align_inherit"
-                                        style="
-                    --primary-color: #ffffff;
-                    --secondary-color: var(--accent-color);
-                  ">
-                                        <a href="/contact/" target="_self"
-                                            class="bt_bb_link" title="Book Your Spot"><span
-                                                class="bt_bb_button_text">Book Your Spot</span></a>
-                                    </div>
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_bottom_spacing_medium bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
+                                    
                                 </div>
                             </div>
                         </div>
-                        <div class="bt_bb_column col-xxl-3 col-xl-3 col-xs-12 col-sm-12 col-md-12 col-lg-3 bt_bb_vertical_align_top bt_bb_animation_fade_in animate bt_bb_shape_inherit animated bt_bb_align_left bt_bb_padding_normal"
-                            data-width="3">
-                            <div class="bt_bb_column_content">
-                                <div class="bt_bb_column_content_inner">
-                                    <div class="bt_bb_price_list bt_bb_color_scheme_5 bt_bb_colored_icon_color_scheme_9"
-                                        style="
-                    background-color: rgb(255, 255, 255);
-                    --primary-color: #282828;
-                    --secondary-color: var(--accent-color);
-                    --icon-colored-icon-primary-color: #282828;
-                    --icon-colored-icon-secondary-color: var(
-                      --alternate-color
-                    );
-                  ">
-                                        <div class="bt_bb_price_list_content">
-                                            <div class="bt_bb_price_list_supertitle">
-                                                OPEN PLAY
-                                            </div>
-                                            <div class="bt_bb_price_list_title">
-                                                0 - 9 Months
-                                            </div>
-                                            <div class="bt_bb_price_list_colored_icon">
-                                                <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"
-                                                    viewBox="0 0 100 100">
-                                                    <defs>
-                                                        <style>
-                                                            .cls-1 {
-                                                                fill: #ffb739;
-                                                            }
+                        {% for item in config.pricing%}
 
-                                                            .cls-2 {
-                                                                fill: #333538;
-                                                            }
-                                                        </style>
-                                                    </defs>
-                                                    <title>_</title>
-                                                    <path class="cls-1"
-                                                        d="M79.77,52.64a30.23,30.23,0,0,0-58.83,0H19a32.23,32.23,0,1,1,62.73,0Z">
-                                                    </path>
-                                                    <g id="_Group_" data-name="&lt;Group&gt;">
-                                                        <g id="_Group_2" data-name="&lt;Group&gt;">
-                                                            <path id="_Compound_Path_" data-name="&lt;Compound Path&gt;"
-                                                                class="cls-2"
-                                                                d="M50,91A31.33,31.33,0,0,0,81,63.61a36,36,0,1,0-62,0A31.33,31.33,0,0,0,50,91Zm0-77.2A31.39,31.39,0,0,1,80.39,52.4a31.23,31.23,0,0,0-60.78,0A31.39,31.39,0,0,1,50,13.8Zm0,19.38a7.18,7.18,0,0,1,6.65,4.73c1.85,4.47.23,9.69-4.25,9.69H50a2.4,2.4,0,1,1,1.7-4.1l3.4-3.4A7.21,7.21,0,1,0,50,52.4h2.4c4.77,0,9.06-3.42,9.72-9.24a14.58,14.58,0,0,0-1.28-7.65A26.42,26.42,0,1,1,50,33.18Z">
-                                                            </path>
-                                                            <path id="_Compound_Path_2"
-                                                                data-name="&lt;Compound Path&gt;" class="cls-2"
-                                                                d="M50,81.23a7.22,7.22,0,0,0,6.79-4.8H62v-4.8H56.79a7.21,7.21,0,0,0-13.59,0H38v4.8h5.22A7.22,7.22,0,0,0,50,81.23Zm0-9.61A2.4,2.4,0,1,1,47.6,74,2.41,2.41,0,0,1,50,71.62Z">
-                                                            </path>
-                                                            <path id="_Path_" data-name="&lt;Path&gt;" class="cls-2"
-                                                                d="M38,57.21h4.8V62H38Z"></path>
-                                                            <path id="_Path_2" data-name="&lt;Path&gt;" class="cls-2"
-                                                                d="M57.21,57.21H62V62h-4.8Z"></path>
-                                                        </g>
-                                                    </g>
-                                                </svg>
-                                            </div>
-                                        </div>
-                                        <ul>
-                                            <li class="included">Open play</li>
-                                            <li class="included">Unlimited playtime</li>
-                                            <li class="included">Parent Supervision</li>
-                                            <li class="included">
-                                                Adult entry is free
-                                            </li>
-                                        </ul>
-                                        <div class="bt_bb_price_list_price">
-                                            <span class="bt_bb_price_list_currency"></span>
-                                            <div class="bt_bb_price_list_amount">
-                                                <div class="bt_bb_counter_holder">
-                                                    <span class="bt_bb_counter animate animated"
-                                                        data-digit-length="4"><span class="onedigit p4 d0"
-                                                            data-digit="F" style="
-                              transform: translateY(-443.984px);
-                            "><span class="n0"> &nbsp; </span><span class="n1"> &nbsp; </span><span class="n2"> &nbsp;
-                                                            </span><span class="n3"> &nbsp; </span><span class="n4">
-                                                                &nbsp; </span><span class="n5"> &nbsp; </span><span
-                                                                class="n6"> &nbsp; </span><span class="n7"> &nbsp;
-                                                            </span><span class="n8"> &nbsp; </span><span class="n9">
-                                                                &nbsp; </span><span class="n0 t">F</span></span><span
-                                                            class="onedigit p3 d0" data-digit="r" style="
-                              transform: translateY(-443.984px);
-                            "><span class="n0"> &nbsp; </span><span class="n1"> &nbsp; </span><span class="n2"> &nbsp;
-                                                            </span><span class="n3"> &nbsp; </span><span class="n4">
-                                                                &nbsp; </span><span class="n5"> &nbsp; </span><span
-                                                                class="n6"> &nbsp; </span><span class="n7"> &nbsp;
-                                                            </span><span class="n8"> &nbsp; </span><span class="n9">
-                                                                &nbsp; </span><span class="n0 t">r</span></span><span
-                                                            class="onedigit p2 d0" data-digit="e" style="
-                              transform: translateY(-443.984px);
-                            "><span class="n0"> &nbsp; </span><span class="n1"> &nbsp; </span><span class="n2"> &nbsp;
-                                                            </span><span class="n3"> &nbsp; </span><span class="n4">
-                                                                &nbsp; </span><span class="n5"> &nbsp; </span><span
-                                                                class="n6"> &nbsp; </span><span class="n7"> &nbsp;
-                                                            </span><span class="n8"> &nbsp; </span><span class="n9">
-                                                                &nbsp; </span><span class="n0 t">e</span></span><span
-                                                            class="onedigit p1 d0" data-digit="e" style="
-                              transform: translateY(-443.984px);
-                            "><span class="n0"> &nbsp; </span><span class="n1"> &nbsp; </span><span class="n2"> &nbsp;
-                                                            </span><span class="n3"> &nbsp; </span><span class="n4">
-                                                                &nbsp; </span><span class="n5"> &nbsp; </span><span
-                                                                class="n6"> &nbsp; </span><span class="n7"> &nbsp;
-                                                            </span><span class="n8"> &nbsp; </span><span class="n9">
-                                                                &nbsp; </span><span class="n0 t">e</span></span></span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_top_spacing_medium bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
                         <div class="bt_bb_column col-xxl-3 col-xl-3 col-xs-12 col-sm-12 col-md-12 col-lg-3 bt_bb_vertical_align_top bt_bb_align_left bt_bb_padding_normal bt_bb_animation_fade_in animate bt_bb_shape_inherit animated"
-                            style="z-index: 1" data-width="3">
-                            <div class="bt_bb_column_content">
-                                <div class="bt_bb_column_content_inner">
-                                    <div class="bt_bb_price_list btHasBgImage btHighlight bt_bb_colored_icon_color_scheme_9"
-                                        style="
-                                            transition-delay: 1600ms;
-                                            background-image: url(/assets/images/price_list_background.webp);
-                                            --icon-colored-icon-primary-color: #282828;
-                                            --icon-colored-icon-secondary-color: var(
-                                            --alternate-color
-                                            );
-                                        ">
-                                        <div class="bt_bb_price_list_content">
-                                            <div class="bt_bb_price_list_supertitle">
-                                                OPEN PLAY
-                                            </div>
-                                            <div class="bt_bb_price_list_title">
-                                                10 Months - 2 Year
-                                            </div>
-                                            <div class="bt_bb_price_list_colored_icon">
-                                                <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"
-                                                    viewBox="0 0 100 100">
-                                                    <defs>
-                                                        <style>
-                                                            .cls-1 {
-                                                                fill: #FFC821;
-                                                            }
-
-                                                            .cls-2 {
-                                                                fill: #333538;
-                                                            }
-                                                        </style>
-                                                    </defs>
-                                                    <title>_</title>
-                                                    <g id="_Group_" data-name="&lt;Group&gt;">
-                                                        <circle id="_Path_" data-name="&lt;Path&gt;" class="cls-1"
-                                                            cx="49.26" cy="31.25" r="12.1"
-                                                            transform="translate(-0.37 0.59) rotate(-0.68)"></circle>
-                                                        <g id="_Group_2" data-name="&lt;Group&gt;">
-                                                            <g id="_Group_3" data-name="&lt;Group&gt;">
-                                                                <g id="_Group_4" data-name="&lt;Group&gt;">
-                                                                    <path id="_Path_2" data-name="&lt;Path&gt;"
-                                                                        class="cls-2"
-                                                                        d="M43.67,54.85a8.55,8.55,0,0,0-17.1.2L31.76,55a3.36,3.36,0,0,1,6.72-.08Z">
-                                                                    </path>
-                                                                    <path id="_Path_3" data-name="&lt;Path&gt;"
-                                                                        class="cls-2"
-                                                                        d="M64.8,46a8.56,8.56,0,0,0-8.45,8.65l5.19-.06a3.36,3.36,0,0,1,6.72-.08l5.19-.06A8.56,8.56,0,0,0,64.8,46Z">
-                                                                    </path>
-                                                                    <path id="_Path_4" data-name="&lt;Path&gt;"
-                                                                        class="cls-2"
-                                                                        d="M50.19,70a9.37,9.37,0,0,1-8.08-4.5l-4.44,2.69a14.51,14.51,0,0,0,25-.3l-4.5-2.58a9.36,9.36,0,0,1-8,4.69Z">
-                                                                    </path>
-                                                                    <path id="_Compound_Path_"
-                                                                        data-name="&lt;Compound Path&gt;" class="cls-2"
-                                                                        d="M90.81,45.09a11.47,11.47,0,0,0-6-3.1A36.78,36.78,0,0,0,49.56,17l-1.74,0a7.59,7.59,0,0,1-7.67-7.49L35,9.62a12.7,12.7,0,0,0,2.59,7.55l-1.64,0A7.59,7.59,0,0,1,28.24,9.7l-5.19.06a12.79,12.79,0,0,0,8.9,12,36.72,36.72,0,0,0-17,21.05,11.53,11.53,0,0,0,.27,22.65,36.72,36.72,0,0,0,69.86-.83,11.53,11.53,0,0,0,5.75-19.55ZM83,59.67,81,59.73l-.49,1.89a31.53,31.53,0,0,1-60.85.73l-.53-1.87H17.19A6.37,6.37,0,0,1,10.9,54.2,6.33,6.33,0,0,1,17,47.79L19,47.73l.49-1.89A31.57,31.57,0,0,1,49.62,22.21a8.51,8.51,0,1,1-8.4,8.61L36,30.88A13.7,13.7,0,1,0,62,24.58,31.54,31.54,0,0,1,80.33,45.12L80.86,47h1.95A6.34,6.34,0,0,1,83,59.67Z">
-                                                                    </path>
-                                                                </g>
-                                                            </g>
-                                                        </g>
-                                                    </g>
-                                                </svg>
-                                            </div>
-                                        </div>
-                                        <ul>
-                                            <li class="included">Socks Only</li>
-                                            <li class="included">Unlimited playtime</li>
-                                            <li class="included">Parent Supervision</li>
-                                            <li class="included">Sibling discount</li>
-                                        </ul>
-                                        <div class="bt_bb_price_list_price">
-                                            <span class="bt_bb_price_list_currency">$</span>
-                                            <div class="bt_bb_price_list_amount">
-                                                <div class="bt_bb_counter_holder">
-                                                    <span class="bt_bb_counter animate animated"
-                                                        data-digit-length="2"><span class="onedigit p2 d1"
-                                                            data-digit="1" style="
-                              transform: translateY(-44.3984px);
-                            "><span class="n0">0</span><span class="n1">1</span><span class="n2">2</span><span
-                                                                class="n3">3</span><span class="n4">4</span><span
-                                                                class="n5">5</span><span class="n6">6</span><span
-                                                                class="n7">7</span><span class="n8">8</span><span
-                                                                class="n9">9</span><span class="n0">0</span></span><span
-                                                            class="onedigit p1 d0" data-digit="0" style="
-                              transform: translateY(-443.984px);
-                            "><span class="n0">0</span><span class="n1">1</span><span class="n2">2</span><span
-                                                                class="n3">3</span><span class="n4">4</span><span
-                                                                class="n5">5</span><span class="n6">6</span><span
-                                                                class="n7">7</span><span class="n8">8</span><span
-                                                                class="n9">9</span><span
-                                                                class="n0">0</span></span></span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_top_spacing_medium bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bt_bb_column col-xxl-3 col-xl-3 col-xs-12 col-sm-12 col-md-12 col-lg-3 bt_bb_vertical_align_top bt_bb_align_left bt_bb_padding_normal bt_bb_animation_fade_in animate animated"
                             data-width="3">
                             <div class="bt_bb_column_content">
                                 <div class="bt_bb_column_content_inner">
-                                    <div class="bt_bb_price_list bt_bb_color_scheme_5 bt_bb_colored_icon_color_scheme_7"
-                                        style="
-                    background-color: rgb(255, 255, 255);
-                    --primary-color: #282828;
-                    --secondary-color: var(--accent-color);
-                    --icon-colored-icon-primary-color: var(
-                      --alternate-color
-                    );
-                    --icon-colored-icon-secondary-color: #282828;
-                  ">
+                                    <div class="bt_bb_price_list {{ "btHasBgImage btHighlight" if item.selected else "" }} bt_bb_colored_icon_color_scheme_9"
+                                        {% if item.selected %}
+                                        style="transition-delay: 1600ms;background-image: url(/assets/images/price_list_background.webp);--icon-colored-icon-primary-color: #282828;--icon-colored-icon-secondary-color: var(--alternate-color);"
+                                        {% else %}
+                                        style="background-color: rgb(255, 255, 255);--primary-color: #282828;--secondary-color: var(--accent-color);--icon-colored-icon-primary-color: #282828;--icon-colored-icon-secondary-color: var(--alternate-color);"
+                                        {% endif %}>
                                         <div class="bt_bb_price_list_content">
                                             <div class="bt_bb_price_list_supertitle">
-                                                OPEN PLAY
+                                                {{ item.subtitle }}
                                             </div>
                                             <div class="bt_bb_price_list_title">
-                                                2 - 6 Years
+                                                {{ item.title }}
                                             </div>
                                             <div class="bt_bb_price_list_colored_icon">
-                                                <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg"
-                                                    viewBox="0 0 100 100">
-                                                    <defs>
-                                                        <style>
-                                                            .cls-1 {
-                                                                fill: #333538;
-                                                            }
-
-                                                            .cls-2 {
-                                                                fill: #ffb739;
-                                                            }
-                                                        </style>
-                                                    </defs>
-                                                    <title>_</title>
-                                                    <g id="_Group_" data-name="&lt;Group&gt;">
-                                                        <g id="_Group_2" data-name="&lt;Group&gt;">
-                                                            <g id="_Group_3" data-name="&lt;Group&gt;">
-                                                                <path id="_Compound_Path_"
-                                                                    data-name="&lt;Compound Path&gt;" class="cls-1"
-                                                                    d="M91,35a4.66,4.66,0,0,1-4.65-4.65v-4a12.46,12.46,0,0,0-22.86-6.87,27.48,27.48,0,0,0-11.38-2.45H47.88a27.48,27.48,0,0,0-11.38,2.45,12.46,12.46,0,0,0-22.85,6.87v4A4.66,4.66,0,0,1,9,35v4.8H20.68a27.7,27.7,0,0,0-.43,4.88v3.55H18.38a8,8,0,0,0,0,15.91h2.48A27.69,27.69,0,0,0,47.88,86h4.23a27.69,27.69,0,0,0,27-21.86h2.48a8,8,0,0,0,0-15.91H79.75V44.73a27.7,27.7,0,0,0-.43-4.88H91ZM52.11,21.9A22.87,22.87,0,0,1,74.82,42.33H73.2A12.8,12.8,0,0,1,60.41,29.54H55.6A12.8,12.8,0,0,1,42.82,42.33H25.18A22.87,22.87,0,0,1,47.88,21.9ZM17.23,35a9.4,9.4,0,0,0,1.23-4.65v-4a7.66,7.66,0,0,1,13.85-4.5A27.79,27.79,0,0,0,22,35Zm1.15,24.33a3.15,3.15,0,0,1,0-6.3h1.87v5.33c0,.33,0,.65,0,1H18.38ZM52.11,81.24H47.88A22.86,22.86,0,0,1,25,58.41V47.13H42.82A17.6,17.6,0,0,0,58,38.41,17.6,17.6,0,0,0,73.2,47.13h1.75V58.41A22.86,22.86,0,0,1,52.11,81.24Zm29.5-28.16a3.15,3.15,0,0,1,0,6.3H79.73c0-.32,0-.65,0-1V53.08h1.87ZM78,35A27.78,27.78,0,0,0,67.69,21.91a7.66,7.66,0,0,1,13.85,4.5v4A9.4,9.4,0,0,0,82.77,35Z">
-                                                                </path>
-                                                                <path id="_Path_" data-name="&lt;Path&gt;" class="cls-1"
-                                                                    d="M37.15,52.37h4.8v4.81h-4.8Z"></path>
-                                                                <path id="_Path_2" data-name="&lt;Path&gt;"
-                                                                    class="cls-1" d="M58,52.37h4.8v4.81H58Z"></path>
-                                                                <path id="_Path_3" data-name="&lt;Path&gt;"
-                                                                    class="cls-1"
-                                                                    d="M50,70.19a5.13,5.13,0,0,1-5.12-5.12h-4.8a9.93,9.93,0,1,0,19.86,0h-4.8A5.13,5.13,0,0,1,50,70.19Z">
-                                                                </path>
-                                                            </g>
-                                                        </g>
-                                                        <path id="_Path_4" data-name="&lt;Path&gt;" class="cls-2"
-                                                            d="M52.14,21.9A22.87,22.87,0,0,1,74.85,42.33H73.22A12.8,12.8,0,0,1,60.44,29.54h-4.8A12.8,12.8,0,0,1,42.84,42.33H25.2A22.87,22.87,0,0,1,47.91,21.9Z">
-                                                        </path>
-                                                        <path id="_Path_5" data-name="&lt;Path&gt;" class="cls-2"
-                                                            d="M17.26,35a9.4,9.4,0,0,0,1.23-4.65v-4a7.66,7.66,0,0,1,13.85-4.5A27.79,27.79,0,0,0,22,35Z">
-                                                        </path>
-                                                        <path id="_Path_6" data-name="&lt;Path&gt;" class="cls-2"
-                                                            d="M78,35A27.78,27.78,0,0,0,67.72,21.91a7.66,7.66,0,0,1,13.85,4.5v4A9.4,9.4,0,0,0,82.8,35Z">
-                                                        </path>
-                                                    </g>
-                                                </svg>
+                                                
                                             </div>
                                         </div>
                                         <ul>
-                                            <li class="included">Socks Only</li>
-                                            <li class="included">Unlimited playtime</li>
-                                            <li class="included">Parent Supervision</li>
-                                            <li class="included">Sibling discount</li>
+                                            {% for feature in item.features %}
+                                            <li class="included">{{ feature }}</li>
+                                            {% endfor %}
                                         </ul>
                                         <div class="bt_bb_price_list_price">
-                                            <span class="bt_bb_price_list_currency">$</span>
-                                            <div class="bt_bb_price_list_amount">
-                                                <div class="bt_bb_counter_holder">
-                                                    <span class="bt_bb_counter animate animated"
-                                                        data-digit-length="2"><span class="onedigit p2 d1"
-                                                            data-digit="1" style="
-                              transform: translateY(-44.3984px);
-                            "><span class="n0">0</span><span class="n1">1</span><span class="n2">2</span><span
-                                                                class="n3">3</span><span class="n4">4</span><span
-                                                                class="n5">5</span><span class="n6">6</span><span
-                                                                class="n7">7</span><span class="n8">8</span><span
-                                                                class="n9">9</span><span class="n0">0</span></span><span
-                                                            class="onedigit p1 d2" data-digit="2" style="
-                              transform: translateY(-88.7968px);
-                            "><span class="n0">0</span><span class="n1">1</span><span class="n2">2</span><span
-                                                                class="n3">3</span><span class="n4">4</span><span
-                                                                class="n5">5</span><span class="n6">6</span><span
-                                                                class="n7">7</span><span class="n8">8</span><span
-                                                                class="n9">9</span><span
-                                                                class="n0">0</span></span></span>
-                                                </div>
-                                            </div>
+                                            <span class="bt_bb_price_list_currency">Rp. {{ item.price }}</span>
                                         </div>
                                     </div>
                                     <div
@@ -412,6 +79,7 @@
                                 </div>
                             </div>
                         </div>
+                        {% endfor %}
                     </div>
                 </div>
             </div>

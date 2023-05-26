@@ -1,3 +1,5 @@
+{% from "icon/macro.html" import icon %}
+
 <section id="bt_bb_section6469e000e5a67"
   class="bt_bb_section bt_bb_layout_wide bt_bb_vertical_align_top bt_bb_top_spacing_none bt_bb_bottom_spacing_none"
   style="background-color: rgb(250, 245, 242)">
@@ -44,107 +46,44 @@
                         class="bt_bb_headline_content"><span>{{ config.about_us.header }}</span></span>
                     </h2>
                   </header>
-                  <div
-                    class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_ bt_bb_bottom_spacing_normal bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                    <div class="bt_bb_separator_v2_inner">
-                      <span class="bt_bb_separator_v2_inner_before"></span><span
-                        class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                          class="bt_bb_icon_holder"></span></span><span class="bt_bb_separator_v2_inner_after"></span>
-                    </div>
-                  </div>
+
+                  {% include "separator.html" %}
+
                   <div class="bt_bb_text" style="opacity: 0.8">
                     <p>{{ config.about_us.content }}</p>
                   </div>
-                  <div
-                    class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_40 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                    <div class="bt_bb_separator_v2_inner">
-                      <span class="bt_bb_separator_v2_inner_before"></span><span
-                        class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                          class="bt_bb_icon_holder"></span></span><span class="bt_bb_separator_v2_inner_after"></span>
-                    </div>
-                  </div>
+
+                  {% include "separator.html" %}
+
                   <div class="bt_bb_row_inner" data-structure="6-6">
-                    <div class="bt_bb_service bt_bb_style_outline bt_bb_semitransparent_text bt_bb_shape_circle btNoSupertitle bt_bb_title_size_huge bt_bb_border_visible bt_bb_colored_icon_color_scheme_9 bt_bb_animation_fade_in bt_bb_animation_move_up animate animated bt_bb_size_xlarge bt_bb_align_inherit"
-                                        style="
-                                        max-width: 440px;
-                                        --icon-colored-icon-primary-color: #282828;
-                                        --icon-colored-icon-secondary-color: var(
-                                            --alternate-color
-                                        );
-                                        ">
-                                        <a href="{{ config.location.map }}">
-                                            <div class="bt_bb_service_colored_icon">
-                                                <span><svg id="Layer_1" data-name="Layer 1"
-                                                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-                                                        <defs>
-                                                            <style>
-                                                                .cls-1 {
-                                                                    fill: #ffb129;
-                                                                }
+                    <div
+                      class="bt_bb_service bt_bb_style_outline bt_bb_semitransparent_text bt_bb_shape_circle btNoSupertitle bt_bb_title_size_huge bt_bb_border_visible bt_bb_colored_icon_color_scheme_9 bt_bb_animation_fade_in bt_bb_animation_move_up animate animated bt_bb_size_xlarge bt_bb_align_inherit"
+                      style="max-width: 440px;--icon-colored-icon-primary-color: #282828;--icon-colored-icon-secondary-color: var(--alternate-color);">
+                      <a href="{{ config.location.map }}">
+                        <div class="bt_bb_service_colored_icon">
+                          <span>{{ icon("location") }}</span>
+                        </div>
+                      </a>
 
-                                                                .cls-2 {
-                                                                    fill: #333538;
-                                                                }
-                                                            </style>
-                                                        </defs>
-                                                        <title>_</title>
-                                                        <path id="_Path_" data-name="<Path>" class="cls-1"
-                                                            d="M49.56,51.82a9.61,9.61,0,1,1,9.61-9.61A9.62,9.62,0,0,1,49.56,51.82Z">
-                                                        </path>
-                                                        <path id="_Compound_Path_" data-name="<Compound Path>"
-                                                            class="cls-2"
-                                                            d="M49.28,57a15,15,0,1,1,15-15A15,15,0,0,1,49.28,57Zm0-24a9,9,0,1,0,9,9A9,9,0,0,0,49.28,33Z">
-                                                        </path>
-                                                        <path id="_Compound_Path_2" data-name="<Compound Path>"
-                                                            class="cls-2"
-                                                            d="M47.39,89.37a143.46,143.46,0,0,1-15-14.86C22,62.65,17,52,17,42.91V42a32.5,32.5,0,1,1,65,0v.91c0,9.11-5.27,19.74-15.6,31.6A134.48,134.48,0,0,1,51.18,89.37l-1.9,1.53Zm2.11-74A26.55,26.55,0,0,0,23,42v.91C23,58.53,43.11,77.52,49.33,83l0,.12L49.5,83C55.71,77.52,76,58.53,76,42.91V42A26.55,26.55,0,0,0,49.5,15.36Z">
-                                                        </path>
-                                                    </svg>
-                                                </span>
-                                            </div>
-                                        </a>
-
-                                        <div class="bt_bb_service_content hero-link">
-                                            <div class="bt_bb_service_content_title">
-                                                Location
-                                            </div>
-                                            <a href="{{ config.location.map }}">
-                                                <div class="bt_bb_service_content_text">
-                                                    {{ config.location.address }}<br />
-                                                    {{ config.location.city }}
-                                                </div>
-                                            </a>
-                                        </div>
-                                    </div>
-
-                                    <div
-                                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_ bt_bb_bottom_spacing_normal bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                                        <div class="bt_bb_separator_v2_inner">
-                                            <span class="bt_bb_separator_v2_inner_before"></span><span
-                                                class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                                    class="bt_bb_icon_holder"></span></span><span
-                                                class="bt_bb_separator_v2_inner_after"></span>
-                                        </div>
-                                    </div>
-                    
-                  </div>
-                  <div
-                    class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_50 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                    <div class="bt_bb_separator_v2_inner">
-                      <span class="bt_bb_separator_v2_inner_before"></span><span
-                        class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                          class="bt_bb_icon_holder"></span></span><span class="bt_bb_separator_v2_inner_after"></span>
+                      <div class="bt_bb_service_content hero-link">
+                        <div class="bt_bb_service_content_title">
+                          Location
+                        </div>
+                        <a href="{{ config.location.map }}">
+                          <div class="bt_bb_service_content_text">
+                            {{ config.location.address }}<br />
+                            {{ config.location.city }}
+                          </div>
+                        </a>
+                      </div>
                     </div>
+
+                    {% include "separator.html" %}
+
                   </div>
-                  
-                  <div
-                    class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_bottom_spacing_medium bt_bb_icon_size_normal bt_bb_text_size_normal bt_bb_separator_v2_without_content">
-                    <div class="bt_bb_separator_v2_inner">
-                      <span class="bt_bb_separator_v2_inner_before"></span><span
-                        class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                          class="bt_bb_icon_holder"></span></span><span class="bt_bb_separator_v2_inner_after"></span>
-                    </div>
-                  </div>
+                  {% include "separator.html" %}
+
+                  {% include "separator.html" %}
                 </div>
               </div>
             </div>
