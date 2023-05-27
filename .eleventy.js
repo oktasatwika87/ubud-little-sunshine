@@ -2,7 +2,7 @@ const markdownIt = require("markdown-it");
 
 module.exports = config => {
     config.addPassthroughCopy("src/assets");
-    //config.addPassthroughCopy("src/admin");
+    config.addPassthroughCopy("src/admin");
     const md = new markdownIt({
         html: true,
     });

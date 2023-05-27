@@ -1,0 +1,41 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "src/assets/img"
+public_folder: "/assets/img"
+search: false
+
+collections:
+  - name: "config"
+    label: "Ubud Little Sunshine Admin Site"
+    editor:
+      preview: false
+    files:
+      - name: "contact"
+        label: "Contact"
+        file: "src/_data/contact.json"
+        fields:
+          - name: "address"
+            label: "Address"
+          - name: "city"
+            label: "City"
+          - name: "map"
+            label: "Google Map Link"
+          - name: "phone"
+            label: "Cell Phone"
+          - name: "whatsapp_link"
+            label: "Whatsapp Link"
+
+      - name: "about_us"
+        label: "About Us"
+        file: "src/_data/about_us.json"
+        fields:
+          - name: "header"
+            label: "Company Name"
+          - name: "slogan"
+            label: "Slogan"
+          - name: "content"
+            label: "About Us"
+            widget: text
+      
