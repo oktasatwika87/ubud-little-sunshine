@@ -8,7 +8,7 @@ search: false
 
 collections:
   - name: "config"
-    label: "Ubud Little Sunshine Admin Site"
+    label: "Admin Site"
     editor:
       preview: false
     files:
@@ -71,8 +71,10 @@ collections:
             label: "Our Services"
             widget: list
             fields:
+              - name: "title"
+                label: "Title"
               - name: "icon"
-                label: "Icon Name"
+                label: "Icon"
                 widget: select
                 options: 
                   - label: "Ball"
@@ -87,9 +89,20 @@ collections:
                     value: location
                   - label: Pencil 
                     value: pencil 
-              - name: "title"
-                label: "Title"
               - name: "description"
                 label: "Description"
                 widget: text
+      
+      - name: "gallery"
+        label: "Image Gallery"
+        file: "src/_data/gallery.json"
+        fields:
+          - name: gallery
+            label: "Image Gallery"
+            widget: list
+            fields:
+              - name: "url"
+                label: "Image"
+                widget: image
+              
       

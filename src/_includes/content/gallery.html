@@ -58,7 +58,7 @@ style="background-color: rgb(250, 245, 242)"
           class="bt_bb_row bt_bb_column_gap_15 bt_bb_negative_margin_"
           data-structure="3-3-3-3"
         >
-          {% for img in gallery %}
+          {% for img in gallery.gallery %}
           <div
             class="bt_bb_column col-xxl-3 col-xl-3 col-xs-12 col-sm-12 col-md-6 col-lg-6 bt_bb_vertical_align_top bt_bb_animation_fade_in animate bt_bb_shape_inherit animated bt_bb_align_left bt_bb_padding_normal"
             data-width="3"
@@ -69,13 +69,13 @@ style="background-color: rgb(250, 245, 242)"
                   class="bt_bb_image bt_bb_shape_soft-rounded bt_bb_target_lightbox bt_bb_use_lightbox bt_bb_hover_style_simple bt_bb_content_display_always bt_bb_content_align_middle bt_bb_align_inherit"
                 >
                   <a
-                    href="{{ img }}"
+                    href="{{ img.url }}"
                     target="_blank"
                     title="inner_image_01"
                     ><img
                       width="1000"
                       height="1000"
-                      src="{{ img }}"
+                      src="{{ img.url }}"
                       class="attachment-full size-full"
                       decoding="async"
                       loading="lazy"

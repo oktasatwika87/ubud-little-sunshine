@@ -1,6 +1,16 @@
-[
-    "/assets/images/inner_image_01.webp",
-    "/assets/images/inner_image_02.webp",
-    "/assets/images/inner_image_03.webp",
-    "/assets/images/inner_image_04.webp"
-]
+{
+    "gallery": [
+        {
+            "url": "/assets/images/inner_image_01.webp"
+        },
+        {
+            "url": "/assets/images/inner_image_02.webp"
+        },
+        {
+            "url": "/assets/images/inner_image_03.webp"
+        },
+        {
+            "url": "/assets/images/inner_image_04.webp"
+        }
+    ]
+}
