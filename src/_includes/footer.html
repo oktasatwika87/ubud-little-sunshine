@@ -21,7 +21,7 @@
                             --primary-color: #ffffff;
                             --secondary-color: var(--accent-color);
                           ">
-                        <a href="{{ config.social.facebook }}" target="_blank" data-ico-fontawesome=""
+                        <a href="{{ social.facebook }}" target="_blank" data-ico-fontawesome=""
                           class="bt_bb_icon_holder"></a>
                       </div>
                       <div
@@ -30,17 +30,17 @@
                             --primary-color: #ffffff;
                             --secondary-color: var(--accent-color);
                           ">
-                        <a href="{{ config.social.instagram }}" target="_blank" data-ico-fontawesome=""
+                        <a href="{{ social.instagram }}" target="_blank" data-ico-fontawesome=""
                           class="bt_bb_icon_holder"></a>
                       </div>
-                      {% if config.social.tiktok %}
+                      {% if social.tiktok %}
                       <div
                         class="bt_bb_icon bt_bb_color_scheme_6 bt_bb_style_filled bt_bb_shape_circle bt_bb_size_normal bt_bb_align_inherit"
                         style="
                             --primary-color: #ffffff;
                             --secondary-color: var(--accent-color);
                           ">
-                        <a href="{{ config.social.tiktok }}" target="_blank" data-ico-fontawesome6brands=""
+                        <a href="{{ social.tiktok }}" target="_blank" data-ico-fontawesome6brands=""
                           class="bt_bb_icon_holder"></a>
                       </div>
                       {% endif %}
@@ -55,7 +55,7 @@
                       </div>
                       <div class="bt_bb_text" style="opacity: 0.8">
                         <p>
-                         {{ config.about_us.content }}
+                         {{ about_us.content }}
                         </p>
                       </div>
                       <div
@@ -99,7 +99,7 @@
                                   class="bt_bb_separator_v2_inner_after"></span>
                               </div>
                             </div>
-                            {% for key, item in config.working_hours %}
+                            {% for key, item in working_hours %}
                             <div class="bt_bb_text" style="opacity: 0.8; line-height: 1">
                               <p>{{ key }} : {{ item }}</p>
                             </div>
@@ -149,8 +149,8 @@
                                     --accent-color
                                   );
                                 ">
-                                <a href="{{ config.location.map }}">
-                                  <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>{{ config.location.address }}, {{ config.location.city }}</span></span>
+                                <a href="{{ contact.map }}">
+                                  <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>{{ contact.address }}, {{ contact.city }}</span></span>
                                 </a>
                             </div>
                             <div
@@ -172,7 +172,7 @@
                                     --accent-color
                                   );
                                 ">
-                                <a href="{{ config.phone.whatsapp }}"><span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>{{ config.phone.number }}</span></span></a>
+                                <a href="{{ contact.whatsapp_link }}"><span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>{{ contact.phone }}</span></span></a>
                             </div>
                             <div
                               class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
@@ -193,9 +193,9 @@
                                     --accent-color
                                   );
                                 ">
-                                <a href="mailto:{{ config.email }}">
+                                <a href="mailto:{{ contact.email }}">
                                   <span data-ico-remixiconsbusiness=""
-                                  class="bt_bb_icon_holder"><span>{{ config.email }}</span></span></a>
+                                  class="bt_bb_icon_holder"><span>{{ contact.email }}</span></span></a>
                               
                             </div>
                           </div>

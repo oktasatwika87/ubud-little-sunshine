@@ -43,14 +43,14 @@
                   ">
                     <h2 class="bt_bb_headline_tag">
                       <span class="bt_bb_headline_superheadline">ABOUT US</span><span
-                        class="bt_bb_headline_content"><span>{{ config.about_us.header }}</span></span>
+                        class="bt_bb_headline_content"><span>{{ about_us.header }}</span></span>
                     </h2>
                   </header>
 
                   {% include "separator.html" %}
 
                   <div class="bt_bb_text" style="opacity: 0.8">
-                    <p>{{ config.about_us.content }}</p>
+                    <p>{{ about_us.content }}</p>
                   </div>
 
                   {% include "separator.html" %}
@@ -59,7 +59,7 @@
                     <div
                       class="bt_bb_service bt_bb_style_outline bt_bb_semitransparent_text bt_bb_shape_circle btNoSupertitle bt_bb_title_size_huge bt_bb_border_visible bt_bb_colored_icon_color_scheme_9 bt_bb_animation_fade_in bt_bb_animation_move_up animate animated bt_bb_size_xlarge bt_bb_align_inherit"
                       style="max-width: 440px;--icon-colored-icon-primary-color: #282828;--icon-colored-icon-secondary-color: var(--alternate-color);">
-                      <a href="{{ config.location.map }}">
+                      <a href="{{ contact.map }}">
                         <div class="bt_bb_service_colored_icon">
                           <span>{{ icon("location") }}</span>
                         </div>
@@ -69,10 +69,10 @@
                         <div class="bt_bb_service_content_title">
                           Location
                         </div>
-                        <a href="{{ config.location.map }}">
+                        <a href="{{ contact.map }}">
                           <div class="bt_bb_service_content_text">
-                            {{ config.location.address }}<br />
-                            {{ config.location.city }}
+                            {{ contact.address }}<br />
+                            {{ contact.city }}
                           </div>
                         </a>
                       </div>

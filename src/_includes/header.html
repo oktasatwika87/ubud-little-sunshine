@@ -18,18 +18,18 @@
         <div class="menuPort">
           <div class="topBarInMenu">
             <div class="topBarInMenuCell">
-              <a href="{{ config.social.facebook }}" target="_blank" class="btIconWidget btAccentIconWidget">
+              <a href="{{ social.facebook }}" target="_blank" class="btIconWidget btAccentIconWidget">
                 <div class="btIconWidgetIcon">
                   <span data-ico-remixicons-logos="" class="bt_bb_icon_holder"></span>
                 </div>
               </a>
-              <a href="{{ config.social.instagram }}" target="_blank" class="btIconWidget btAccentIconWidget">
+              <a href="{{ social.instagram }}" target="_blank" class="btIconWidget btAccentIconWidget">
                 <div class="btIconWidgetIcon">
                   <span data-ico-remixicons-logos="" class="bt_bb_icon_holder"></span>
                 </div>
               </a>
-              {% if config.social.tiktok %}
-              <a href="{{ config.social.tiktok }}" target="_blank" class="btIconWidget btAccentIconWidget">
+              {% if social.tiktok %}
+              <a href="{{ social.tiktok }}" target="_blank" class="btIconWidget btAccentIconWidget">
                 <div class="btIconWidgetIcon">
                   <span data-ico-fontawesome6brands="" class="bt_bb_icon_holder"></span>
                 </div>
@@ -41,8 +41,8 @@
                     --primary-color: var(--dark-font-color);
                     --secondary-color: var(--accent-color);
                   ">
-                <a href="{{ config.phone.whatsapp }}" target="_blank" class="bt_bb_link"><span
-                    class="bt_bb_button_text">{{ config.phone.number }}</span><span data-ico-remixiconsdevice=""
+                <a href="{{ contact.whatsapp_link }}" target="_blank" class="bt_bb_link"><span
+                    class="bt_bb_button_text">{{ contact.phone }}</span><span data-ico-remixiconsdevice=""
                     class="bt_bb_icon_holder"></span></a>
               </div>
             </div>

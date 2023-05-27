@@ -22,7 +22,7 @@
                                     <header
                                         class="bt_bb_headline bt_bb_dash_none bt_bb_animation_fade_in bt_bb_animation_move_up animate animated bt_bb_size_extrahuge bt_bb_align_inherit">
                                         <h1 class="bt_bb_headline_tag">
-                                            <span class="bt_bb_headline_content"><span>{{ config.title | safe
+                                            <span class="bt_bb_headline_content"><span>{{ about_us.slogan | safe
                                                     }}</span></span>
                                         </h1>
                                     </header>
@@ -37,7 +37,7 @@
                                             --alternate-color
                                         );
                                         ">
-                                        <a href="{{ config.phone.whatsapp }}">
+                                        <a href="{{ contact.whatsapp_link }}">
                                             <div class="bt_bb_service_colored_icon">
                                                 <span>
                                                     {{ icon("pencil") }}
@@ -49,9 +49,9 @@
                                             <div class="bt_bb_service_content_title">
                                                 Book Now
                                             </div>
-                                            <a href="{{ config.phone.whatsapp }}">
+                                            <a href="{{ contact.whatsapp_link }}">
                                                 <div class="bt_bb_service_content_text">
-                                                    {{ config.phone.number }}
+                                                    {{ contact.phone }}
                                                 </div>
                                             </a>
                                         </div>
