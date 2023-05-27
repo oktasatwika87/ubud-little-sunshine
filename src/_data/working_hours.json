@@ -1,4 +1,8 @@
+[{
+    "day": "Mon - Fri",
+    "hours": "10 AM - 12 PM"
+},
 {
-    "Mon - Fri": "10 AM - 12 PM",
-    "Sat - Sun": "Closed"
-}
+    "day": "Sat - Sun",
+    "hours": "Closed"
+}]

@@ -83,20 +83,20 @@
                             class="bt_bb_working_hours"
                             style="max-width: 440px"
                           >
-                            {% for key, item in working_hours %}
+                            {% for item in working_hours %}
                             <div class="bt_bb_working_hours_inner">
                               <div class="bt_bb_working_hours_inner_day">
                                 <div
                                   class="bt_bb_working_hours_inner_day_value"
                                 >
-                                  {{ key }}
+                                  {{ item.day }}
                                 </div>
                               </div>
                               <div class="bt_bb_working_hours_inner_time">
                                 <div
                                   class="bt_bb_working_hours_inner_time_value"
                                 >
-                                  {{ item }}
+                                  {{ item.hours }}
                                 </div>
                               </div>
                             </div>
