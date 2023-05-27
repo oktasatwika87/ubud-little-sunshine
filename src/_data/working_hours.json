@@ -1,8 +1,12 @@
-[{
-    "day": "Mon - Fri",
-    "hours": "10 AM - 12 PM"
-},
 {
-    "day": "Sat - Sun",
-    "hours": "Closed"
-}]
+    "working_hours": [
+        {
+            "day": "Mon - Fri",
+            "hours": "10 AM - 12 PM"
+        },
+        {
+            "day": "Sat - Sun",
+            "hours": "Closed"
+        }
+    ]
+}

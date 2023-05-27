@@ -1,22 +1,24 @@
-[
-    {
-        "icon": "fan",
-        "title": "Open Play",
-        "description": "Interactive fitness attractions designed to improve your child’s motor skills."
-    },
-    {
-        "icon": "birthday",
-        "title": "Birthday Parties",
-        "description": "Interactive fitness attractions designed to improve your child’s motor skills."
-    },
-    {
-        "icon": "ball",
-        "title": "Private Plays",
-        "description": "Interactive fitness attractions designed to improve your child’s motor skills."
-    },
-    {
-        "icon": "coffee",
-        "title": "Parents Corner",
-        "description": "Interactive fitness attractions designed to improve your child’s motor skills."
-    }
-]
+{
+    "services": [
+        {
+            "icon": "fan",
+            "title": "Open Play",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        },
+        {
+            "icon": "birthday",
+            "title": "Birthday Parties",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        },
+        {
+            "icon": "ball",
+            "title": "Private Plays",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        },
+        {
+            "icon": "coffee",
+            "title": "Parents Corner",
+            "description": "Interactive fitness attractions designed to improve your child’s motor skills."
+        }
+    ]
+}

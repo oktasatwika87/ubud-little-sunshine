@@ -42,12 +42,15 @@ collections:
       - name: "working_hours"
         label: "Working Hours"
         file: "src/_data/working_hours.json"
-        widget: list
         fields:
-          - name: "day"
-            label: "Day or Day Range"
-          - name: "hours"
-            label: "Hours"
+          - name: working_hours
+            label: "Working Hours"
+            widget: list
+            fields:
+              - name: "day"
+                label: "Day or Day Range"
+              - name: "hours"
+                label: "Hours"
 
       - name: "social"
         label: "Social Media Accounts"
@@ -63,27 +66,30 @@ collections:
       - name: "services"
         label: "Our Services"
         file: "src/_data/services.json"
-        widget: list
         fields:
-          - name: "icon"
-            label: "Icon Name"
-            widget: select
-            options: 
-              - label: "Ball"
-                value: ball 
-              - label: Birthday
-                value: birthday 
-              - label: Coffee
-                value: coffee 
-              - label: Fan 
-                value: fan 
-              - label: Location
-                value: location
-              - label: Pencil 
-                value: pencil 
-          - name: "title"
-            label: "Title"
-          - name: "description"
-            label: "Description"
-            widget: text
+          - name: services 
+            label: "Our Services"
+            widget: list
+            fields:
+              - name: "icon"
+                label: "Icon Name"
+                widget: select
+                options: 
+                  - label: "Ball"
+                    value: ball 
+                  - label: Birthday
+                    value: birthday 
+                  - label: Coffee
+                    value: coffee 
+                  - label: Fan 
+                    value: fan 
+                  - label: Location
+                    value: location
+                  - label: Pencil 
+                    value: pencil 
+              - name: "title"
+                label: "Title"
+              - name: "description"
+                label: "Description"
+                widget: text
       
