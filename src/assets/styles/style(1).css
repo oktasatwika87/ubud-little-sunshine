@@ -828,7 +828,7 @@ h3,
 h4,
 h5,
 h6 {
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     font-weight: 700;
     }
 h1:after,
@@ -995,7 +995,7 @@ h6 {
 /* Blockquotes*/
 blockquote {
     display: block;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     margin: 1em 0;
     font-size: 1.6em;
     line-height: 1.6;
@@ -2099,7 +2099,7 @@ body.btNoSidebar .woocommerce p.return-to-shop:last-child {
 
 /* Logo and triggers */
 .btTextLogo {
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     font-size: 2em;
     font-weight: 800;
     z-index: 6;
@@ -5620,7 +5620,7 @@ body.btNoSidebar .btPrevNextNav {
     font-weight: 900;
     }
 .btPrevNextNav .btPrevNext .btPrevNextItem .btPrevNextTitle {
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     font-size: 1.2rem;
     -webkit-transition: color 200ms ease;
     -moz-transition: color 200ms ease;
@@ -7420,7 +7420,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
     border-collapse: collapse;
     }
 .widget_calendar table caption {
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     padding: 5px;
     color: #fff;
     background: #006633;
@@ -7573,7 +7573,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 .widget_rss li a.rsswidget {
     font-size: 1.2rem;
     line-height: 1.2;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .btHeadingWeight_default .widget_rss li a.rsswidget {
     font-weight: normal;
@@ -8148,7 +8148,7 @@ body:not(.btNoDashInSidebar) .btTopBox > h4:after {
 /* Product widgets */
 .widget_recent_reviews {
     font-size: 1em;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     line-height: 1.4;
     }
 .btHeadingWeight_default .widget_recent_reviews {
@@ -12636,7 +12636,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .bt_bb_price_list .bt_bb_price_list_content .bt_bb_price_list_title {
     font-size: 1.8rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     display: block;
     background-color: transparent !important;
     padding: 0 0 1.5rem;
@@ -12784,7 +12784,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     }
 .bt_bb_price_list .bt_bb_price_list_price {
     margin: 0;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .btHeadingWeight_default .bt_bb_price_list .bt_bb_price_list_price {
     font-weight: normal;
@@ -13171,7 +13171,7 @@ section.bt_bb_layout_boxed_limit_1400 {
     opacity: .9;
     }
 .bt_bb_latest_posts .bt_bb_latest_posts_item .bt_bb_latest_posts_item_inner .bt_bb_latest_posts_item_media .bt_bb_latest_posts_item_date {
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     padding: 1em;
     position: absolute;
     top: 0;
@@ -14497,7 +14497,7 @@ button.slick-arrow.slick-prev:before {
 
 /* Countdown */
 .bt_bb_countdown.btCounterHolder {
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .bt_bb_countdown.btCounterHolder > span > span {
     vertical-align: middle;
@@ -15970,7 +15970,7 @@ button.mfp-arrow-right:after {
 .bt_bb_progress_bar_advanced .bt_bb_progress_bar_advanced_bar_text span {
     font-size: 3em;
     line-height: 1;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .btHeadingWeight_default .bt_bb_progress_bar_advanced .bt_bb_progress_bar_advanced_bar_text span {
     font-weight: normal;
@@ -16179,7 +16179,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_title {
     font-size: 1.5334rem;
     line-height: 1.3;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     padding: .55em 0 .15em 0;
     }
 .btHeadingWeight_default .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_title {
@@ -16244,7 +16244,7 @@ a.bt_bb_progress_bar_advanced_link:hover {
     }
 .bt_bb_single_product .bt_bb_single_product_content .bt_bb_single_product_price {
     font-size: 1.5334rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     padding-bottom: .8em;
     color: #ffb129;
     }
@@ -17241,7 +17241,7 @@ span.wpcf7-not-valid-tip {
 .bt_bb_working_hours .bt_bb_working_hours_inner .bt_bb_working_hours_inner_day_value,
 .bt_bb_working_hours .bt_bb_working_hours_inner .bt_bb_working_hours_inner_time_value {
     font-size: 1.8em;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     padding-bottom: .5em;
     }
 .btHeadingWeight_default .bt_bb_working_hours .bt_bb_working_hours_inner .bt_bb_working_hours_inner_day_value,
@@ -17434,7 +17434,7 @@ span.wpcf7-not-valid-tip {
     }
 .bt_bb_promo span:not(.bt_bb_promo_description) {
     font-size: 1.8rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .btHeadingWeight_default .bt_bb_promo span:not(.bt_bb_promo_description) {
     font-weight: normal;
@@ -18328,7 +18328,7 @@ div.product div.summary .price {
     line-height: 1;
     font-weight: 800;
     margin-bottom: 2rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .btHeadingWeight_default div.product div.summary .price {
     font-weight: normal;
@@ -21827,7 +21827,7 @@ p.demo_store {
 .btQuoteBooking .btQuoteBookingForm .btQuoteTotal .btQuoteTotalCalc {
     border-radius: 0;
     font-size: 2.95rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     line-height: 1;
     background: transparent;
     }
@@ -21885,7 +21885,7 @@ p.demo_store {
 .btQuoteBooking .btQuoteBookingForm .btQuoteTotal .btQuoteTotalCurrency {
     border-radius: 0;
     font-size: 2.95rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     line-height: 1;
     padding-left: 0;
     background: transparent;
@@ -23604,7 +23604,7 @@ figure.wp-caption.alignright .wp-caption-text {
     }
 .wp-block-pullquote p {
     font-size: 1.875rem;
-    font-family: 'Balsamiq Sans', cursive;
+    font-family: 'Balsamiq Sans', Arial,Helvetica,sans-serif;
     }
 .wp-block-pullquote {
     text-align: left;
