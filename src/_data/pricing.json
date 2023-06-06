@@ -1,25 +1,13 @@
 {
     "pricing": [
-        {
-            "subtitle": "Price",
-            "title": "Daily",
-            "features": [
-                "Open play",
-                "Unlimited playtime",
-                "Parent supervision",
-                "Adult entry is free"
-            ],
-            "price": "200.000",
-            "selected": false
-        },
+        
         {
             "subtitle": "Price",
             "title": "Monthly",
             "features": [
-                "Open play",
-                "Unlimited playtime",
-                "Parent supervision",
-                "Adult entry is free"
+                "All learning material",
+                "Outdoor activity",
+                "Healthy snack"
             ],
             "price": "2.500.000",
             "selected": true

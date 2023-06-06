@@ -27,7 +27,7 @@
                                         </h1>
                                     </header>
                                     {% include "separator.html" %}
-                                    
+
 
                                     <div class="bt_bb_service bt_bb_style_outline bt_bb_semitransparent_text bt_bb_shape_circle btNoSupertitle bt_bb_title_size_huge bt_bb_border_visible bt_bb_colored_icon_color_scheme_9 bt_bb_animation_fade_in bt_bb_animation_move_up animate animated bt_bb_size_xlarge bt_bb_align_inherit"
                                         style="
@@ -37,21 +37,28 @@
                                             --alternate-color
                                         );
                                         ">
-                                        <a href="{{ contact.whatsapp_link }}">
-                                            <div class="bt_bb_service_colored_icon">
-                                                <span>
-                                                    {{ icon("pencil") }}
-                                                </span>
-                                            </div>
-                                        </a>
+                                        <div class="bt_bb_service_colored_icon">
+                                            <span>
+                                                {{ icon("pencil") }}
+                                            </span>
+                                        </div>
 
                                         <div class="bt_bb_service_content hero-link">
                                             <div class="bt_bb_service_content_title">
-                                                Book Now
+                                                Contact Us
                                             </div>
                                             <a href="{{ contact.whatsapp_link }}">
                                                 <div class="bt_bb_service_content_text">
-                                                    {{ contact.phone }}
+                                                    <span data-ico-remixiconsdevice="">
+                                                        <span>{{ contact.phone }}</span>
+                                                    </span>
+                                                </div>
+                                            </a>
+                                            <a href="mailto:{{ contact.email }}">
+                                                <div class="bt_bb_service_content_text">
+                                                    <span data-ico-remixiconsbusiness="">
+                                                        <span>{{ contact.email }}</span>
+                                                    </span>
                                                 </div>
                                             </a>
                                         </div>
@@ -66,7 +73,7 @@
                             data-width="6">
                             <div class="bt_bb_column_content">
                                 <div class="bt_bb_column_content_inner">
-                                    
+
                                     {% include "separator.html" %}
 
                                     <div class="bt_bb_image bt_bb_shape_square bt_bb_target_self bt_bb_hover_style_simple bt_bb_content_display_always bt_bb_content_align_middle bt_bb_animation_fade_in bt_bb_animation_move_left animate animated bt_bb_align_right"
