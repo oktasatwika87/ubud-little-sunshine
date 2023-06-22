@@ -1,0 +1,20 @@
+{
+    "list": [
+        {
+            "name": "Toddler Class", 
+            "description": "Enriching learning experience for young children. Through engaging activities and supportive guidance, toddlers explore, play, and develop essential skills in a nurturing environment.",
+            "price": "2.5M",
+            "age": "1.5 - 3 yo",
+            "time": "10:00am - 1:00pm",
+            "capacity": "8 toddlers"
+        },
+        {
+            "name": "Mommy and Me", 
+            "description": "nurturing environment where babies under 1 year old can explore, engage in sensory play, and experience gentle activities that support their early development. Join us for a wonderful journey of growth and discovery.",
+            "price": "3M",
+            "age": "under 1 yo",
+            "time": "2:00pm - 4:00pm",
+            "capacity": "8 babies and moms"
+        }
+    ]
+}
