@@ -1,5 +1,13 @@
+
 {
-    "facebook": "https://www.facebook.com/Ubudkidsclub",
-    "instagram": "https://www.instagram.com/ubudlittlesunshine",
-    "tiktok": ""
+    "list": [
+        {
+            "icon": "fa-facebook-f",
+            "url": "https://www.facebook.com/Ubudkidsclub"
+        },
+        {
+            "icon": "fa-instagram",
+            "url": "https://www.instagram.com/ubudlittlesunshine"
+        }
+    ]
 }

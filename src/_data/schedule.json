@@ -1,0 +1,50 @@
+{
+    "list": [
+        {
+            "title": "Arrival Time - Free Play",
+            "time": "09:50am - 10:30am",
+            "description": "Children freely settle in and explore upon arrival, transitioning to adjust, interact, play, and explore. Promotes independence, socialization, and self-directed learning in a relaxed and welcoming environment."
+        },
+        {
+            "title": "Morning Circle",
+            "time": "10:30am - 11:00am",
+            "description": "Promotes structure, security, and routine while fostering social interaction, teamwork, and language development. Enhances attention, listening skills, and a sense of belonging in a nurturing toddler community."
+        },
+        {
+            "title": "Group Activities",
+            "time": "11:00am - 11:30am",
+            "description": "Group activities promote participation, cooperation, and learning. Circle time, stories, songs, games, and exercises enhance social interaction, language, listening, and following instructions. Fosters community, cognitive, and motor abilities."
+        },
+        {
+            "title": "Clean Up",
+            "time": "11:30am - 11:40am",
+            "description": "Allocated time for children to learn tidying and organizing. Encourages responsibility, cooperation, and self-help skills through putting away toys and materials. Promotes order, cleanliness, and good habits for a harmonious classroom."
+        },
+        {
+            "title": "Snack Time",
+            "time": "11:40am - 12:00pm",
+            "description": "Encourages healthy eating, self-help skills, and social interaction during snack time. Teaches manners, fosters conversation, boosts energy levels, and enhances cognitive function for better focus in subsequent learning activities."
+        },
+        {
+            "title": "Dish Washing and Diaper Changing",
+            "time": "12:00pm - 12:15pm",
+            "description": "Involves teaching children hygiene skills. It promotes independence, responsibility, and cleanliness as toddlers learn to wash dishes and caregivers change diapers, ensuring a healthy and comfortable environment for all children in the class."
+        },
+        {
+            "title": "Singing and Dancing",
+            "time": "12:15pm - 12:40pm",
+            "description": "Engaging children in music and movement activities. It promotes language development, coordination, self-expression, and social interaction as toddlers participate in singing songs, dancing, and exploring different rhythms and movements, fostering a joyful and expressive learning environment."
+        },
+        {
+            "title": "Closing Circle",
+            "time": "12:40pm - 12:50pm",
+            "description": "Marks the end of the day and provides a time for reflection and closure. Toddlers gather together to share experiences, sing songs, engage in calming activities, and say goodbye, fostering a sense of community, relaxation, and preparing them for a smooth transition to the next part of their day."
+        },
+        {
+            "title": "Pickup Time",
+            "time": "12:50pm - 1:00pm",
+            "description": "Parents or guardians come to collect their children. It allows for a smooth transition, providing a time for communication, sharing updates, and ensuring a safe and organized departure process for each child, promoting a positive connection between home and the toddler's learning environment."
+        }
+        
+    ]
+}

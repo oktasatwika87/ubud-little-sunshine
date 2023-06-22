@@ -1,0 +1,35 @@
+<div class="sidemenu-wrapper">
+    <div class="sidemenu-content">
+      <button class="closeButton sideMenuCls"><i class="far fa-times"></i></button>
+      <div class="widget footer-widget">
+        <div class="vs-widget-about">
+          <div class="about-logo">
+            <a href="index.html">
+              <img src="/assets/img/logo.webp" width="300px" alt="Ubud Little Sunshine">
+            </a>
+          </div>
+          <p class="about-text">{{ about_us.content }}</p>
+          <div class="multi-social">
+            {% for soc in social.list %}
+            <a href="{{soc.url}}"><i class="fab {{soc.icon}}"></i></a>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      <div class="widget footer-widget">
+        <h3 class="widget_title">Contact Us</h3>
+        <div class="vs-widget-contact">
+          <p class="footer-info">
+            <i class="fas fa-map-marker-alt"></i>
+            <a href="{{ contact.map }}">{{ contact.address }} {{ contact.city }}</a>
+          </p>
+          <p class="footer-info"><i class="fas fa-envelope"></i><a
+              href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+          <p class="footer-info"><i class="fas fa-phone-alt"></i><a href="{{ contact.whatsapp_link }}">{{ contact.phone }}</a>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
