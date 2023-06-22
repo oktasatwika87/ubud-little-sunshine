@@ -8489,7 +8489,7 @@ span.select2-selection.select2-selection--single:focus {
 }
 .class-card .class-content {
   margin-top: -100px;
-  background-color: var(--smoke-theme);
+  background-color: var(--white-color);
   border-radius: 50px;
   padding: 134px 40px 30px 40px;
 }
@@ -8509,7 +8509,7 @@ span.select2-selection.select2-selection--single:focus {
 }
 .class-card .class-fee {
   display: inline-block;
-  width: 60px;
+  padding: 0 60px;
   height: 60px;
   line-height: 60px;
   background-color: var(--theme-color);
