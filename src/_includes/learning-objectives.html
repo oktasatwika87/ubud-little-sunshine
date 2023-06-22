@@ -1,0 +1,24 @@
+<section class="service-section space">
+    <div class="container">
+      <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+        <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9">
+          <div class="title-area">
+            <span class="sub-title">Learning Objectives</span>
+            <h2 class="sec-title">Desired Outcomes For Each Activities</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row gy-30">
+        <!-- Single item -->
+        {% for obj in objectives.list %}
+        <div class="col-lg-3 col-md-6 service-card wow fadeInUp" data-wow-delay="0.1s">
+          <div class="service-card-inner">
+            <h2 class="sr-title h4"><a href="#">{{ obj.title }}</a></h2>
+            <p class="sr-text">{{ obj.content }}</p>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    
+  </section>

@@ -1,60 +1,60 @@
-<header class="mainHeader btClear">
-  <div class="mainHeaderInner">
-    <div class="btLogoArea menuHolder btClear">
-      <div class="port">
-        <div class="btHorizontalMenuTrigger">
-          &nbsp;
-          <div class="bt_bb_icon">
-            <a href="/" target="_self" data-ico-fa="" class="bt_bb_icon_holder"></a>
+<header class="vs-header">
+  <!--header-top-wrapper start-->
+  <div class="header-top-area d-none d-lg-block">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-auto">
+          <div class="header-links">
+            <ul>
+              <li><i class="fal fa-clock"></i>{{ working_hours.short }}</li>
+              <li><i class="fal fa-phone"></i><a href="{{ contact.whatsapp_link }}">{{ contact.phone }}</a></li>
+              <li><i class="fal fa-map-marker-alt"></i><a href="{{ contact.map }}">{{ contact.address }} {{ contact.city }}</a></li>
+            </ul>
           </div>
         </div>
-        <div class="logo">
-          <span>
-            <a href="/"><img class="btMainLogo" data-hw="3.1363636363636" src="/assets/images/logo_black.webp"
-                alt="Demo 01" /></a>
-          </span>
+        <div class="col-auto">
+          <div class="header-social">
+            <ul>
+              {% for soc in social.list %}
+              <li><a href="{{soc.url}}"><i class="fab {{soc.icon}}"></i></a></li>
+              {% endfor %}
+              
+            </ul>
+          </div>
         </div>
-        <!-- /logo -->
-        <div class="menuPort">
-          <div class="topBarInMenu">
-            <div class="topBarInMenuCell">
-              <a href="{{ social.facebook }}" target="_blank" class="btIconWidget btAccentIconWidget">
-                <div class="btIconWidgetIcon">
-                  <span data-ico-remixicons-logos="" class="bt_bb_icon_holder"></span>
-                </div>
-              </a>
-              <a href="{{ social.instagram }}" target="_blank" class="btIconWidget btAccentIconWidget">
-                <div class="btIconWidgetIcon">
-                  <span data-ico-remixicons-logos="" class="bt_bb_icon_holder"></span>
-                </div>
-              </a>
-              {% if social.tiktok %}
-              <a href="{{ social.tiktok }}" target="_blank" class="btIconWidget btAccentIconWidget">
-                <div class="btIconWidgetIcon">
-                  <span data-ico-fontawesome6brands="" class="bt_bb_icon_holder"></span>
-                </div>
-              </a>
-              {% endif %}
-              <div
-                class="btButtonWidget bt_bb_button bt_bb_width_inline bt_bb_shape_inherit bt_bb_align_inherit bt_bb_style_filled bt_bb_icon_style_border bt_bb_icon_position_left bt_bb_size_small bt_bb_shape_inherit bt_bb_color_scheme_6 btWithIcon btWithLink"
-                style="
-                    --primary-color: var(--dark-font-color);
-                    --secondary-color: var(--accent-color);
-                  ">
-                <a href="{{ contact.whatsapp_link }}" target="_blank" class="bt_bb_link"><span
-                    class="bt_bb_button_text">{{ contact.phone }}</span><span data-ico-remixiconsdevice=""
-                    class="bt_bb_icon_holder"></span></a>
+      </div>
+    </div>
+  </div>
+  <!--header-top-wrapper end-->
+  <!--vs-main-menu-wrapper start-->
+  <div class="sticky-wrapper">
+    <div class="sticky-active">
+      <div class="header-menu-area">
+        <div class="container position-relative">
+          <div class="row gx-20 align-items-center justify-content-between">
+            <div class="col-auto">
+              <div class="header-logo">
+                <a href="index.html">
+                  <img src="/assets/img/logo.webp" width="300px" alt="logo">
+                </a>
               </div>
             </div>
-            <!-- /topBarInMenu -->
+            <div class="col-auto">
+              <nav class="main-menu menu-style1 d-none d-lg-inline-block">
+
+              </nav>
+              <button type="button" class="vs-menu-toggle d-block d-lg-none"><i class="far fa-bars"></i></button>
+            </div>
+            <div class="col-auto d-none d-xl-block">
+              <div class="header-button">
+                <a href="{{ contact.whatsapp_link }}" class="vs-btn wave-btn">Book a visit</a>
+                <button type="button" class="sideMenuToggler icon-btn"><i class="fal fa-bars"></i></button>
+              </div>
+            </div>
           </div>
-          <!-- /topBarInMenuCell -->
         </div>
-        <!-- .menuPort -->
       </div>
-      <!-- /port -->
     </div>
-    <!-- /menuHolder / btBelowLogoArea -->
   </div>
-  <!-- / inner header for scrolling -->
+  <!--vs-main-menu-wrapper end-->
 </header>

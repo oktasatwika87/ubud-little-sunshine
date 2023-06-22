@@ -43,7 +43,7 @@ collections:
         label: "Working Hours"
         file: "src/_data/working_hours.json"
         fields:
-          - name: working_hours
+          - name: list
             label: "Working Hours"
             widget: list
             fields:
@@ -52,52 +52,39 @@ collections:
               - name: "hours"
                 label: "Hours"
 
-      - name: "social"
-        label: "Social Media Accounts"
-        file: "src/_data/social.json"
+      - name: "objectives"
+        label: "Learning Objectives"
+        file: "src/_data/objectives.json"
         fields:
-          - name: "facebook"
-            label: "Facebook Url"
-          - name: "instagram"
-            label: "Instagram Url"
-          - name: "tiktok"
-            label: "TikTok Url"
-
-      - name: "services"
-        label: "Our Services"
-        file: "src/_data/services.json"
-        fields:
-          - name: services 
+          - name: list 
             label: "Our Services"
             widget: list
             fields:
               - name: "title"
                 label: "Title"
-              - name: "icon"
-                label: "Icon"
-                widget: select
-                options: 
-                  - label: "Ball"
-                    value: ball 
-                  - label: Birthday
-                    value: birthday 
-                  - label: Coffee
-                    value: coffee 
-                  - label: Fan 
-                    value: fan 
-                  - label: Location
-                    value: location
-                  - label: Pencil 
-                    value: pencil 
+              - name: "content"
+                label: "Description"
+
+      - name: "activities"
+        label: "Daily Activities"
+        file: "src/_data/schedule.json"
+        fields:
+          - name: list 
+            label: "Daily Activities"
+            widget: list
+            fields:
+              - name: "title"
+                label: "Title"
+              - name: "time"
+                label: "Time"
               - name: "description"
                 label: "Description"
-                widget: text
       
       - name: "gallery"
         label: "Image Gallery"
         file: "src/_data/gallery.json"
         fields:
-          - name: gallery
+          - name: list
             label: "Image Gallery"
             widget: list
             fields:

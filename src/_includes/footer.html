@@ -1,218 +1,66 @@
-<div class="btSiteFooter">
-  <div class="bt_bb_wrapper">
-    <section id="bt_bb_section6469e000f3950"
-      class="bt_bb_section bt_bb_layout_boxed_1200 bt_bb_vertical_align_top bt_bb_top_spacing_medium bt_bb_bottom_spacing_large"
-      style="background-color: rgb(250, 245, 242)">
-      <div class="bt_bb_port">
-        <div class="bt_bb_cell">
-          <div class="bt_bb_cell_inner">
-            
-            <div class="bt_bb_row_wrapper">
-              <div class="bt_bb_row bt_bb_column_gap_medium bt_bb_negative_margin_" data-structure="6-6">
-                <div
-                  class="bt_bb_column col-xxl-6 col-xl-6 col-xs-12 col-sm-12 col-md-12 col-lg-6 bt_bb_vertical_align_top bt_bb_animation_fade_in animate animated bt_bb_align_left bt_bb_padding_normal"
-                  data-width="6">
-                  <div class="bt_bb_column_content">
-                    <div class="bt_bb_column_content_inner">
-                      
-                      <div
-                        class="bt_bb_icon bt_bb_color_scheme_6 bt_bb_style_filled bt_bb_shape_circle bt_bb_size_normal bt_bb_align_inherit"
-                        style="
-                            --primary-color: #ffffff;
-                            --secondary-color: var(--accent-color);
-                          ">
-                        <a href="{{ social.facebook }}" target="_blank" data-ico-fontawesome=""
-                          class="bt_bb_icon_holder"></a>
-                      </div>
-                      <div
-                        class="bt_bb_icon bt_bb_color_scheme_6 bt_bb_style_filled bt_bb_shape_circle bt_bb_size_normal bt_bb_align_inherit"
-                        style="
-                            --primary-color: #ffffff;
-                            --secondary-color: var(--accent-color);
-                          ">
-                        <a href="{{ social.instagram }}" target="_blank" data-ico-fontawesome=""
-                          class="bt_bb_icon_holder"></a>
-                      </div>
-                      {% if social.tiktok %}
-                      <div
-                        class="bt_bb_icon bt_bb_color_scheme_6 bt_bb_style_filled bt_bb_shape_circle bt_bb_size_normal bt_bb_align_inherit"
-                        style="
-                            --primary-color: #ffffff;
-                            --secondary-color: var(--accent-color);
-                          ">
-                        <a href="{{ social.tiktok }}" target="_blank" data-ico-fontawesome6brands=""
-                          class="bt_bb_icon_holder"></a>
-                      </div>
-                      {% endif %}
-                      <div
-                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_25 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                        <div class="bt_bb_separator_v2_inner">
-                          <span class="bt_bb_separator_v2_inner_before"></span><span
-                            class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                              class="bt_bb_icon_holder"></span></span><span
-                            class="bt_bb_separator_v2_inner_after"></span>
-                        </div>
-                      </div>
-                      <div class="bt_bb_text" style="opacity: 0.8">
-                        <p>
-                         {{ about_us.content }}
-                        </p>
-                      </div>
-                      <div
-                        class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_hidden_md bt_bb_hidden_lg bt_bb_top_spacing_none bt_bb_bottom_spacing_medium bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                        <div class="bt_bb_separator_v2_inner">
-                          <span class="bt_bb_separator_v2_inner_before"></span><span
-                            class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                              class="bt_bb_icon_holder"></span></span><span
-                            class="bt_bb_separator_v2_inner_after"></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  class="bt_bb_column col-xxl-6 col-xl-6 col-xs-12 col-sm-12 col-md-12 col-lg-6 bt_bb_vertical_align_top bt_bb_align_left bt_bb_padding_normal bt_bb_animation_fade_in animate bt_bb_shape_inherit animated"
-                  data-width="6">
-                  <div class="bt_bb_column_content">
-                    <div class="bt_bb_column_content_inner">
-                      <div class="bt_bb_row_inner bt_bb_column_inner_gap_0" data-structure="6-6">
-                        <div
-                          class="bt_bb_column_inner col-xxl-6 col-xl-6 col-xs-12 col-sm-12 col-md-12 col-lg-6 bt_bb_align_left bt_bb_vertical_align_top bt_bb_shape_inherit"
-                          data-width="6">
-                          <div class="bt_bb_column_inner_content">
-                            <header
-                              class="bt_bb_headline bt_bb_color_scheme_5 bt_bb_dash_none bt_bb_superheadline btNoHeadline bt_bb_size_normal bt_bb_align_inherit"
-                              style="
-                                  --primary-color: #282828;
-                                  --secondary-color: var(--accent-color);
-                                ">
-                              <h4 class="bt_bb_headline_tag">
-                                <span class="bt_bb_headline_superheadline">OPENING HOURS</span>
-                              </h4>
-                            </header>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_20 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
-                            {% for item in working_hours.working_hours %}
-                            <div class="bt_bb_text" style="opacity: 0.8; line-height: 1">
-                              <p>{{ item.day }} : {{ item.hours }}</p>
-                            </div>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
-                            {% endfor %}
-                            
-                          </div>
-                        </div>
-                        <div
-                          class="bt_bb_column_inner col-xxl-6 col-xl-6 col-xs-12 col-sm-12 col-md-12 col-lg-6 bt_bb_align_left bt_bb_vertical_align_top bt_bb_shape_inherit"
-                          data-width="6">
-                          <div class="bt_bb_column_inner_content">
-                            <header
-                              class="bt_bb_headline bt_bb_color_scheme_5 bt_bb_dash_none bt_bb_superheadline btNoHeadline bt_bb_size_normal bt_bb_align_inherit"
-                              style="
-                                  --primary-color: #282828;
-                                  --secondary-color: var(--accent-color);
-                                ">
-                              <h4 class="bt_bb_headline_tag">
-                                <span class="bt_bb_headline_superheadline">CONTACT DETAILS</span>
-                              </h4>
-                            </header>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_20 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
-                            <div
-                              class="bt_bb_icon bt_bb_color_scheme_14 bt_bb_text_color_scheme_5 bt_bb_style_borderless bt_bb_semitransparent_text bt_bb_shape_circle bt_bb_title_size_large bt_bb_size_small bt_bb_align_inherit"
-                              style="
-                                  --primary-color: var(--accent-color);
-                                  --secondary-color: var(--alternate-color);
-                                  --text-primary-color: #282828;
-                                  --text-secondary-color: var(
-                                    --accent-color
-                                  );
-                                ">
-                                <a href="{{ contact.map }}">
-                                  <span data-ico-remixiconsmap="" class="bt_bb_icon_holder"><span>{{ contact.address }}, {{ contact.city }}</span></span>
-                                </a>
-                            </div>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
-                            <div
-                              class="bt_bb_icon bt_bb_color_scheme_14 bt_bb_text_color_scheme_5 bt_bb_style_borderless bt_bb_semitransparent_text bt_bb_shape_circle bt_bb_title_size_large bt_bb_size_small bt_bb_align_inherit"
-                              style="
-                                  --primary-color: var(--accent-color);
-                                  --secondary-color: var(--alternate-color);
-                                  --text-primary-color: #282828;
-                                  --text-secondary-color: var(
-                                    --accent-color
-                                  );
-                                ">
-                                <a href="{{ contact.whatsapp_link }}"><span data-ico-remixiconsdevice="" class="bt_bb_icon_holder"><span>{{ contact.phone }}</span></span></a>
-                            </div>
-                            <div
-                              class="bt_bb_separator_v2 bt_bb_border_style_none bt_bb_separator_v2_without_content bt_bb_top_spacing_none bt_bb_bottom_spacing_15 bt_bb_border_thickness_1 bt_bb_icon_size_normal bt_bb_text_size_normal">
-                              <div class="bt_bb_separator_v2_inner">
-                                <span class="bt_bb_separator_v2_inner_before"></span><span
-                                  class="bt_bb_separator_v2_inner_content"><span data-ico-="&amp;#x;"
-                                    class="bt_bb_icon_holder"></span></span><span
-                                  class="bt_bb_separator_v2_inner_after"></span>
-                              </div>
-                            </div>
-                            <div
-                              class="bt_bb_icon bt_bb_color_scheme_14 bt_bb_text_color_scheme_5 bt_bb_style_borderless bt_bb_semitransparent_text bt_bb_shape_circle bt_bb_title_size_large bt_bb_size_small bt_bb_align_inherit"
-                              style="
-                                  --primary-color: var(--accent-color);
-                                  --secondary-color: var(--alternate-color);
-                                  --text-primary-color: #282828;
-                                  --text-secondary-color: var(
-                                    --accent-color
-                                  );
-                                ">
-                                <a href="mailto:{{ contact.email }}">
-                                  <span data-ico-remixiconsbusiness=""
-                                  class="bt_bb_icon_holder"><span>{{ contact.email }}</span></span></a>
-                              
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+<footer class="footer-wrapper footer-layout3" data-bg-src="/assets/img/bg/footer-4.jpg">
+  <div class="widget-area">
+    <div class="container">
+      <div class="row justify-content-between">
+        <!-- About Widget-->
+        <div class="col-xl-auto col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+          <div class="widget footer-widget">
+            <div class="vs-widget-about">
+              <div class="about-logo">
+                <a href="index.html">
+                  <img src="/assets/img/logo-transparent.png" width="100px" alt="Ubud Little Sunshine">
+                </a>
+              </div>
+              <p class="about-text">
+                Working Hours:<br/>
+                {% for h in working_hours.list %}
+                {{ h.day }}: {{ h.hours }}<br/>
+                {% endfor %}
+              </p>
+              <div class="multi-social">
+                {% for soc in social.list %}
+                <a href="{{soc.url}}"><i class="fab {{soc.icon}}"></i></a>
+                {% endfor %}
               </div>
             </div>
           </div>
-          <!-- cell_inner -->
         </div>
-        <!-- cell -->
+        <!-- Footer Widget-->
+        <div class="col-xl-auto col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+          <div class="widget footer-widget widget_nav_menu">
+            <h4 class="widget_title">Details Info</h4>
+            <ul class="menu">
+              <li><a href="#">Learning Objectives</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Daily Activities</a></li>
+              <li><a href="#">Our Expert Teachers</a></li>
+              <li><a href="#">Project Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-xl-auto col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+          <div class="widget footer-widget">
+            <h3 class="widget_title">Contact Us</h3>
+            <div class="vs-widget-contact">
+              <p class="footer-info">
+                <i class="fas fa-map-marker-alt"></i>
+                <a href="{{ contact.map }}">{{ contact.address }} {{ contact.city }}</a>
+              </p>
+              <p class="footer-info"><i class="fas fa-envelope"></i><a
+                  href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+              <p class="footer-info"><i class="fas fa-phone-alt"></i><a href="{{ contact.whatsapp_link }}">{{ contact.phone }}</a>
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
-      <!-- port -->
-    </section>
+    </div>
   </div>
-  <footer class="btLightSkin"></footer>
-</div>
+  <div class="footer-copyright">
+    <div class="container">
+
+      <p class="copyright">&copy; Copyright 2023 Ubud Little Sunshine. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
