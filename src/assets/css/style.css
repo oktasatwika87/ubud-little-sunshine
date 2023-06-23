@@ -8512,7 +8512,7 @@ span.select2-selection.select2-selection--single:focus {
 }
 .class-card .class-fee {
   display: inline-block;
-  padding: 0 60px;
+  padding: 0 20px;
   height: 60px;
   line-height: 60px;
   background-color: var(--theme-color);
@@ -8526,8 +8526,18 @@ span.select2-selection.select2-selection--single:focus {
   right: 30px;
   transition: all ease 0.4s;
 }
+@media(max-width: 991px) {
+  .class-card .class-fee {
+    font-size: 18px;
+  }
+}
 .class-card .class-title {
   color: var(--secondary-color);
+}
+@media(max-width: 991px) {
+  .class-card .class-title {
+    margin-top: 20px;
+  }
 }
 .class-card .class-title:hover {
   color: var(--title-color);
