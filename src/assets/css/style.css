@@ -8516,7 +8516,7 @@ span.select2-selection.select2-selection--single:focus {
   height: 60px;
   line-height: 60px;
   background-color: var(--theme-color);
-  color: var(--white-color);
+  color: var(--secondary-color);
   font-size: 22px;
   font-weight: bold;
   text-align: center;
@@ -8527,7 +8527,7 @@ span.select2-selection.select2-selection--single:focus {
   transition: all ease 0.4s;
 }
 .class-card .class-title {
-  color: var(--theme-color);
+  color: var(--secondary-color);
 }
 .class-card .class-title:hover {
   color: var(--title-color);
@@ -8548,9 +8548,6 @@ span.select2-selection.select2-selection--single:focus {
   .class-card:hover .class-img img {
     transform: scale(1);
   }
-}
-.class-card:hover .class-fee {
-  background-color: var(--secondary-color);
 }
 .class-card:hover .class-title a {
   color: var(--secondary-color);
@@ -8603,7 +8600,7 @@ span.select2-selection.select2-selection--single:focus {
   margin-top: -2px;
 }
 .class-info li span {
-  color: var(--theme-color);
+  color: var(--secondary-color);
   transition: all ease 0.4s;
 }
 .class-info li:last-child {
