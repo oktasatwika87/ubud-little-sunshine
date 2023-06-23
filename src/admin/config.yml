@@ -44,7 +44,7 @@ collections:
         file: "src/_data/working_hours.json"
         fields:
           - name: short
-            name: Working Hours (Short)
+            label: Working Hours (Short)
           - name: list
             label: "Working Hours"
             widget: list
