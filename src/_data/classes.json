@@ -1,24 +1,24 @@
 {
-    "list": [
-        {
-            "image": "/assets/img/class/class-1.jpg",
-            "name": "Toddler Home School", 
-            "description": "Enriching learning experience for young children. Through engaging activities and supportive guidance, toddlers explore, play, and develop essential skills in a nurturing environment.",
-            "price": "Rp. 2.500.000 / mo",
-            "age": "1.5 - 3 yo",
-            "time": "10am - 1pm",
-            "capacity": "8 toddlers",
-            "published": true
-        },
-        {
-            "image": "/assets/img/class/class-2.jpg",
-            "name": "Mommy and Me", 
-            "description": "Nurturing environment where babies can explore, engage in sensory play, and experience gentle activities that support their early development. Join us for a wonderful journey of growth and discovery.",
-            "price": "Rp. 2.500.000 / mo",
-            "age": "6 - 18 mo",
-            "time": "2pm - 4pm, 3days / week",
-            "capacity": "8 babies",
-            "published": true
-        }
-    ]
+  "list": [
+    {
+      "image": "/assets/img/class/class-1.jpg",
+      "name": "Toddler Home School",
+      "description": "Enriching learning experience for young children. Through engaging activities and supportive guidance, toddlers explore, play, and develop essential skills in a nurturing environment.",
+      "price": "Rp. 2.500.000 / mo",
+      "age": "1.5 - 3 yo",
+      "time": "10am - 1pm",
+      "capacity": "8 toddlers",
+      "published": true
+    },
+    {
+      "image": "/assets/img/child-3046494_1280.jpg",
+      "name": "Mommy and Me",
+      "description": "Nurturing environment where babies can explore, engage in sensory play, and experience gentle activities that support their early development. Join us for a wonderful journey of growth and discovery.",
+      "price": "Rp. 2.500.000 / mo",
+      "age": "6 - 18 mo",
+      "time": "2pm - 4pm, 3days / week",
+      "capacity": "8 babies",
+      "published": true
+    }
+  ]
 }
