@@ -8506,6 +8506,9 @@ span.select2-selection.select2-selection--single:focus {
 .class-card .class-img img {
   border-radius: 50px;
   transition: 0.4s;
+  height: 369px;
+  width: 100%;
+  object-fit: cover;
 }
 .class-card .class-fee {
   display: inline-block;
