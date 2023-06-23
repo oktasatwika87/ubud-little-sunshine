@@ -8,7 +8,8 @@
             <ul>
               <li><i class="fal fa-envelope"></i><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></li>
               <li><i class="fal fa-phone"></i><a href="{{ contact.whatsapp_link }}">{{ contact.phone }}</a></li>
-              <li><i class="fal fa-map-marker-alt"></i><a href="{{ contact.map }}">{{ contact.address }} {{ contact.city }}</a></li>
+              <li><i class="fal fa-map-marker-alt"></i><a href="{{ contact.map }}">{{ contact.address }} {{ contact.city
+                  }}</a></li>
             </ul>
           </div>
         </div>
@@ -18,7 +19,7 @@
               {% for soc in social.list %}
               <li><a href="{{soc.url}}"><i class="fab {{soc.icon}}"></i></a></li>
               {% endfor %}
-              
+
             </ul>
           </div>
         </div>
@@ -34,16 +35,16 @@
           <div class="row gx-20 align-items-center justify-content-between">
             <div class="col-auto">
               <div class="header-logo">
-                <a href="index.html">
-                  <img src="/assets/img/logo.webp" width="300px" alt="logo">
-                </a>
+                <img src="/assets/img/logo.webp" width="300px" alt="logo">
               </div>
             </div>
             <div class="col-auto">
               <nav class="main-menu menu-style1 d-none d-lg-inline-block">
-
+                <ul>
+                  {% include "menu.html" %}
+                </ul>
               </nav>
-              <button type="button" class="vs-menu-toggle d-block d-lg-none"><i class="far fa-bars"></i></button>
+              <button type="button" class="vs-menu-toggle d-block d-lg-none"><i class="far fa-bars"></i> Menu</button>
             </div>
             <div class="col-auto d-none d-xl-block">
               <div class="header-button">

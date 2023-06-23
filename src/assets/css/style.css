@@ -3548,6 +3548,9 @@ ul.popular-service-wrap li:hover {
   bottom: 0;
   left: 0;
 }
+.footer-widget.widget_nav_menu .menu .menu-item-has-children a {
+  margin-bottom: 18px;
+}
 .footer-widget.widget_meta, .footer-widget.widget_pages, .footer-widget.widget_archive, .footer-widget.widget_categories, .footer-widget.widget_nav_menu {
   margin-bottom: 45px;
 }
@@ -4096,7 +4099,7 @@ ul.popular-service-wrap li:hover {
 /* Extra small devices */
 @media (max-width: 416px) {
   .header-logo {
-    max-width: 140px;
+    max-width: 200px;
   }
 }
 /*------------------- 4.3. Footer  -------------------*/
