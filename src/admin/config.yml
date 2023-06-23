@@ -2,8 +2,8 @@ backend:
   name: git-gateway
   branch: main
 
-media_folder: "src/assets/images"
-public_folder: "/assets/images"
+media_folder: "src/assets/img"
+public_folder: "/assets/img"
 search: false
 
 collections:
@@ -43,6 +43,8 @@ collections:
         label: "Working Hours"
         file: "src/_data/working_hours.json"
         fields:
+          - name: short
+            name: Working Hours (Short)
           - name: list
             label: "Working Hours"
             widget: list
