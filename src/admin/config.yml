@@ -12,6 +12,18 @@ collections:
     editor:
       preview: false
     files:
+      - name: "about_us"
+        label: "About Us"
+        file: "src/_data/about_us.json"
+        fields:
+          - name: "header"
+            label: "Company Name"
+          - name: "slogan"
+            label: "Slogan"
+          - name: "content"
+            label: "About Us"
+            widget: text
+
       - name: "contact"
         label: "Contact"
         file: "src/_data/contact.json"
@@ -26,18 +38,6 @@ collections:
             label: "Cell Phone"
           - name: "whatsapp_link"
             label: "Whatsapp Link"
-
-      - name: "about_us"
-        label: "About Us"
-        file: "src/_data/about_us.json"
-        fields:
-          - name: "header"
-            label: "Company Name"
-          - name: "slogan"
-            label: "Slogan"
-          - name: "content"
-            label: "About Us"
-            widget: text
 
       - name: "working_hours"
         label: "Working Hours"
@@ -66,6 +66,7 @@ collections:
                 label: "Title"
               - name: "content"
                 label: "Description"
+                widget: text
 
       - name: "activities"
         label: "Daily Activities"
@@ -81,6 +82,36 @@ collections:
                 label: "Time"
               - name: "description"
                 label: "Description"
+                widget: text
+
+      - name: "classes"
+        label: "On Going Classes"
+        file: "src/_data/classes.json"
+        fields:
+          - name: list 
+            label: "On Going Classes"
+            widget: list
+            fields:
+              - name: "published"
+                label: "Published"
+                widget: boolean
+              - name: "name"
+                label: "Name"
+              - name: "image"
+                label: "Image"
+                widget: image
+              - name: "description"
+                label: "Description"
+                widget: text
+              - name: "price"
+                label: "Price"
+              - name: "age"
+                label: "Age"
+              - name: "time"
+                label: "Time"
+              - name: "capacity"
+                label: "Capacity"
+              
       
       - name: "gallery"
         label: "Image Gallery"
