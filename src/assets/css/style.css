@@ -11167,6 +11167,7 @@ span.select2-selection.select2-selection--single:focus {
   list-style-type: none;
   height: 40vh;
   flex-grow: 1;
+  margin: 3px;
 }
 .image-gallery ul li:last-child {
   flex-grow: 10;
