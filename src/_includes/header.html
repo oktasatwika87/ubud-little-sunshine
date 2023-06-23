@@ -6,7 +6,7 @@
         <div class="col-auto">
           <div class="header-links">
             <ul>
-              <li><i class="fal fa-clock"></i>{{ working_hours.short }}</li>
+              <li><i class="fal fa-envelope"></i><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></li>
               <li><i class="fal fa-phone"></i><a href="{{ contact.whatsapp_link }}">{{ contact.phone }}</a></li>
               <li><i class="fal fa-map-marker-alt"></i><a href="{{ contact.map }}">{{ contact.address }} {{ contact.city }}</a></li>
             </ul>
