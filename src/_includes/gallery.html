@@ -1,35 +1,29 @@
 <section id="gallery" class="project-section space-extra">
-    <div class="container">
-      <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
-        <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9">
-          <div class="title-area">
-            <span class="sub-title">Photo Gallery</span>
-            <h2 class="sec-title">Amazing Activities Done By Our Kids</h2>
-          </div>
+  <div class="container">
+    <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+      <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9">
+        <div class="title-area">
+          <span class="sub-title">Photo Gallery</span>
+          <h2 class="sec-title">Amazing Activities Done By Our Kids</h2>
         </div>
       </div>
-      <!-- <div class="project-menu text-center mb-40 filter-menu-active">
-        <button data-filter="*" class="active">All Zone <img class="btn-bg" src="/assets/img/bg/btn-bg.png"
-            alt="btn-bg"><img class="btn-active-bg" src="/assets/img/bg/btn-bg-active.png" alt="btn-active-bg"></button>
-        <button data-filter=".cat-1">Outdoor <img class="btn-bg" src="/assets/img/bg/btn-bg.png" alt="btn-bg"><img
-            class="btn-active-bg" src="/assets/img/bg/btn-bg-active.png" alt="btn-active-bg"></button>
-        <button data-filter=".cat-2">Party <img class="btn-bg" src="/assets/img/bg/btn-bg.png" alt="btn-bg"><img
-            class="btn-active-bg" src="/assets/img/bg/btn-bg-active.png" alt="btn-active-bg"></button>
-        <button data-filter=".cat-3">Toodler <img class="btn-bg" src="/assets/img/bg/btn-bg.png" alt="btn-bg"><img
-            class="btn-active-bg" src="/assets/img/bg/btn-bg-active.png" alt="btn-active-bg"></button>
-      </div> -->
-      <div class="row g-20 justify-content-center filter-active">
-        <!-- Single Item -->
-        {% for img in gallery.list %}
-        <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cat-1 wow fadeInUp" data-wow-delay="0.1s">
+    </div>
+
+    <ul class="col-lg-auto image-gallery">
+
+      <!-- Single Item -->
+      {% for img in gallery.list %}
+      <li><img src="{{ img.url }}" alt="project-img"></li>
+      <!-- <div class="col-xl-3 col-lg-4 col-sm-6 filter-item cat-1 wow fadeInUp" data-wow-delay="0.1s">
           <div class="project-card">
             <div class="project-img">
               <img src="{{ img.url }}" alt="project-img">
             </div>
             <a href="{{ img.url }}" class="plus-btn popup-image">+</a>
           </div>
-        </div>
-        {% endfor %}
-      </div>
-    </div>
-  </section>
+        </div> -->
+      {% endfor %}
+    </ul>
+  </div>
+  </div>
+</section>
