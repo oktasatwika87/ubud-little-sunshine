@@ -92,9 +92,6 @@ collections:
             label: "On Going Classes"
             widget: list
             fields:
-              - name: "published"
-                label: "Published"
-                widget: boolean
               - name: "name"
                 label: "Name"
               - name: "image"
@@ -111,7 +108,9 @@ collections:
                 label: "Time"
               - name: "capacity"
                 label: "Capacity"
-              
+              - name: "published"
+                label: "Published"
+                widget: boolean              
       
       - name: "gallery"
         label: "Image Gallery"
