@@ -1,13 +1,13 @@
 {
-    "short": "Mon - Fri 10:00am - 1:00pm",
-    "list": [
-        {
-            "day": "Mon - Fri",
-            "hours": "10 AM - 12 PM"
-        },
-        {
-            "day": "Sat - Sun",
-            "hours": "Closed"
-        }
-    ]
+  "short": "Mon - Fri 10:00am - 1:00pm",
+  "list": [
+    {
+      "day": "Mon - Fri",
+      "hours": "10 AM - 1 PM"
+    },
+    {
+      "day": "Sat - Sun",
+      "hours": "Closed"
+    }
+  ]
 }
