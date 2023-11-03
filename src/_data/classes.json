@@ -2,22 +2,22 @@
   "list": [
     {
       "image": "/assets/img/class/class-1.jpg",
-      "name": "Toddler Home School",
-      "description": "Enriching learning experience for young children. Through engaging activities and supportive guidance, toddlers explore, play, and develop essential skills in a nurturing environment.",
-      "price": "Rp. 2.5M/mo 250k/visit",
-      "age": "1.5 - 3 yo",
+      "name": "Todds A ",
+      "description": "At Ubud Little Sunshine, we are dedicated to providing a warm and nurturing environment for your precious toddlers aged 15 months to 2 years. Our 'Todds A' Class is thoughtfully designed to support the growth and development of your child during this crucial stage of their early years.\n\nOur experienced and caring educators understand the unique needs of toddlers, and we've created a stimulating and safe space where your child can explore, learn, and grow.  Here's what you can expect from our 'Todds A' Class:\n\n- Individualise Attention: We believe in the power of one-on-one interaction. Each child receives personalise care and support, ensuring their specific needs are met.\n\n- Holistic Development: Our curriculum is carefully crafted to promote physical, cognitive, social, and emotional development. Through play, sensory activities, and structured learning, we help your child build a strong foundation for future education.\n\n- Safe and Nurturing Environment: Safety is our top priority. Our classrooms are childproofed, and our staff is trained to create a secure, loving atmosphere where your child can thrive.\n\n- Social Interaction: Toddlers begin to develop essential social skills at this age. Our 'Todds A' Class provides opportunities for your child to interact with peers, fostering friendship and cooperation.\n\n- Communication Skills: We encourage language development through storytelling, songs, and interactive activities, helping your child build a strong communication foundation.\n\n- Creative Exploration: Through art, music, and movement, we ignite your child's creativity, fostering a love for self-expression and imagination.\n\n- Outdoor Play: We recognise the importance of fresh air and physical activity. Weather permitting, our outdoor play area allows your child to engage in active play and explore the natural world.\n\nUbud Little Sunshine's 'Todds A' Class is the perfect place for your toddler to embark on their educational journey while feeling secure, loved, and encouraged. We invite you to join our community and witness your child's development flourish in our care.",
+      "price": "IDR 2,5mill/month - IDR 250k/daily",
+      "age": "15mo - 2 years",
       "time": "10am - 1pm",
-      "capacity": "8 toddlers",
+      "capacity": "MAX : 7 Toddlers",
       "published": true
     },
     {
       "image": "/assets/img/child-3046494_1280.jpg",
-      "name": "Mommy and Me",
-      "description": "Nurturing environment where babies can explore, engage in sensory play, and experience gentle activities that support their early development. Join us for a wonderful journey of growth and discovery.",
-      "price": "Rp. 200k/visit",
-      "age": "6 - 18 mo",
-      "time": "2pm - 3:15pm Tue, Thu",
-      "capacity": "3 babies",
+      "name": "Todds B",
+      "description": "Welcome to the 'Todds B' Class at Ubud Little Sunshine, where we provide an extended and enriching educational experience for children aged 2 to 4 years. Our 'Todds B' Class offers a more comprehensive curriculum, introducing your child to the exciting worlds of Phonics and Math, all while continuing to foster holistic development.\n\nHere's what sets our 'Todds B' Class apart:\n\nExtended Duration: Our program offers a longer class duration, allowing children to engage more deeply with their learning experiences. This additional time ensures that your child can absorb and explore new concepts at their own pace.\n\nPhonics Exploration: We believe in the power of early literacy development. In our 'Todds B' Class, your child will begin their journey into the world of Phonics, laying the foundation for strong reading and language skills. Through interactive activities, storytelling, and games, we make learning letters and sounds engaging and fun.\n\nIntroduction to Math: Early math skills are vital for a child's cognitive development. Our 'Todds B' Class introduces children to basic mathematical concepts through age-appropriate activities and games. We foster a love for numbers and problem-solving, setting the stage for future math success.\n\nComprehensive Holistic Learning: Our curriculum remains committed to providing holistic development, encompassing physical, cognitive, social, and emotional growth. Through play, sensory experiences, and structured lessons, your child will continue building a well-rounded foundation for future education.\n\nIndividualised Attention: Each child receives the personalised care and support they need. Our experienced educators understand the unique strengths and challenges of children and tailor their approach accordingly.\n\nSafe and Nurturing Environment: Safety and emotional well-being are our top priorities. Our classrooms are designed with your child's safety in mind, and our staff creates a loving and secure atmosphere where your child can thrive.\n\nSocial and Creative Exploration: Social skills continue to develop as your child interacts with peers and participates in creative activities, such as art, music, and outdoor play.\n\nJoin the 'Todds B' Class at Ubud Little Sunshine, where your child will embark on an educational adventure that expands their horizons and instills a lifelong love of learning. We're dedicated to nurturing young minds and providing a strong foundation for their academic journey.\"",
+      "price": "IDR 3mill/month - IDR 275k/daily",
+      "age": "2 years - 4 years ",
+      "time": "9am - 2pm",
+      "capacity": "MAX : 8 Toddlers",
       "published": true
     }
   ]
