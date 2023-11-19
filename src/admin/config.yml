@@ -103,7 +103,9 @@ collections:
                 label: "Description"
                 widget: markdown
               - name: "price"
-                label: "Price"
+                label: "Monthly Fee"
+              - name: "dailyPrice"
+                label: "Daily Fee"
               - name: "age"
                 label: "Age"
               - name: "time"

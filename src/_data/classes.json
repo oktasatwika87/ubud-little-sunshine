@@ -2,6 +2,7 @@
   "list": [
     {
       "price": "IDR 2.500.000",
+      "dailyPrice": "IDR 250.000",
       "name": "Todds A ",
       "time": "3 hours (10am - 1pm)",
       "published": true,
@@ -70,6 +71,7 @@
     },
     {
       "price": "IDR 3.000.000",
+      "dailyPrice": "IDR 300.000",
       "name": "Todds B",
       "time": "5 hours (9am - 2pm)",
       "published": true,

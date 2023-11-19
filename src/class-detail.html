@@ -80,10 +80,17 @@ permalink: "/class-detail/{{ cls.name | slugify }}.html"
                                 </div>
                             </div>
                             <div class="info-item">
-                                <i class="fas fa-users-class"></i>
+                                <i class="fas fa-dollar" style="margin-left: 9px;"></i>
                                 <div class="info">
-                                    <h6 class="title">Class Capacity: </h6>
-                                    <span class="text">{{ cls.capacity }}</span>
+                                    <h6 class="title">Monthly Fee: </h6>
+                                    <span class="text">{{ cls.price }}</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-dollar" style="margin-left: 9px;"></i>
+                                <div class="info">
+                                    <h6 class="title">Daily Fee: </h6>
+                                    <span class="text">{{ cls.dailyPrice }}</span>
                                 </div>
                             </div>
                             <div class="info-item">
@@ -105,6 +112,13 @@ permalink: "/class-detail/{{ cls.name | slugify }}.html"
                                 <div class="info">
                                     <h6 class="title">Language: </h6>
                                     <span class="text">English</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-users-class"></i>
+                                <div class="info">
+                                    <h6 class="title">Class Capacity: </h6>
+                                    <span class="text">{{ cls.capacity }}</span>
                                 </div>
                             </div>
                         </div>
