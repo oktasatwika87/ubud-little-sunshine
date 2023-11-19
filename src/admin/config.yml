@@ -68,22 +68,6 @@ collections:
                 label: "Description"
                 widget: text
 
-      - name: "activities"
-        label: "Daily Activities"
-        file: "src/_data/schedule.json"
-        fields:
-          - name: list 
-            label: "Daily Activities"
-            widget: list
-            fields:
-              - name: "title"
-                label: "Title"
-              - name: "time"
-                label: "Time"
-              - name: "description"
-                label: "Description"
-                widget: text
-
       - name: "classes"
         label: "On Going Classes"
         file: "src/_data/classes.json"
