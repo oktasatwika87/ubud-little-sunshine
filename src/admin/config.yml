@@ -113,7 +113,7 @@ collections:
               - name: "published"
                 label: "Published"
                 widget: boolean
-              - name: list 
+              - name: schedule 
                 label: "Daily Activities"
                 widget: list
                 fields:
