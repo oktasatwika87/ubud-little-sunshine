@@ -11216,4 +11216,10 @@ span.select2-selection.select2-selection--single:focus {
 }
 .class-section .event-card .event-date {
   color: var(--title-color);
+  font-size: 16px;
+  padding-right: 16px;
+}
+.class-section .event-card .event-content {
+  padding-left: 0;
+  border: 0;
 }
