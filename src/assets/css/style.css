@@ -3127,6 +3127,11 @@ ul.popular-service-wrap li:hover {
   border-bottom: 1px solid #ececec;
   padding-bottom: 15px;
   margin-bottom: 15px;
+  align-items: center;
+}
+.info-item .num {
+  padding: 0 20px;
+  font-size: 30px;
 }
 .info-item i {
   color: var(--theme-color);
@@ -11202,4 +11207,13 @@ span.select2-selection.select2-selection--single:focus {
     max-height: 75vh;
     min-width: 0;
   }
+}
+.class-section .event-card {
+  background:none;
+  box-shadow: none;
+  padding: 0;
+  align-items: normal;
+}
+.class-section .event-card .event-date {
+  color: var(--title-color);
 }
