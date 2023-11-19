@@ -1,0 +1,39 @@
+<section class="team-section space-top space-extra-bottom">
+    <div class="container">
+        <div class="row text-center justify-content-center wow fadeInUp" data-wow-delay="0.1s">
+            <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9">
+                <div class="title-area">
+                    <span class="sub-title">Our Expert Staff</span>
+                    <h2 class="sec-title">Most Dedicated Staff For Your Child</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row  vs-carousel" data-slide-show="3" data-lg-slide-show="2" data-arrows="true">
+            <!-- Single Team -->
+            {% for tc in teachers.list %}
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="team-card">
+                    <div class="team-img" data-mask-src="/assets/img/team/t-mask.png">
+                        <img src="{{ tc.image }}" alt="team">
+                        <div class="team-content">
+                            <p class="team-text">{{ tc.shortDescription }}</p>
+                            <div class="multi-social">
+                                <!-- <a href="index.html#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="index.html#"><i class="fab fa-twitter"></i></a>
+                                <a href="index.html#"><i class="fab fa-pinterest-p"></i></a>
+                                <a href="index.html#"><i class="fab fa-linkedin-in"></i></a> -->
+                            </div>
+                        </div>
+                    </div>
+                    <button class="icon-btn expand-btn"><i class="fas fa-share-alt"></i></button>
+                    <div class="team-info bg-smoke">
+                        <h4 class="team-title"><a href="https://html.vecurosoft.com/knirpse/demo/team-details.html">{{ tc.name }}</a></h4>
+                        <span class="team-desig">{{ tc.title }}</span>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+    </div>
+</section>
