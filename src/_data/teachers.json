@@ -1,0 +1,24 @@
+{
+    "list": [{
+            "name": "Miss Irma",
+            "image": "",
+            "title": "Teacher",
+            "shortDescription": "",
+            "description": ""
+        },
+        {
+            "name": "Miss Nita",
+            "image": "",
+            "title": "Teacher Assistant",
+            "shortDescription": "",
+            "description": ""
+        },
+        {
+            "name": "Miss Icha",
+            "image": "",
+            "title": "Teacher Assistant",
+            "shortDescription": "",
+            "description": ""
+        }
+    ]
+}

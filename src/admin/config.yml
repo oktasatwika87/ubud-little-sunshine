@@ -68,6 +68,27 @@ collections:
                 label: "Description"
                 widget: text
 
+      - name: "teachers"
+        label: "Teachers"
+        file: "src/_data/teachers.json"
+        fields:
+          - name: list 
+            label: "Our Services"
+            widget: list
+            fields:
+              - name: "name"
+                label: "Name"
+              - name: "image"
+                label: "Image"
+                widget: image
+              - name: "title"
+                label: "Title"
+              - name: "shortDescription"
+                label: "Short Description"
+              - name: "content"
+                label: "Description"
+                widget: text
+
       - name: "classes"
         label: "On Going Classes"
         file: "src/_data/classes.json"
