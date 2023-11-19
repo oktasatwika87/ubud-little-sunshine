@@ -1,24 +1,28 @@
 {
-    "list": [{
-            "name": "Miss Irma",
-            "image": "",
-            "title": "Teacher",
-            "shortDescription": "",
-            "description": ""
-        },
-        {
-            "name": "Miss Nita",
-            "image": "",
-            "title": "Teacher Assistant",
-            "shortDescription": "",
-            "description": ""
-        },
-        {
-            "name": "Miss Icha",
-            "image": "",
-            "title": "Teacher Assistant",
-            "shortDescription": "",
-            "description": ""
-        }
-    ]
+  "list": [
+    {
+      "name": "Miss Irma",
+      "image": "/assets/img/401540026_17893846802926772_8581712841633527952_n.jpg",
+      "title": "Teacher",
+      "shortDescription": "Miss Irma, is our Teacher in Todds A Classroom.",
+      "description": "",
+      "content": "Miss Irma is a meticulous teacher. She excels as a thoughtful planner at Ubud Little Sunshine.\n\nHer tone is always gentle, and she is a tender caregiver to toddlers. Miss Irma has completed comprehensive child development classes, enabling her to understand early childhood developmental milestones proficiently.\n\nMoreover, she showcases her culinary skills by adeptly crafting delicious cakes with the toddlers during cooking class sessions!\n\nWe all hold Miss Irma in high regard."
+    },
+    {
+      "name": "Miss Nita",
+      "image": "/assets/img/401573257_17893845515926772_680207465825276508_n.jpg",
+      "title": "Teacher Assistant",
+      "shortDescription": "Miss Nita, is our Assistant Teacher in Todds B classroom.",
+      "description": "",
+      "content": "Miss Nita is currently join the Montessori Course Certification with Teacher Training Administrator in Jakarta and learn more about Montessori for toddler age 3-6.\n\nShe loves to do art and craft with our toddlers, she is fast learner, and very friendly teacher.\n\nShe got her First Aid training and got the certificate too.\n\nShe has a lot of idea for the activities with toddlers, easy to bound with the kids because she has good energy.\n\nAll of our toddlers and teachers love her so much!"
+    },
+    {
+      "name": "Miss Icha",
+      "image": "/assets/img/401647818_17893791323926772_1746519007765528267_n.jpg",
+      "title": "Teacher Assistant",
+      "shortDescription": "Miss Ica, is our Assistant Teacher in Todds A classroom.",
+      "description": "",
+      "content": "Miss Ica has warm-hearted energy and very lovable, her charming smile and friendly character always stay around Ubud Little Sunshine all day long.\n\nMiss Ica is a graduate with the highest honors in English Literature from Udayana University! In addition to being proficient in English, Miss Ica is also fluent in French.\n\nAll of our toddlers and teachers love her so much! "
+    }
+  ]
 }
