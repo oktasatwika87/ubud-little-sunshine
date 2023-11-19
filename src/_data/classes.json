@@ -1,82 +1,77 @@
 {
   "list": [
     {
-      "image": "/assets/img/class/class-1.jpg",
+      "price": "IDR 2.500.000",
       "name": "Todds A ",
+      "time": "3 hours (10am - 1pm)",
+      "published": true,
+      "schedule": [
+        {
+          "title": "Arrival Time - Free Play",
+          "time": "09:50am - 10:10am",
+          "description": "Children freely settle in and explore upon arrival, transitioning to adjust, interact, play, and explore. Promotes independence, socialization, and self-directed learning in a relaxed and welcoming environment."
+        },
+        {
+          "title": "Morning Circle",
+          "time": "10:10am - 10:30am",
+          "description": "Promotes structure, security, and routine while fostering social interaction, teamwork, and language development. Enhances attention, listening skills, and a sense of belonging in a nurturing toddler community."
+        },
+        {
+          "title": "Morning Excercises",
+          "time": "10:30am - 10:45am",
+          "description": "Start the day with fun and energizing activities for toddlers. Engage in gentle stretches, dance, and simple yoga poses to promote physical activity, coordination, and a positive start to the day."
+        },
+        {
+          "title": "Individual Activities",
+          "time": "10:45am - 11:00am",
+          "description": "Foster independence and creativity in toddlers with a variety of engaging solo tasks. From art projects to puzzles, these activities encourage self-expression and cognitive development in a nurturing environment."
+        },
+        {
+          "title": "1st Group Activities",
+          "time": "11:00am - 11:20am",
+          "description": "Group activities promote participation, cooperation, and learning. Circle time, stories, songs, games, and exercises enhance social interaction, language, listening, and following instructions. Fosters community, cognitive, and motor abilities."
+        },
+        {
+          "title": "Clean Up",
+          "time": "11:20am - 11:30am",
+          "description": "Allocated time for children to learn tidying and organizing. Encourages responsibility, cooperation, and self-help skills through putting away toys and materials. Promotes order, cleanliness, and good habits for a harmonious classroom."
+        },
+        {
+          "title": "Snack Time, Dish washing, Clean Up",
+          "time": "11:30am - 12:00pm",
+          "description": "A holistic experience for toddlers, combining nutrition, responsibility, and teamwork. Children enjoy a healthy snack, then engage in hands-on learning as they wash their own dishes and collaboratively tidy up their space, fostering independence and valuable life skills."
+        },
+        {
+          "title": "Diaper Changing",
+          "time": "12:00pm - 12:10pm",
+          "description": "Involves teaching children hygiene skills. It promotes independence, responsibility, and cleanliness as toddlers learn to wash dishes and caregivers change diapers, ensuring a healthy and comfortable environment for all children in the class."
+        },
+        {
+          "title": "2nd Group Activities, Singing and Dancing",
+          "time": "12:10pm - 12:40pm",
+          "description": "Let toddlers come together in joyous harmony. Through group activities, delightful songs, and energetic dancing, they develop social skills, coordination, and a love for music, creating a lively and interactive classroom atmosphere."
+        },
+        {
+          "title": "Closing Circle",
+          "time": "12:40pm - 12:50pm",
+          "description": "Marks the end of the day and provides a time for reflection and closure. Toddlers gather together to share experiences, sing songs, engage in calming activities, and say goodbye, fostering a sense of community, relaxation, and preparing them for a smooth transition to the next part of their day."
+        },
+        {
+          "title": "Pickup Time",
+          "time": "12:50pm - 1:00pm",
+          "description": "Parents or guardians come to collect their children. It allows for a smooth transition, providing a time for communication, sharing updates, and ensuring a safe and organized departure process for each child, promoting a positive connection between home and the toddler's learning environment."
+        }
+      ],
+      "capacity": "7 Toddlers",
+      "image": "/assets/img/class/class-1.jpg",
       "short": "Nurturing Toddlers for Holistic Growth in a Safe, Stimulating, and Loving Educational Environment",
       "description": "At Ubud Little Sunshine, we are dedicated to providing a warm and nurturing environment for your precious toddlers aged 15 months to 2 years. Our 'Todds A' Class is thoughtfully designed to support the growth and development of your child during this crucial stage of their early years.\n\nOur experienced and caring educators understand the unique needs of toddlers, and we've created a stimulating and safe space where your child can explore, learn, and grow.  Here's what you can expect from our 'Todds A' Class:\n\n- Individualise Attention: We believe in the power of one-on-one interaction. Each child receives personalise care and support, ensuring their specific needs are met.\n\n- Holistic Development: Our curriculum is carefully crafted to promote physical, cognitive, social, and emotional development. Through play, sensory activities, and structured learning, we help your child build a strong foundation for future education.\n\n- Safe and Nurturing Environment: Safety is our top priority. Our classrooms are childproofed, and our staff is trained to create a secure, loving atmosphere where your child can thrive.\n\n- Social Interaction: Toddlers begin to develop essential social skills at this age. Our 'Todds A' Class provides opportunities for your child to interact with peers, fostering friendship and cooperation.\n\n- Communication Skills: We encourage language development through storytelling, songs, and interactive activities, helping your child build a strong communication foundation.\n\n- Creative Exploration: Through art, music, and movement, we ignite your child's creativity, fostering a love for self-expression and imagination.\n\n- Outdoor Play: We recognise the importance of fresh air and physical activity. Weather permitting, our outdoor play area allows your child to engage in active play and explore the natural world.\n\nUbud Little Sunshine's 'Todds A' Class is the perfect place for your toddler to embark on their educational journey while feeling secure, loved, and encouraged. We invite you to join our community and witness your child's development flourish in our care.",
-      "price": "IDR 2.500.000",
-      "age": "15 months - 2 years",
-      "time": "3 hours (10am - 1pm)",
-      "capacity": "7 Toddlers",
-      "published": true,
-      "schedule": [
-        {
-          "title": "Arrival Time - Free Play",
-          "time": "09:50am - 10:10am",
-          "description": "Children freely settle in and explore upon arrival, transitioning to adjust, interact, play, and explore. Promotes independence, socialization, and self-directed learning in a relaxed and welcoming environment."
-        },
-        {
-          "title": "Morning Circle",
-          "time": "10:10am - 10:30am",
-          "description": "Promotes structure, security, and routine while fostering social interaction, teamwork, and language development. Enhances attention, listening skills, and a sense of belonging in a nurturing toddler community."
-        },
-        {
-          "title": "Morning Excercises",
-          "time": "10:30am - 10:45am",
-          "description": "Start the day with fun and energizing activities for toddlers. Engage in gentle stretches, dance, and simple yoga poses to promote physical activity, coordination, and a positive start to the day."
-        },
-        {
-          "title": "Individual Activities",
-          "time": "10:45am - 11:00am",
-          "description": "Foster independence and creativity in toddlers with a variety of engaging solo tasks. From art projects to puzzles, these activities encourage self-expression and cognitive development in a nurturing environment."
-        },
-        {
-          "title": "1st Group Activities",
-          "time": "11:00am - 11:20am",
-          "description": "Group activities promote participation, cooperation, and learning. Circle time, stories, songs, games, and exercises enhance social interaction, language, listening, and following instructions. Fosters community, cognitive, and motor abilities."
-        },
-        {
-          "title": "Clean Up",
-          "time": "11:20am - 11:30am",
-          "description": "Allocated time for children to learn tidying and organizing. Encourages responsibility, cooperation, and self-help skills through putting away toys and materials. Promotes order, cleanliness, and good habits for a harmonious classroom."
-        },
-        {
-          "title": "Snack Time, Dish washing, Clean Up",
-          "time": "11:30am - 12:00pm",
-          "description": "A holistic experience for toddlers, combining nutrition, responsibility, and teamwork. Children enjoy a healthy snack, then engage in hands-on learning as they wash their own dishes and collaboratively tidy up their space, fostering independence and valuable life skills."
-        },
-        {
-          "title": "Diaper Changing",
-          "time": "12:00pm - 12:10pm",
-          "description": "Involves teaching children hygiene skills. It promotes independence, responsibility, and cleanliness as toddlers learn to wash dishes and caregivers change diapers, ensuring a healthy and comfortable environment for all children in the class."
-        },
-        {
-          "title": "2nd Group Activities, Singing and Dancing",
-          "time": "12:10pm - 12:40pm",
-          "description": "Let toddlers come together in joyous harmony. Through group activities, delightful songs, and energetic dancing, they develop social skills, coordination, and a love for music, creating a lively and interactive classroom atmosphere."
-        },
-        {
-          "title": "Closing Circle",
-          "time": "12:40pm - 12:50pm",
-          "description": "Marks the end of the day and provides a time for reflection and closure. Toddlers gather together to share experiences, sing songs, engage in calming activities, and say goodbye, fostering a sense of community, relaxation, and preparing them for a smooth transition to the next part of their day."
-        },
-        {
-          "title": "Pickup Time",
-          "time": "12:50pm - 1:00pm",
-          "description": "Parents or guardians come to collect their children. It allows for a smooth transition, providing a time for communication, sharing updates, and ensuring a safe and organized departure process for each child, promoting a positive connection between home and the toddler's learning environment."
-        }
-      ]
+      "age": "15 months - 2 years"
     },
     {
-      "image": "/assets/img/child-3046494_1280.jpg",
-      "name": "Todds B",
-      "short": "Nurturing Minds, Fostering Growth, and Cultivating a Love for Learning in a Safe and Enriching Environment",
-      "description": "Welcome to the 'Todds B' Class at Ubud Little Sunshine, where we provide an extended and enriching educational experience for children aged 2 to 4 years. Our 'Todds B' Class offers a more comprehensive curriculum, introducing your child to the exciting worlds of Phonics and Math, all while continuing to foster holistic development.\n\nHere's what sets our 'Todds B' Class apart:\n\nExtended Duration: Our program offers a longer class duration, allowing children to engage more deeply with their learning experiences. This additional time ensures that your child can absorb and explore new concepts at their own pace.\n\nPhonics Exploration: We believe in the power of early literacy development. In our 'Todds B' Class, your child will begin their journey into the world of Phonics, laying the foundation for strong reading and language skills. Through interactive activities, storytelling, and games, we make learning letters and sounds engaging and fun.\n\nIntroduction to Math: Early math skills are vital for a child's cognitive development. Our 'Todds B' Class introduces children to basic mathematical concepts through age-appropriate activities and games. We foster a love for numbers and problem-solving, setting the stage for future math success.\n\nComprehensive Holistic Learning: Our curriculum remains committed to providing holistic development, encompassing physical, cognitive, social, and emotional growth. Through play, sensory experiences, and structured lessons, your child will continue building a well-rounded foundation for future education.\n\nIndividualised Attention: Each child receives the personalised care and support they need. Our experienced educators understand the unique strengths and challenges of children and tailor their approach accordingly.\n\nSafe and Nurturing Environment: Safety and emotional well-being are our top priorities. Our classrooms are designed with your child's safety in mind, and our staff creates a loving and secure atmosphere where your child can thrive.\n\nSocial and Creative Exploration: Social skills continue to develop as your child interacts with peers and participates in creative activities, such as art, music, and outdoor play.\n\nJoin the 'Todds B' Class at Ubud Little Sunshine, where your child will embark on an educational adventure that expands their horizons and instills a lifelong love of learning. We're dedicated to nurturing young minds and providing a strong foundation for their academic journey.\"",
       "price": "IDR 3.000.000",
-      "age": "2 years - 4 years ",
+      "name": "Todds B",
       "time": "5 hours (9am - 2pm)",
-      "capacity": "8 Toddlers",
       "published": true,
       "schedule": [
         {
@@ -134,7 +129,12 @@
           "time": "12:50pm - 1:00pm",
           "description": "Parents or guardians come to collect their children. It allows for a smooth transition, providing a time for communication, sharing updates, and ensuring a safe and organized departure process for each child, promoting a positive connection between home and the toddler's learning environment."
         }
-      ]
+      ],
+      "capacity": "8 Toddlers",
+      "image": "/assets/img/child-3046494_1280.jpg",
+      "short": "Nurturing Minds, Fostering Growth, and Cultivating a Love for Learning in a Safe and Enriching Environment",
+      "description": "Welcome to the 'Todds B' Class at Ubud Little Sunshine, where we provide an extended and enriching educational experience for children aged 2 to 4 years. Our 'Todds B' Class offers a more comprehensive curriculum, introducing your child to the exciting worlds of Phonics and Math, all while continuing to foster holistic development.\n\nHere's what sets our 'Todds B' Class apart:\n\n* Extended Duration: Our program offers a longer class duration, allowing children to engage more deeply with their learning experiences. This additional time ensures that your child can absorb and explore new concepts at their own pace.\n* Phonics Exploration: We believe in the power of early literacy development. In our 'Todds B' Class, your child will begin their journey into the world of Phonics, laying the foundation for strong reading and language skills. Through interactive activities, storytelling, and games, we make learning letters and sounds engaging and fun.\n* Introduction to Math: Early math skills are vital for a child's cognitive development. Our 'Todds B' Class introduces children to basic mathematical concepts through age-appropriate activities and games. We foster a love for numbers and problem-solving, setting the stage for future math success.\n* Comprehensive Holistic Learning: Our curriculum remains committed to providing holistic development, encompassing physical, cognitive, social, and emotional growth. Through play, sensory experiences, and structured lessons, your child will continue building a well-rounded foundation for future education.\n* Individualised Attention: Each child receives the personalised care and support they need. Our experienced educators understand the unique strengths and challenges of children and tailor their approach accordingly.\n* Safe and Nurturing Environment: Safety and emotional well-being are our top priorities. Our classrooms are designed with your child's safety in mind, and our staff creates a loving and secure atmosphere where your child can thrive.\n* Social and Creative Exploration: Social skills continue to develop as your child interacts with peers and participates in creative activities, such as art, music, and outdoor play.\n\nJoin the 'Todds B' Class at Ubud Little Sunshine, where your child will embark on an educational adventure that expands their horizons and instills a lifelong love of learning. We're dedicated to nurturing young minds and providing a strong foundation for their academic journey.\"",
+      "age": "2 years - 4 years "
     }
   ]
 }
