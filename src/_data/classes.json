@@ -1,11 +1,11 @@
 {
   "list": [
     {
-      "price": "IDR 2.500.000",
+      "price": "IDR 3.000.000",
       "name": "Todds A ",
       "time": "3 hours (10am - 1pm)",
       "published": true,
-      "dailyPrice": "IDR 250.000",
+      "dailyPrice": "IDR 275.000",
       "schedule": [
         {
           "title": "Arrival Time - Free Play",
