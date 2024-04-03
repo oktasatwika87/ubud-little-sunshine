@@ -13,7 +13,7 @@
 
       <!-- Single Item -->
       {% for img in gallery.list %}
-      <li><a href="{{ img.url }}" class="plus-btn popup-image"><img src="{{ img.url }}" alt="project-img"></a></li>
+      <li><a href="{{ img.url }}" class="plus-btn popup-image"><img src="{{ img.url }}" alt="project-img" height="300px" loading="lazy"></a></li>
       {% endfor %}
     </ul>
   </div>
