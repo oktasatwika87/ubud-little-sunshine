@@ -1,20 +1,6 @@
 {
   "list": [
     {
-      "name": "Miss Irma",
-      "image": "/assets/img/mis-irma.jpg",
-      "title": "Teacher",
-      "shortDescription": "Lorem ipsum dolor sit amet",
-      "content": "Lorem ipsum dolor sit amet"
-    },
-    {
-      "name": "Miss Agung",
-      "image": "/assets/img/mis-agung.jpg",
-      "title": "Teacher",
-      "shortDescription": "Lorem ipsum dolor sit amet",
-      "content": "Lorem ipsum dolor sit amet"
-    },
-    {
       "name": "Miss Nita",
       "image": "/assets/img/mis-nita.jpg",
       "title": "Teacher Assistant",
@@ -40,20 +26,6 @@
       "image": "/assets/img/mis-dewi.jpg",
       "name": "Miss Dewi",
       "title": "Teacher Assistant",
-      "shortDescription": "Lorem ipsum dolor sit amet",
-      "content": "Lorem ipsum dolor sit amet"
-    },
-    {
-      "title": "Teacher Assistant",
-      "name": "Miss Komang",
-      "image": "/assets/img/mis-komang.jpg",
-      "shortDescription": "Lorem ipsum dolor sit amet",
-      "content": "Lorem ipsum dolor sit amet"
-    },
-    {
-      "title": "School Scretary",
-      "image": "/assets/img/mis-yuni.jpg",
-      "name": "Miss Yuni",
       "shortDescription": "Lorem ipsum dolor sit amet",
       "content": "Lorem ipsum dolor sit amet"
     }
