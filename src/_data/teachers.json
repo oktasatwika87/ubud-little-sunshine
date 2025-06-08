@@ -56,6 +56,13 @@
       "name": "Miss Yuni",
       "shortDescription": "Lorem ipsum dolor sit amet",
       "content": "Lorem ipsum dolor sit amet"
+    },
+    {
+      "name": "Miss Ajeng",
+      "image": "/assets/img/whatsapp-image-2025-06-08-at-22.03.18_2eae27b7.jpg",
+      "title": "Founder",
+      "shortDescription": "Lorem ipsum",
+      "content": "Lorem ipsum"
     }
   ]
 }
