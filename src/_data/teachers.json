@@ -2,32 +2,60 @@
   "list": [
     {
       "name": "Miss Irma",
-      "image": "/assets/img/401540026_17893846802926772_8581712841633527952_n.jpg",
+      "image": "/assets/img/mis-irma.jpg",
       "title": "Teacher",
-      "shortDescription": "Miss Irma, is our Teacher in Todds A Classroom.",
-      "content": "Miss Irma is a meticulous teacher. She excels as a thoughtful planner at Ubud Little Sunshine.\n\nHer tone is always gentle, and she is a tender caregiver to toddlers. Miss Irma has completed comprehensive child development classes, enabling her to understand early childhood developmental milestones proficiently.\n\nMoreover, she showcases her culinary skills by adeptly crafting delicious cakes with the toddlers during cooking class sessions!\n\nWe all hold Miss Irma in high regard."
-    },
-    {
-      "name": "Miss Icha",
-      "image": "/assets/img/401647818_17893791323926772_1746519007765528267_n.jpg",
-      "title": "Teacher Assistant",
-      "shortDescription": "Miss Ica, is our Assistant Teacher in Todds A classroom.",
-      "content": "Miss Ica has warm-hearted energy and very lovable, her charming smile and friendly character always stay around Ubud Little Sunshine all day long.\n\nMiss Ica is a graduate with the highest honors in English Literature from Udayana University! In addition to being proficient in English, Miss Ica is also fluent in French.\n\nAll of our toddlers and teachers love her so much! "
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
     },
     {
       "name": "Miss Agung",
-      "image": "/assets/img/whatsapp-image-2024-01-18-at-2.58.35 pm.jpeg",
+      "image": "/assets/img/mis-agung.jpg",
       "title": "Teacher",
-      "shortDescription": "Miss Irma, is our Teacher in Todds B Classroom.",
-      "content": "Miss Agung is a meticulous teacher. She excels as a thoughtful planner at Ubud Little Sunshine.\n\nHer tone is always gentle, and she is a tender caregiver to toddlers. Miss Irma has completed comprehensive child development classes, enabling her to understand early childhood developmental milestones proficiently.\n\nMoreover, she showcases her culinary skills by adeptly crafting delicious cakes with the toddlers during cooking class sessions!"
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
     },
     {
       "name": "Miss Nita",
-      "image": "/assets/img/401573257_17893845515926772_680207465825276508_n.jpg",
+      "image": "/assets/img/mis-nita.jpg",
       "title": "Teacher Assistant",
-      "shortDescription": "Miss Nita, is our Assistant Teacher in Todds B classroom.",
+      "shortDescription": "Lorem ipsum dolor sit amet",
       "description": "",
-      "content": "Miss Nita is currently join the Montessori Course Certification with Teacher Training Administrator in Jakarta and learn more about Montessori for toddler age 3-6.\n\nShe loves to do art and craft with our toddlers, she is fast learner, and very friendly teacher.\n\nShe got her First Aid training and got the certificate too.\n\nShe has a lot of idea for the activities with toddlers, easy to bound with the kids because she has good energy.\n\nAll of our toddlers and teachers love her so much!"
+      "content": "Lorem ipsum dolor sit amet"
+    },
+    {
+      "name": "Miss Ayu",
+      "image": "/assets/img/mis-ayu.jpg",
+      "title": "Teacher Assistant",
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
+    },
+    {
+      "name": "Miss Tari",
+      "image": "/assets/img/mis-tari.jpg",
+      "title": "Teacher Assistant",
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
+    },
+    {
+      "image": "/assets/img/mis-dewi.jpg",
+      "name": "Miss Dewi",
+      "title": "Teacher Assistant",
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
+    },
+    {
+      "title": "Teacher Assistant",
+      "name": "Miss Komang",
+      "image": "/assets/img/mis-komang.jpg",
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
+    },
+    {
+      "title": "School Scretary",
+      "image": "/assets/img/mis-yuni.jpg",
+      "name": "Miss Yuni",
+      "shortDescription": "Lorem ipsum dolor sit amet",
+      "content": "Lorem ipsum dolor sit amet"
     }
   ]
 }
