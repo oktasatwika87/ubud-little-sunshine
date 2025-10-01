@@ -1,73 +1,33 @@
 {
   "list": [
     {
-      "price": "IDR 7.000.000",
+      "price": "IDR 5.000.000",
       "name": "Toddler Community",
-      "time": "6 hours (9am - 3pm)",
+      "time": "8:30 AM - 3:00 PM",
       "published": true,
-      "dailyPrice": "IDR 500.000",
+      "dailyPrice": "IDR 14.250.000",
       "schedule": [
         {
-          "title": "Arrival Time - Free Play",
-          "time": "09:50am - 10:10am",
-          "description": "Children freely settle in and explore upon arrival, transitioning to adjust, interact, play, and explore. Promotes independence, socialization, and self-directed learning in a relaxed and welcoming environment."
+          "title": "Morning Activities",
+          "description": "Circle Time: Singing, stories, and connection.\n\nPractical Life Exercises: Pouring, scooping, and sorting to build coordination and independence.\n\nSensorial Exploration: Activities that refine senses and spark curiosity",
+          "time": "8:30 AM - 12:00 PM"
         },
         {
-          "title": "Morning Circle",
-          "time": "10:10am - 10:30am",
-          "description": "Promotes structure, security, and routine while fostering social interaction, teamwork, and language development. Enhances attention, listening skills, and a sense of belonging in a nurturing toddler community."
+          "title": "Midday Activities",
+          "description": "Snack & Meal Times: Learning to eat independently and enjoy nutritious meals.\n\nOutdoor Play: Running, climbing, and nature exploration.",
+          "time": "12:00 PM - 1:00 PM"
         },
         {
-          "title": "Morning Excercises",
-          "time": "10:30am - 10:45am",
-          "description": "Start the day with fun and energizing activities for toddlers. Engage in gentle stretches, dance, and simple yoga poses to promote physical activity, coordination, and a positive start to the day."
-        },
-        {
-          "title": "Individual Activities",
-          "time": "10:45am - 11:00am",
-          "description": "Foster independence and creativity in toddlers with a variety of engaging solo tasks. From art projects to puzzles, these activities encourage self-expression and cognitive development in a nurturing environment."
-        },
-        {
-          "title": "1st Group Activities",
-          "time": "11:00am - 11:20am",
-          "description": "Group activities promote participation, cooperation, and learning. Circle time, stories, songs, games, and exercises enhance social interaction, language, listening, and following instructions. Fosters community, cognitive, and motor abilities."
-        },
-        {
-          "title": "Clean Up",
-          "time": "11:20am - 11:30am",
-          "description": "Allocated time for children to learn tidying and organizing. Encourages responsibility, cooperation, and self-help skills through putting away toys and materials. Promotes order, cleanliness, and good habits for a harmonious classroom."
-        },
-        {
-          "title": "Snack Time, Dish washing, Clean Up",
-          "time": "11:30am - 12:00pm",
-          "description": "A holistic experience for toddlers, combining nutrition, responsibility, and teamwork. Children enjoy a healthy snack, then engage in hands-on learning as they wash their own dishes and collaboratively tidy up their space, fostering independence and valuable life skills."
-        },
-        {
-          "title": "Diaper Changing",
-          "time": "12:00pm - 12:10pm",
-          "description": "Involves teaching children hygiene skills. It promotes independence, responsibility, and cleanliness as toddlers learn to wash dishes and caregivers change diapers, ensuring a healthy and comfortable environment for all children in the class."
-        },
-        {
-          "title": "2nd Group Activities, Singing and Dancing",
-          "time": "12:10pm - 12:40pm",
-          "description": "Let toddlers come together in joyous harmony. Through group activities, delightful songs, and energetic dancing, they develop social skills, coordination, and a love for music, creating a lively and interactive classroom atmosphere."
-        },
-        {
-          "title": "Closing Circle",
-          "time": "12:40pm - 12:50pm",
-          "description": "Marks the end of the day and provides a time for reflection and closure. Toddlers gather together to share experiences, sing songs, engage in calming activities, and say goodbye, fostering a sense of community, relaxation, and preparing them for a smooth transition to the next part of their day."
-        },
-        {
-          "title": "Pickup Time",
-          "time": "12:50pm - 1:00pm",
-          "description": "Parents or guardians come to collect their children. It allows for a smooth transition, providing a time for communication, sharing updates, and ensuring a safe and organized departure process for each child, promoting a positive connection between home and the toddler's learning environment."
+          "title": "Afternoon Activity (Full-Day Program)",
+          "time": "1:00 PM - 3:00 PM",
+          "description": "Creative Play: Arts, crafts, and imaginative exploration.\n\nMusic & Movement: Dancing, clapping, and developing rhythm.\n\nCalm Time: Opportunities for rest or quiet play."
         }
       ],
       "capacity": "18 Toddlers",
       "image": "/assets/img/img_4370fix.jpg",
       "short": "Nurturing Toddlers for Holistic Growth in a Safe, Stimulating, and Loving Educational Environment",
-      "description": "At Ubud Little Sunshine, we are dedicated to providing a warm and nurturing environment for your precious toddlers aged 18 months to 3 years. Our Toddler Class is thoughtfully designed to support the growth and development of your child during this crucial stage of their early years.\r\n\r\nOur experienced and caring educators understand the unique needs of toddlers, and we've created a stimulating and safe space where your child can explore, learn, and grow.  Here's what you can expect from our Toddler Class:\r\n\r\n* Individualise Attention: We believe in the power of one-on-one interaction. Each child receives personalise care and support, ensuring their specific needs are met.\r\n* Holistic Development: Our curriculum is carefully crafted to promote physical, cognitive, social, and emotional development. Through play, sensory activities, and structured learning, we help your child build a strong foundation for future education.\r\n* Safe and Nurturing Environment: Safety is our top priority. Our classrooms are childproofed, and our staff is trained to create a secure, loving atmosphere where your child can thrive.\r\n* Social Interaction: Toddlers begin to develop essential social skills at this age. Our Toddler Class provides opportunities for your child to interact with peers, fostering friendship and cooperation.\r\n* Communication Skills: We encourage language development through storytelling, songs, and interactive activities, helping your child build a strong communication foundation.\r\n* Creative Exploration: Through art, music, and movement, we ignite your child's creativity, fostering a love for self-expression and imagination.\r\n* Outdoor Play: We recognise the importance of fresh air and physical activity. Weather permitting, our outdoor play area allows your child to engage in active play and explore the natural world.\r\n\r\nUbud Little Sunshine's Toddler Class is the perfect place for your toddler to embark on their educational journey while feeling secure, loved, and encouraged. We invite you to join our community and witness your child's development flourish in our care.",
-      "age": "18 months - 3 years"
+      "description": "At Ubud Little Sunshine, we believe that the toddler years are a crucial period for exploration, growth, and self-discovery. Our Montessori-inspired Toddler Program nurtures independence and fosters a love for learning in a safe, joyful, and prepared environment.\r\n\r\n**The Montessori philosophy in Toddler Class will focuses on:**\r\n\r\n* Child-Centered Learning: Children are free to explore materials and activities at their own pace.\r\n* Independence: Encouraging toddlers to accomplish tasks on their own, building confidence and practical life skills.\r\n* Prepared Environment: Classrooms are designed to meet the developmental needs of toddlers, with age-appropriate materials and spaces for movement.\r\n* Hands-On Learning: Toddlers learn by doing, using all their senses to explore and make discoveries.\r\n\r\nOur Toddler Class offers a warm, engaging environment where young children begin developing independence, language, motor skills, and social interaction. Here’s what our curriculum covers:\r\n\r\n* Practical Life: Activities like pouring, scooping, and dressing frames help children develop fine motor skills, independence, and a sense of responsibility. This area also includes the beginning of toilet training, where children are gently guided to recognize body signals and gradually build confidence using the toilet.\r\n* Sensorial: Materials such as color tablets and sound cylinders support exploration through touch, sight, and sound.\r\n* Language: Children are introduced to basic vocabulary, picture-word matching, storytelling, and songs in both English and Bahasa.\r\n* Early Math: Sorting, matching, and counting objects lay the foundation for understanding quantity and order.\r\n* Gross Motor Development: Outdoor play includes climbing, balancing, and nature walks, encouraging body coordination.\r\n* Social Development: Children learn basic routines, engage in parallel play, and begin to understand turn-taking and cooperation.\r\n* Creative Expression: Through painting, crafts, music, and movement, children express emotions and stimulate imagination.\n\r\n**Expected Outcomes by the end of the Toddler Program:**\r\n* Increased independence in dressing, eating, and toileting routines\r\n* Improved fine and gross motor coordination\r\n* Ability to follow simple instructions and express basic needs for\r\n* Introduction to numbers, colors, and shapes through hands-on activities\r\n* Growing confidence in group settings and peer interactions\r\n* Development of empathy, sharing, and social awareness\r\n* Strengthened curiosity and a love of learning",
+      "age": "1.5 to 3 years old"
     },
     {
       "price": "IDR 7.000.000",
