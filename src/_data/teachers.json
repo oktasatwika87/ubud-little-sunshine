@@ -30,9 +30,9 @@
       "content": "Lorem ipsum dolor sit amet"
     },
     {
-      "name": "Miss Tari",
-      "image": "/assets/img/mis-tari.jpg",
       "title": "Teacher Assistant",
+      "image": "/assets/img/mis-yuni.jpg",
+      "name": "Miss Yuni",
       "shortDescription": "Lorem ipsum dolor sit amet",
       "content": "Lorem ipsum dolor sit amet"
     },
@@ -47,13 +47,6 @@
       "title": "Teacher Assistant",
       "name": "Miss Komang",
       "image": "/assets/img/mis-komang.jpg",
-      "shortDescription": "Lorem ipsum dolor sit amet",
-      "content": "Lorem ipsum dolor sit amet"
-    },
-    {
-      "title": "School Scretary",
-      "image": "/assets/img/mis-yuni.jpg",
-      "name": "Miss Yuni",
       "shortDescription": "Lorem ipsum dolor sit amet",
       "content": "Lorem ipsum dolor sit amet"
     },
