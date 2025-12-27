@@ -1,0 +1,337 @@
+{
+  "site": {
+    "name": "Ubud Little Sunshine",
+    "type": "Early Years Montessori School",
+    "source": "handbook.pdf"
+  },
+  "navigation": [
+    {
+      "url": "/",
+      "name": "Home",
+      "content": [
+        {
+          "title": "Welcome",
+          "body": "Welcome to **Ubud Little Sunshine Montessori Learning Center**.\n\nOur mission is to provide a thoughtfully prepared Montessori environment where children can explore, grow, and develop into confident, independent individuals who love learning. We value open communication and collaboration with families to support each child’s journey.\n"
+        },
+        {
+          "title": "What You’ll Find on This Website",
+          "body": "- Who we are: philosophy, mission, vision, and values\n- Our Montessori approach\n- Programs (Nursery, Toddler, Casa)\n- Enrollment steps\n- Fees and payment terms\n- After Class activities\n- School guidelines and parent communication\n"
+        }
+      ]
+    },
+    {
+      "url": "/about",
+      "name": "About ULS",
+      "content": [
+        {
+          "title": "Our Philosophy",
+          "body": "Our philosophy is rooted in the Montessori approach, emphasizing **respect, independence, and a love of learning**. We believe children are naturally curious and capable, and they thrive when supported by the right environment and guidance.\n"
+        },
+        {
+          "title": "Our Core Values",
+          "body": "- **Respect for the Child**: Every child is capable, unique, and deserves kindness, dignity, and trust.\n- **Love for Learning**: We nurture curiosity and joy in discovery.\n- **Independence**: Children grow confidence through real responsibility.\n- **Community, Grace & Courtesy**: Empathy, compassion, belonging.\n- **Holistic Development**: Emotional, social, physical, intellectual.\n- **Connection to Nature & Local Culture**: Honoring environment, traditions, roots.\n- **Partnership with Families**: Children flourish best when school and parents grow together.\n"
+        },
+        {
+          "title": "Our Core Principles",
+          "body": "- **Freedom Within Limits**\n- **Hands-On Learning**\n- **Prepared Environment**\n- **Child-Centered Approach**\n- **Intrinsic Motivation**\n"
+        },
+        {
+          "title": "Mission",
+          "body": "We provide a nurturing, safe, and purposeful Montessori environment where children are guided by their natural curiosity. We respect each child’s pace and support holistic development—intellectual, physical, social, emotional, and spiritual—rooted in nature and local culture.\n"
+        },
+        {
+          "title": "Vision",
+          "body": "To inspire children to shine with **confidence, curiosity, and kindness**—connected to their roots, caring for their world, and ready to contribute with a peaceful heart.\n"
+        }
+      ]
+    },
+    {
+      "url": "/montessori",
+      "name": "Montessori",
+      "content": [
+        {
+          "title": "What is Montessori?",
+          "body": "The Montessori Method (developed by Dr. Maria Montessori) is based on the belief that children learn best through **hands-on experiences**, real-life activities, and freedom to explore at their own pace.\n"
+        },
+        {
+          "title": "Key Principles",
+          "body": "- **The Child as the Centre of Learning**: We follow the child, not a rigid schedule.\n- **Prepared Environment**: Calm, orderly, child-sized, and filled with purposeful materials.\n- **Hands-On Learning**: Children learn by doing with scientifically designed materials.\n- **Freedom Within Limits**: Choice and movement within clear boundaries.\n- **Intrinsic Motivation**: No stickers, grades, or rewards—joy and purpose drive learning.\n- **Role of the Teacher**: Guides who observe, prepare, introduce, and support.\n"
+        },
+        {
+          "title": "Why We Use Montessori at ULS",
+          "body": "- Builds independence (“help me do it myself”)\n- Follows each child’s pace\n- Uses real, hands-on learning\n- Nurtures emotional & social skills (Grace & Courtesy)\n- Aligns with nature & local culture\n- Creates a calm, prepared environment\n- Builds life skills beyond academics\n"
+        },
+        {
+          "title": "How We Apply Montessori Daily",
+          "body": "- Beautiful, prepared classrooms (child-sized furniture, open shelves, defined areas)\n- Child-led choice with respectful boundaries\n- Practical life (pouring, washing, sweeping, caring for plants)\n- Daily independence routines (belongings, snacks, clean-up, self-care)\n- Grace & Courtesy (greeting, waiting, kind words, peaceful conflict resolution)\n- Observation-based lessons (individual/small group)\n- Nature and cultural connection (gardening, nature walks, celebrations)\n- Calm, respectful atmosphere where children feel safe, seen, respected, and loved\n"
+        }
+      ]
+    },
+    {
+      "url": "/team",
+      "name": "Team",
+      "content": [
+        {
+          "title": "Founders & Management",
+          "body": "- **Miss Ajeng (Founder)**: Founded ULS in June 2023; AMI Certified; inspired by Balinese values and Montessori.\n- **Miss Irina (Co-Founder)**: Montessori Certified; brings a multicultural background and commitment to early childhood education.\n- **Miss Echa (Secretary/Admin)**: Parent communication bridge; supports smooth communication and welcoming atmosphere.\n"
+        }
+      ]
+    },
+    {
+      "url": "/programs",
+      "name": "Programs",
+      "content": [
+        {
+          "title": "Overview",
+          "body": "We offer three early-years Montessori programs:\n\n- **Nursery (1.5–2.5 years)**\n- **Toddler (2.5–3.5 years)**\n- **Casa dei Bambini (3–6 years)**\n"
+        }
+      ]
+    },
+    {
+      "url": "/programs/nursery",
+      "name": "Nursery (1.5–2.5)",
+      "content": [
+        {
+          "title": "Schedule",
+          "body": "- **Monday–Friday**\n- **Half-Day Program: 09:00–12:00**\n"
+        },
+        {
+          "title": "Purpose",
+          "body": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.\n"
+        },
+        {
+          "title": "Daily Routine",
+          "body": "- Warm welcome and arrival routine\n- Individual Montessori work time\n- Language (songs, storytelling, object naming)\n- Practical Life (pouring, transferring, self-feeding)\n- Outdoor play and gross motor\n- Snack time\n- Music and movement\n- Diapering/toileting based on readiness\n- Calm dismissal routine\n"
+        },
+        {
+          "title": "Prepared Environment",
+          "body": "- Low shelves, accessible materials\n- Soft, safe, child-sized furnishings\n- Natural, beautiful elements\n- Calm atmosphere supporting focus and emotional security\n"
+        },
+        {
+          "title": "Areas of Development",
+          "body": "- Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)\n- Language (real objects, songs, conversations)\n- Sensorial & Fine Motor (posting, stacking, threading, sorting)\n- Gross Motor (climbing, balancing, running outdoors)\n- Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)\n"
+        },
+        {
+          "title": "Toileting & Diaper Care",
+          "body": "Readiness guides toileting. Children are not rushed. Diaper changing is respectful and hygienic, supporting comfort and dignity.\n"
+        },
+        {
+          "title": "What to Bring",
+          "body": "- Water bottle\n- Extra clothes (labelled)\n- Diapers and wipes\n- Appropriate shoes for movement\n- Comfort item if needed during adaptation\n"
+        },
+        {
+          "title": "Communication",
+          "body": "- Daily communication at drop-off/pick-up\n- Monthly digital communication book\n- Scheduled parent meetings (December and June)\n- Immediate notification for health/safety concerns\n"
+        },
+        {
+          "title": "Nursery Teachers",
+          "body": "- **Miss Komang**: Experienced with toddlers; supports a joyful classroom environment.\n- **Miss Nita**: Montessori-certified (9-month course); warm, nurturing guidance for youngest learners.\n"
+        }
+      ]
+    },
+    {
+      "url": "/programs/toddler",
+      "name": "Toddler (2.5–3.5)",
+      "content": [
+        {
+          "title": "Schedule",
+          "body": "- **Monday–Friday**\n- **Full-Day Program: 09:00–15:00**\n"
+        },
+        {
+          "title": "Purpose",
+          "body": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.\n"
+        },
+        {
+          "title": "Daily Routine",
+          "body": "- Welcoming & arrival routine\n- Montessori work cycle with child-led choices\n- Language (stories, songs, naming and classification)\n- Practical life (preparing food, cleaning, setting up)\n- Outdoor play & movement\n- Snack and social interaction\n- Toileting & care routines\n- Group activities (grace & courtesy, creative arts, music)\n"
+        },
+        {
+          "title": "Prepared Environment",
+          "body": "- Low shelves and accessible materials\n- Clear work areas for self-chosen activities\n- Opportunities to care for self and environment\n- Peaceful atmosphere supporting emotional stability\n"
+        },
+        {
+          "title": "Areas of Development",
+          "body": "- Practical Life (dressing frames, cleaning, watering, snack prep)\n- Sensorial (sorting by size/color/texture)\n- Language & Early Literacy (classification, matching, sound games)\n- Mathematical Concepts (counting, quantity comparison)\n- Movement (fine motor and gross motor)\n- Social–Emotional (cooperation, turn-taking, respectful communication)\n"
+        },
+        {
+          "title": "Parent Partnership & What to Bring",
+          "body": "Parents support independence through consistent routines and respectful communication.\n\nWhat to bring daily:\n- Water bottle\n- Extra clothes (labeled)\n- Toileting essentials (if needed)\n- Comfortable shoes for movement\n"
+        },
+        {
+          "title": "Toddler Teaching Team",
+          "body": "- **Miss Irma**: Main Teacher (Nursery & Toddler); Montessori Diploma; leads lesson planning and classroom alignment with Montessori principles.\n- **Miss Ayu**: Assistant Teacher; supports routines and child confidence through gentle guidance.\n"
+        }
+      ]
+    },
+    {
+      "url": "/programs/casa",
+      "name": "Casa dei Bambini (3–6)",
+      "content": [
+        {
+          "title": "Schedule",
+          "body": "- **Monday–Friday**\n- **Full-Day Program: 09:00–15:00**\n"
+        },
+        {
+          "title": "Purpose",
+          "body": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.\n"
+        },
+        {
+          "title": "Curriculum Areas",
+          "body": "- Practical Life (food prep, polishing, sweeping, care of environment)\n- Sensorial (refining senses; foundations for math/language)\n- Language & Literacy (phonetic awareness, writing before reading, grammar basics)\n- Mathematics (Golden Beads, operations with concrete materials, transition to abstract)\n- Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)\n- Creative Arts & Music\n- Social & Emotional (leadership, grace & courtesy, peaceful conflict resolution)\n"
+        },
+        {
+          "title": "Daily Routine & Environment",
+          "body": "A typical morning includes a **three-hour Montessori work cycle** for deep concentration, individual/small-group lessons, snack preparation, outdoor play, and group activities.\n\nEnvironment highlights:\n- Orderly, child-centered layout\n- Open shelves with scientifically designed materials\n- Mixed-age community supporting social learning\n"
+        },
+        {
+          "title": "Role of the Teacher & Parent Partnership",
+          "body": "Teachers observe and present materials based on readiness, protect concentration, and model respectful communication. Families support independence at home and maintain open communication.\n"
+        },
+        {
+          "title": "What to Bring",
+          "body": "- Water bottle\n- Extra clothing (as needed)\n- Comfortable shoes for movement\n"
+        },
+        {
+          "title": "Casa Team",
+          "body": "- **Miss Agung**: Lead Casa teacher; Montessori Diploma; creates engaging lesson plans.\n- **Miss Dewi**: Assistant Teacher; supports children with gentle presence.\n- **Miss Yuni**: Assistant Teacher; Bachelor’s Degree in Education.\n"
+        }
+      ]
+    },
+    {
+      "url": "/outcomes",
+      "name": "Learning Outcomes",
+      "content": [
+        {
+          "title": "Early Casa Outcomes (3–4 years)",
+          "body": "- Practical Life: concentration, basic self-care, responsibility\n- Sensorial: matching/grading materials, early pattern recognition\n- Language: sound games, sandpaper letters, early blending\n- Math: quantities and symbols 1–10, sequence concepts\n- Cultural: land/water/continents, simple science\n- Social–Emotional: grace & courtesy, early collaboration, expressing emotions\n"
+        },
+        {
+          "title": "Middle Casa Outcomes (4–5 years)",
+          "body": "- Practical Life: leadership roles, complex food prep\n- Sensorial: deeper dimension relationships (binomial/trinomial cube)\n- Language: phonetic reading, movable alphabet writing, comprehension\n- Math: decimal system, simple operations, linear counting (often up to 50/100)\n- Cultural: continents/countries, botany/zoology, early science exploration\n- Social–Emotional: empathy, polite conflict resolution, confidence speaking\n"
+        },
+        {
+          "title": "Kindergarten-Level Mastery Outcomes (5–6 years)",
+          "body": "- Practical Life: multi-step tasks, role model for younger peers\n- Sensorial: internalization supporting math/writing\n- Language: fluent early reading, independent phonetic writing, grammar intro\n- Math: independent operations, multiplication/division with materials, deeper decimal understanding\n- Cultural: timelines, seasons, life cycles, simple observations and recording\n- Social–Emotional: leadership, cooperation, readiness for Primary\n"
+        }
+      ]
+    },
+    {
+      "url": "/enrollment",
+      "name": "Enrollment",
+      "content": [
+        {
+          "title": "Enrollment Process",
+          "body": "1. Parent inquiry (WhatsApp or email)\n2. School tour, classroom visit & program explanation\n3. Trial / observation session (2 hours for Toddler & Casa; 1 hour for Nursery)\n4. Registration form completion\n5. Enrollment fee payment received (spot secured)\n6. Choose payment plan; class placement & start date given\n7. Payment before class start\n8. Adaptation week (gradual settling-in)\n"
+        }
+      ]
+    },
+    {
+      "url": "/fees",
+      "name": "Fees",
+      "content": [
+        {
+          "title": "School Fees (2025/2026)",
+          "body": "**One-time / Annual**\n- Enrollment fee (one time, non-refundable): **IDR 3,000,000**\n- Capital levy (annual, non-refundable): **IDR 10,000,000**\n\n**Toddler & Casa (Full day 08:30–15:00)**\n- Monthly: **IDR 7,000,000**\n- Termly: **IDR 19,950,000**\n- Semester: **IDR 37,800,000**\n- Annual: **IDR 71,400,000**\n\n**Nursery (Half day 08:30–12:00)**\n- Monthly: **IDR 5,000,000**\n- Termly: **IDR 14,250,000**\n- Semester: **IDR 27,000,000**\n- Annual: **IDR 51,000,000**\n"
+        },
+        {
+          "title": "Fee Terms & Conditions",
+          "body": "- Enrollment fee required to secure placement; non-refundable.\n- Capital levy is mandatory, annual, non-refundable (facility development and Montessori materials).\n- Tuition fees must be paid on or before the **3rd day** of the billing cycle.\n- Late payment: **3%** fee after the 3rd (monthly) or after due date period (term/semester/annual).\n- Payment method: bank transfer; send proof to admin for verification.\n- Withdrawal:\n  - Monthly plan: minimum **1-month** written notice; less than 1 month notice may still charge next month.\n  - Term/Semester/Annual: minimum **2-month** written notice; refunds prorated after notice period; enrollment fee and capital levy are non-refundable.\n- Absence: no refunds or make-up classes.\n- Sibling discount: **5%** on tuition for second and subsequent child (not on enrollment fee/capital levy).\n- Force majeure: alternative learning arrangements may be provided; fees remain non-refundable.\n"
+        }
+      ]
+    },
+    {
+      "url": "/adaptation",
+      "name": "Adaptation Period",
+      "content": [
+        {
+          "title": "Purpose",
+          "body": "The adaptation period supports a smooth transition for parent and child during the first weeks of school.\n"
+        },
+        {
+          "title": "Guidelines During Adaptation",
+          "body": "- A parent/nanny may stay for up to **one week** to help the child build trust.\n- Avoid screen time while at school.\n- Arrive on time and cooperate during school hours to avoid classroom distraction.\n- Talk daily about school routine, school name, teacher name, and activities.\n- Introduce friends and reinforce that school is a safe place.\n- Be honest and cooperative with teachers.\n- Children may bring a favorite comfort item from home if needed.\n- Teachers observe adaptation progress after 1–2 weeks and share feedback.\n"
+        }
+      ]
+    },
+    {
+      "url": "/after-class",
+      "name": "After Class",
+      "content": [
+        {
+          "title": "Program Overview (3:15 PM – 4:00 PM)",
+          "body": "Optional enrichment sessions that support creativity, physical development, cultural understanding, and social growth.\n"
+        },
+        {
+          "title": "Weekly Activities",
+          "body": "- **Monday**: Bahasa Indonesia & Indonesian Culture (ages 3–6)\n- **Tuesday**: Music (ages 3–6)\n- **Wednesday**: Taekwondo (ages 4–6)\n- **Friday**: Art & Craft (ages 3–6)\n"
+        },
+        {
+          "title": "Participation for Younger Children (Age 2)",
+          "body": "Selected activities (e.g., Music or Art & Craft) may be available for age 2 depending on readiness, with teacher recommendation.\n"
+        },
+        {
+          "title": "Purpose",
+          "body": "- Expand interests and talents\n- Provide creative, cultural, and physical enrichment\n- Support confidence, coordination, and self-expression\n- Build community and social skills\n"
+        }
+      ]
+    },
+    {
+      "url": "/policies",
+      "name": "Guidelines & Policies",
+      "content": [
+        {
+          "title": "Birthday Celebration",
+          "body": "Parents may join birthday celebrations. Please bring **nutritious snacks** for goodie bags and a **healthy cake**. Coordinate timing with the school admin in advance.\n"
+        },
+        {
+          "title": "Illness and Health Policy",
+          "body": "Children who are ill or show symptoms (fever, coughing, contagious conditions) should stay at home until fully recovered. If a child becomes unwell at school, parents will be notified for immediate pick-up.\n"
+        },
+        {
+          "title": "Injuries & First Aid",
+          "body": "Minor injuries will be treated at school. The school has first-aid kits and teachers have basic first-aid training. Parents/registered contacts will be contacted for injuries.\n"
+        },
+        {
+          "title": "Allergy / Food Allergy",
+          "body": "Parents must inform the school of allergies or sensitivities. The school keeps records and takes precautions. For severe allergies, parents may need to provide instructions, medications, or emergency plans.\n"
+        },
+        {
+          "title": "Head Lice",
+          "body": "Parents should check regularly and report cases to the admin. Children with head lice must stay home until completely free of lice and eggs.\n"
+        }
+      ]
+    },
+    {
+      "url": "/parent-partnership",
+      "name": "Parent Partnership",
+      "content": [
+        {
+          "title": "Teacher Observation",
+          "body": "Teachers observe children to understand progress, interests, and needs. Observations guide lesson planning and are shared with parents during scheduled meetings.\n"
+        },
+        {
+          "title": "Monthly Communication Book",
+          "body": "A digital communication book shares monthly reports of activities, lessons, and developmental milestones. Admin shares the link in the Parent WhatsApp group each month.\n"
+        },
+        {
+          "title": "Classroom Parent Meetings",
+          "body": "Held in **December** and **June**. The schedule is shared one week prior. Teachers share observations, address concerns, and discuss learning goals.\n"
+        }
+      ]
+    },
+    {
+      "url": "/closing",
+      "name": "Handbook Closing",
+      "content": [
+        {
+          "title": "Closing Statement",
+          "body": "We are dedicated to providing a safe, nurturing, and enriching environment. By following the values and policies in this handbook, parents and school work in harmony to support each child’s early education journey.\n"
+        },
+        {
+          "title": "Parent Acknowledgement",
+          "body": "Parents/guardians acknowledge they have read, understood, and agree to follow the policies and guidelines outlined in the Parent Handbook.\n"
+        }
+      ]
+    }
+  ]
+}

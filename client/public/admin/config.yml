@@ -1,0 +1,216 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "client/public/images"
+public_folder: "/images"
+
+collections:
+  - name: "config"
+    label: "Site Content"
+    files:
+      - name: "data"
+        label: "Global Site Data"
+        file: "client/src/content/site-data.json"
+        fields:
+          # 1. Site Main Information
+          - label: "Site Information"
+            name: "site"
+            widget: "object"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Type", name: "type", widget: "string"}
+              - label: "Contact Details"
+                name: "contact"
+                widget: "object"
+                fields:
+                  - {label: "Address", name: "address", widget: "string"}
+                  - {label: "Map Link", name: "mapLink", widget: "string"}
+                  - {label: "Phone", name: "phone", widget: "string"}
+                  - {label: "Email", name: "email", widget: "string"}
+
+          # 2. Homepage
+          - label: "Homepage"
+            name: "home"
+            widget: "object"
+            fields:
+              - label: "Welcome Section"
+                name: "welcome"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Body", name: "body", widget: "text"}
+              - label: "What You'll Find"
+                name: "whatYouFind"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - label: "Items"
+                    name: "items"
+                    widget: "list"
+                    fields:
+                      - {label: "Label", name: "label", widget: "string"}
+                      - {label: "Link", name: "href", widget: "string"}
+
+          # 3. About Page
+          - label: "About Page"
+            name: "about"
+            widget: "object"
+            fields:
+              - label: "Philosophy"
+                name: "philosophy"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Body", name: "body", widget: "text"}
+              - label: "Mission"
+                name: "mission"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Body", name: "body", widget: "text"}
+              - label: "Vision"
+                name: "vision"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Body", name: "body", widget: "text"}
+              - label: "Core Values"
+                name: "values"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - label: "Items"
+                    name: "items"
+                    widget: "list"
+                    fields:
+                      - {label: "Value Title", name: "title", widget: "string"}
+                      - {label: "Description", name: "body", widget: "string"}
+              - label: "Core Principles"
+                name: "principles"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Items", name: "items", widget: "list"}
+              - label: "Parent Partnership"
+                name: "parentPartnership"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - label: "Items"
+                    name: "items"
+                    widget: "list"
+                    fields:
+                      - {label: "Title", name: "title", widget: "string"}
+                      - {label: "Body", name: "body", widget: "text"}
+              - label: "School Policies"
+                name: "policies"
+                widget: "list"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Body", name: "body", widget: "text"}
+
+          # 4. Programs
+          - label: "Programs"
+            name: "programs"
+            widget: "object"
+            fields:
+              - {label: "Overview", name: "overview", widget: "text"}
+              - label: "Fees"
+                name: "fees"
+                widget: "object"
+                fields:
+                  - {label: "Enrollment Fee", name: "enrollment", widget: "string"}
+                  - {label: "Capital Levy", name: "capitalLevy", widget: "string"}
+                  - label: "Toddler & Casa Fees"
+                    name: "toddlerCasa"
+                    widget: "object"
+                    fields:
+                      - {label: "Monthly", name: "monthly", widget: "string"}
+                      - {label: "Termly", name: "termly", widget: "string"}
+                      - {label: "Semester", name: "semester", widget: "string"}
+                      - {label: "Annually", name: "annually", widget: "string"}
+                  - label: "Nursery Fees"
+                    name: "nursery"
+                    widget: "object"
+                    fields:
+                      - {label: "Monthly", name: "monthly", widget: "string"}
+                      - {label: "Termly", name: "termly", widget: "string"}
+                      - {label: "Semester", name: "semester", widget: "string"}
+                      - {label: "Annually", name: "annually", widget: "string"}
+              
+              - label: "Adaptation Period"
+                name: "adaptation"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - label: "Sections"
+                    name: "items"
+                    widget: "list"
+                    fields:
+                      - {label: "Title", name: "title", widget: "string"}
+                      - {label: "Content", name: "body", widget: "list"} 
+
+              - label: "After Class Activities"
+                name: "afterClass"
+                widget: "object"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - label: "Sections"
+                    name: "items"
+                    widget: "list"
+                    fields:
+                      - {label: "Title", name: "title", widget: "string"}
+                      - {label: "Content", name: "body", widget: "list"} # Note: some body fields are arrays in json
+
+              - label: "Classes List"
+                name: "list"
+                widget: "list"
+                fields:
+                  - {label: "ID", name: "id", widget: "string"}
+                  - {label: "Name", name: "name", widget: "string"}
+                  - {label: "Age Range", name: "age", widget: "string"}
+                  - {label: "Schedule", name: "schedule", widget: "string"}
+                  - {label: "Purpose", name: "purpose", widget: "text"}
+                  - {label: "Daily Routine", name: "routine", widget: "list"}
+                  - {label: "Environment", name: "environment", widget: "list"}
+                  - {label: "Development Areas (Nursery/Toddler)", name: "development", widget: "list", required: false}
+                  - {label: "Curriculum (Casa)", name: "curriculum", widget: "list", required: false}
+                  - label: "Outcomes"
+                    name: "outcomes"
+                    widget: "list"
+                    fields:
+                      - {label: "Title", name: "title", widget: "string"}
+                      - {label: "Content", name: "content", widget: "text"}
+                  - label: "Details"
+                    name: "details"
+                    widget: "object"
+                    fields:
+                      - {label: "Toileting (Optional)", name: "toileting", widget: "string", required: false}
+                      - {label: "What to Bring", name: "bring", widget: "list"}
+                  - {label: "Teachers (IDs)", name: "teachers", widget: "list"}
+                  - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", widget: "image"}}
+
+          # 5. Team
+          - label: "Team Members"
+            name: "team"
+            widget: "list"
+            fields:
+              - {label: "ID", name: "id", widget: "string"}
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Role", name: "role", widget: "string"}
+              - {label: "Bio", name: "bio", widget: "text"}
+              - {label: "Program/Department", name: "program", widget: "string"}
+              - {label: "Photo", name: "image", widget: "image"}
+              - {label: "Certifications", name: "certifications", widget: "list"}
+
+          - label: "Team Page Content"
+            name: "teamPage"
+            widget: "object"
+            fields:
+              - label: "Culture & Values"
+                name: "culture"
+                widget: "list"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Description", name: "body", widget: "text"}

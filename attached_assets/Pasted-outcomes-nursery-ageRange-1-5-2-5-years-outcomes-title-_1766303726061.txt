@@ -1,0 +1,85 @@
+outcomes: {
+  nursery: {
+    ageRange: "1.5–2.5 years",
+    outcomes: [
+      {
+        title: "Practical Life & Independence",
+        content: "Develops early independence through self-feeding, carrying objects, tidying up, and participating in simple care-of-self routines."
+      },
+      {
+        title: "Language Development",
+        content: "Builds receptive and expressive language through songs, storytelling, object naming, and daily conversations with teachers."
+      },
+      {
+        title: "Sensorial & Fine Motor Skills",
+        content: "Strengthens fine motor control and sensory awareness through posting, stacking, threading, sorting, and tactile exploration."
+      },
+      {
+        title: "Gross Motor Development",
+        content: "Enhances coordination, balance, and body awareness through outdoor play, climbing, running, and movement activities."
+      },
+      {
+        title: "Social & Emotional Growth",
+        content: "Supports trust-building, gentle separation, emotional security, early peer interaction, and introduction to grace and courtesy."
+      }
+    ]
+  },
+  toddler: {
+    ageRange: "2.5–3.5 years",
+    outcomes: [
+      {
+        title: "Growing Independence",
+        content: "Children confidently care for themselves and their environment through dressing, toileting readiness, cleaning, snack preparation, and responsibility for belongings."
+      },
+      {
+        title: "Language & Communication",
+        content: "Expands vocabulary, sentence formation, storytelling skills, and verbal expression through songs, classification activities, and group conversations."
+      },
+      {
+        title: "Early Cognitive & Mathematical Concepts",
+        content: "Introduces counting, quantity comparison, sorting, matching, and early problem-solving using concrete Montessori materials."
+      },
+      {
+        title: "Sensorial Refinement",
+        content: "Refines visual, tactile, auditory, and spatial senses through size, color, texture, and shape discrimination activities."
+      },
+      {
+        title: "Social & Emotional Development",
+        content: "Encourages cooperation, turn-taking, respectful communication, emotional regulation, and confidence within a community setting."
+      },
+      {
+        title: "Movement & Coordination",
+        content: "Strengthens fine and gross motor skills through purposeful work, outdoor play, creative movement, and hands-on activities."
+      }
+    ]
+  },
+  casa: {
+    ageRange: "3–6 years",
+    outcomes: [
+      {
+        title: "Advanced Independence & Responsibility",
+        content: "Children demonstrate self-discipline, concentration, leadership, and responsibility through complex practical life tasks and mixed-age collaboration."
+      },
+      {
+        title: "Language & Literacy",
+        content: "Develops phonetic awareness, writing before reading, early reading fluency, vocabulary growth, and introduction to grammar concepts."
+      },
+      {
+        title: "Mathematics",
+        content: "Builds strong mathematical understanding using concrete materials for quantities, decimal system, and operations progressing toward abstract thinking."
+      },
+      {
+        title: "Sensorial Integration",
+        content: "Internalizes sensorial impressions that support higher-level thinking, mathematical reasoning, and precise language use."
+      },
+      {
+        title: "Cultural Studies & World Awareness",
+        content: "Explores geography, science, biology, nature, seasons, and local culture, fostering curiosity and respect for the world."
+      },
+      {
+        title: "Social & Emotional Maturity",
+        content: "Strengthens empathy, cooperation, peaceful conflict resolution, confidence, and readiness for primary education."
+      }
+    ]
+  }
+}

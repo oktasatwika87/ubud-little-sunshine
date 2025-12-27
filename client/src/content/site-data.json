@@ -1,0 +1,536 @@
+{
+  "site": {
+    "name": "Ubud Little Sunshine",
+    "type": "Early Years Montessori School",
+    "contact": {
+      "address": "Jl. Banjar Taman 100X Gianyar - Bali",
+      "mapLink": "https://maps.app.goo.gl/itBeQJ33TEU2u6yq6",
+      "phone": "085337282662",
+      "email": "info@ubudlittlesunshine.com"
+    }
+  },
+  "home": {
+    "welcome": {
+      "title": "Welcome",
+      "body": "Welcome to Ubud Little Sunshine Montessori Learning Center.\n\nOur mission is to provide a thoughtfully prepared Montessori environment where children can explore, grow, and develop into confident, independent individuals who love learning. We value open communication and collaboration with families to support each child’s journey."
+    },
+    "whatYouFind": {
+      "title": "What You’ll Find on This Website",
+      "items": [
+        { "label": "Who we are: philosophy, mission, vision, and values", "href": "/about" },
+        { "label": "Our Montessori approach", "href": "/montessori" },
+        { "label": "Programs (Nursery, Toddler, Casa)", "href": "/programs" },
+        { "label": "Enrollment steps", "href": "/programs" },
+        { "label": "Fees and payment terms", "href": "/programs" },
+        { "label": "Adaptation Period", "href": "/programs" },
+        { "label": "After Class Activities", "href": "/programs" },
+        { "label": "School Guidelines and Policies", "href": "/about" }
+      ]
+    }
+  },
+  "about": {
+    "philosophy": {
+      "title": "Our Philosophy",
+      "body": "Our philosophy is rooted in the Montessori approach, emphasizing respect, independence, and a love of learning. We believe children are naturally curious and capable, and they thrive when supported by the right environment and guidance."
+    },
+    "values": {
+      "title": "Our Core Values",
+      "items": [
+        { "title": "Respect for the Child", "body": "Every child is capable, unique, and deserves kindness, dignity, and trust." },
+        { "title": "Love for Learning", "body": "We nurture curiosity and joy in discovery." },
+        { "title": "Independence", "body": "Children grow confidence through real responsibility." },
+        { "title": "Community, Grace & Courtesy", "body": "Empathy, compassion, belonging." },
+        { "title": "Holistic Development", "body": "Emotional, social, physical, intellectual." },
+        { "title": "Connection to Nature & Local Culture", "body": "Honoring environment, traditions, and community." }
+      ]
+    },
+    "principles": {
+      "title": "Our Core Principles",
+      "items": [
+        "Freedom Within Limits",
+        "Hands-On Learning",
+        "Prepared Environment",
+        "Child-Centered Approach",
+        "Intrinsic Motivation"
+      ]
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "We provide a nurturing, safe, and purposeful Montessori environment where children are guided by their natural curiosity. We respect each child’s pace and support holistic development—intellectual, physical, social, emotional, and spiritual—rooted in nature and local culture."
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "To inspire children to shine with confidence, curiosity, and kindness—connected to their roots, caring for their world, and ready to contribute with a peaceful heart."
+    },
+    "policies": [
+      {
+        "title": "Birthday Celebration",
+        "body": "Parents may join birthday celebrations. Please bring **nutritious snacks** for goodie bags and a **healthy cake**. Coordinate timing with the school admin in advance."
+      },
+      {
+        "title": "Illness and Health Policy",
+        "body": "Children who are ill or show symptoms (fever, coughing, contagious conditions) should stay at home until fully recovered. If a child becomes unwell at school, parents will be notified for immediate pick-up."
+      },
+      {
+        "title": "Injuries & First Aid",
+        "body": "Minor injuries will be treated at school. The school has first-aid kits and teachers have basic first-aid training. Parents/registered contacts will be contacted for injuries."
+      },
+      {
+        "title": "Allergy / Food Allergy",
+        "body": "Parents must inform the school of allergies or sensitivities. The school keeps records and takes precautions. For severe allergies, parents may need to provide instructions, medications, or emergency plans."
+      },
+      {
+        "title": "Head Lice",
+        "body": "Parents should check regularly and report cases to the admin. Children with head lice must stay home until completely free of lice and eggs."
+      }
+    ],
+    "parentPartnership": {
+      "title": "Parent Partnership",
+      "items": [
+        {
+          "title": "Teacher Observation",
+          "body": "Teachers observe children to understand progress, interests, and needs. Observations guide lesson planning and are shared with parents during scheduled meetings."
+        },
+        {
+          "title": "Monthly Communication Book",
+          "body": "A digital communication book shares monthly reports of activities, lessons, and developmental milestones. Admin shares the link in the Parent WhatsApp group each month."
+        },
+        {
+          "title": "Classroom Parent Meetings",
+          "body": "Held in **December** and **June**. The schedule is shared one week prior. Teachers share observations, address concerns, and discuss learning goals."
+        }
+      ]
+    }
+  },
+  "montessori": {
+    "intro": {
+      "title": "What is Montessori?",
+      "body": "The Montessori Method (developed by Dr. Maria Montessori) is based on the belief that children learn best through hands-on experiences, real-life activities, and freedom to explore at their own pace."
+    },
+    "principles": {
+      "title": "Key Principles",
+      "items": [
+        { "title": "The Child as the Centre of Learning", "body": "We follow the child, not a rigid schedule." },
+        { "title": "Prepared Environment", "body": "Calm, orderly, child-sized, and filled with purposeful materials." },
+        { "title": "Hands-On Learning", "body": "Children learn by doing with scientifically designed materials." },
+        { "title": "Freedom Within Limits", "body": "Choice and movement within clear boundaries." },
+        { "title": "Intrinsic Motivation", "body": "No stickers, grades, or rewards—joy and purpose drive learning." }
+      ]
+    },
+    "why": {
+      "title": "Why We Use Montessori at ULS",
+      "items": [
+        "Builds independence (“help me do it myself”)",
+        "Follows each child’s pace",
+        "Uses real, hands-on learning",
+        "Nurtures emotional & social skills (Grace & Courtesy)",
+        "Aligns with nature & local culture",
+        "Creates a calm, prepared environment",
+        "Builds life skills beyond academics"
+      ]
+    },
+    "daily": {
+      "title": "How We Apply Montessori Daily",
+      "items": [
+        "Beautiful, prepared classrooms (child-sized furniture, open shelves, defined areas)",
+        "Child-led choice with respectful boundaries",
+        "Practical life (pouring, washing, sweeping, caring for plants)",
+        "Daily independence routines (belongings, snacks, clean-up, self-care)",
+        "Grace & Courtesy (greeting, waiting, kind words, peaceful conflict resolution)",
+        "Observation-based lessons (individual/small group)",
+        "Nature and cultural connection"
+      ]
+    }
+  },
+  "team": [
+    { 
+      "id": "miss-ajeng",
+      "name": "Miss Ajeng", 
+      "role": "Founder", 
+      "bio": "Founded ULS in June 2023; AMI Certified; inspired by Balinese values and Montessori.",
+      "image": "/images/portrait_of_miss_ajeng,_founder.png",
+      "certifications": ["AMI Certified", "Montessori Diploma"],
+      "program": "Administration"
+    },
+    { 
+      "id": "miss-irina",
+      "name": "Miss Irina", 
+      "role": "Co-Founder", 
+      "bio": "Montessori Certified; brings a multicultural background and commitment to early childhood education.",
+      "image": "/images/portrait_of_miss_irina,_co-founder.png",
+      "certifications": ["Montessori Certified"],
+      "program": "Administration"
+    },
+    { 
+      "id": "miss-echa",
+      "name": "Miss Echa", 
+      "role": "Secretary/Admin", 
+      "bio": "Parent communication bridge; supports smooth communication and welcoming atmosphere.",
+      "image": "/images/portrait_of_miss_echa,_secretary.png",
+      "certifications": [],
+      "program": "Administration"
+    },
+    { 
+      "id": "miss-agung",
+      "name": "Miss Agung", 
+      "role": "Lead Teacher", 
+      "bio": " Experienced Montessori guide fostering independence and academic growth.",
+      "image": "/images/professional_portrait_of_miss_agung_lead_teacher.png",
+      "certifications": ["Montessori Diploma", "First Aid Certified"],
+      "program": "Casa dei Bambini"
+    },
+    { 
+      "id": "miss-irma",
+      "name": "Miss Irma", 
+      "role": "Main Teacher", 
+      "bio": "Montessori Diploma; leads lesson planning and classroom alignment with Montessori principles.",
+      "image": "/images/friendly_asian_female_teacher_portrait.png",
+      "certifications": ["Montessori Diploma", "First Aid Certified"],
+      "program": "Toddler"
+    },
+    { 
+      "id": "miss-nita",
+      "name": "Miss Nita", 
+      "role": "Teacher", 
+      "bio": "Montessori-certified (9-month course); warm, nurturing guidance for youngest learners.",
+      "image": "/images/kind_female_teacher_portrait.png",
+      "certifications": ["Montessori Diploma", "First Aid Certified"],
+      "program": "Nursery"
+    },
+    { 
+      "id": "miss-komang",
+      "name": "Miss Komang", 
+      "role": "Teacher", 
+      "bio": "Experienced with toddlers; supports a joyful classroom environment.",
+      "image": "/images/friendly_balinese_female_preschool_teacher_portrait.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Nursery"
+    },
+    { 
+      "id": "miss-ayu",
+      "name": "Miss Ayu", 
+      "role": "Assistant Teacher", 
+      "bio": "Supports routines and child confidence through gentle guidance.",
+      "image": "/images/warm_female_teacher_portrait.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Toddler"
+    },
+    { 
+      "id": "miss-dewi",
+      "name": "Miss Dewi", 
+      "role": "Assistant Teacher", 
+      "bio": "Dedicated to supporting the prepared environment and individual child progress.",
+      "image": "/images/professional_portrait_of_miss_dewi_assistant_teacher.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Casa dei Bambini"
+    },
+    { 
+      "id": "miss-yuni",
+      "name": "Miss Yuni", 
+      "role": "Assistant Teacher", 
+      "bio": "Brings creativity and patience to the classroom, supporting social development.",
+      "image": "/images/professional_portrait_of_miss_yuni_assistant_teacher.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Casa dei Bambini"
+    }
+  ],
+  "teamPage": {
+    "culture": [
+      {
+        "title": "Happy Environment",
+        "body": "We believe that happy teachers inspire happy children. Our team works in a supportive, positive, and joyful environment where collaboration and kindness are valued."
+      },
+      {
+        "title": "Professional Growth",
+        "body": "We are committed to continuous improvement. We provide 2 slots yearly for our team members to join the certified Montessori training program in Jakarta."
+      },
+      {
+        "title": "Safety & First Aid",
+        "body": "Your child's safety is our priority. Our entire team regularly updates their First Aid knowledge and safety protocols to maintain a secure learning environment."
+      }
+    ]
+  },
+  "programs": {
+    "overview": "We offer three early-years Montessori programs:\n\n- Nursery (1.5–2.5 years)\n- Toddler (2.5–3.5 years)\n- Casa dei Bambini (3–6 years)",
+    "fees": {
+      "enrollment": "3.000.000",
+      "capitalLevy": "10.000.000",
+      "toddlerCasa": {
+        "monthly": "7.000.000",
+        "termly": "19.950.000",
+        "semester": "37.800.000",
+        "annually": "71.400.000"
+      },
+      "nursery": {
+        "monthly": "5.000.000",
+        "termly": "14.250.000",
+        "semester": "27.000.000",
+        "annually": "51.000.000"
+      }
+    },
+    "adaptation": {
+      "title": "Adaptation Period",
+      "items": [
+        {
+          "title": "Purpose",
+          "body": [
+            "The adaptation period supports a smooth transition for parent and child during the first weeks of school."
+          ]
+        },
+        {
+          "title": "Guidelines During Adaptation",
+          "body": [
+            "A parent/nanny may stay for up to one week to help the child build trust.",
+            "Avoid screen time while at school.",
+            "Arrive on time and cooperate during school hours to avoid classroom distraction.",
+            "Talk daily about school routine, school name, teacher name, and activities.",
+            "Introduce friends and reinforce that school is a safe place.",
+            "Be honest and cooperative with teachers.",
+            "Children may bring a favorite comfort item from home if needed.",
+            "Teachers observe adaptation progress after 1–2 weeks and share feedback."
+          ]
+        }
+      ]
+    },
+    "afterClass": {
+      "title": "After Class Activities",
+      "items": [
+        {
+          "title": "Program Overview (3:15 PM – 4:00 PM)",
+          "body": [
+            "Optional enrichment sessions that support creativity, physical development, cultural understanding, and social growth."
+          ]
+        },
+        {
+          "title": "Weekly Activities",
+          "body": [
+            "**Monday**: Bahasa Indonesia & Indonesian Culture (ages 3–6)",
+            "**Tuesday**: Music (ages 3–6)",
+            "**Wednesday**: Taekwondo (ages 4–6)",
+            "**Friday**: Art & Craft (ages 3–6)"
+          ]
+        },
+        {
+          "title": "Participation for Younger Children (Age 2)",
+          "body": [
+            "Selected activities (e.g., Music or Art & Craft) may be available for age 2 depending on readiness, with teacher recommendation."
+          ]
+        },
+        {
+          "title": "Purpose",
+          "body": [
+            "Expand interests and talents",
+            "Provide creative, cultural, and physical enrichment",
+            "Support confidence, coordination, and self-expression",
+            "Build community and social skills"
+          ]
+        }
+      ]
+    },
+    "list": [
+      {
+        "id": "nursery",
+        "name": "Nursery",
+        "age": "1.5–2.5 years",
+        "schedule": "Mon-Fri, 09:00–12:00",
+        "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
+        "routine": [
+          "Warm welcome and arrival routine",
+          "Individual Montessori work time",
+          "Language (songs, storytelling, object naming)",
+          "Practical Life (pouring, transferring, self-feeding)",
+          "Outdoor play and gross motor",
+          "Snack time",
+          "Music and movement",
+          "Diapering/toileting based on readiness",
+          "Calm dismissal routine"
+        ],
+        "environment": [
+          "Low shelves, accessible materials",
+          "Soft, safe, child-sized furnishings",
+          "Natural, beautiful elements",
+          "Calm atmosphere supporting focus and emotional security"
+        ],
+        "development": [
+          "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
+          "Language (real objects, songs, conversations)",
+          "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
+          "Gross Motor (climbing, balancing, running outdoors)",
+          "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
+        ],
+        "outcomes": [
+          {
+            "title": "Practical Life & Independence",
+            "content": "Develops early independence through self-feeding, carrying objects, tidying up, and participating in simple care-of-self routines."
+          },
+          {
+            "title": "Language Development",
+            "content": "Builds receptive and expressive language through songs, storytelling, object naming, and daily conversations with teachers."
+          },
+          {
+            "title": "Sensorial & Fine Motor Skills",
+            "content": "Strengthens fine motor control and sensory awareness through posting, stacking, threading, sorting, and tactile exploration."
+          },
+          {
+            "title": "Gross Motor Development",
+            "content": "Enhances coordination, balance, and body awareness through outdoor play, climbing, running, and movement activities."
+          },
+          {
+            "title": "Social & Emotional Growth",
+            "content": "Supports trust-building, gentle separation, emotional security, early peer interaction, and introduction to grace and courtesy."
+          }
+        ],
+        "details": {
+          "toileting": "Readiness guides toileting. Children are not rushed. Diaper changing is respectful and hygienic, supporting comfort and dignity.",
+          "bring": [
+            "Water bottle",
+            "Extra clothes (labelled)",
+            "Diapers and wipes",
+            "Appropriate shoes for movement",
+            "Comfort item if needed during adaptation"
+          ]
+        },
+        "gallery": [
+          "/images/nursery_daily_activity_1.png",
+          "/images/nursery_daily_activity_2.png",
+          "/images/nursery_daily_activity_3.png"
+        ],
+        "teachers": ["miss-komang", "miss-nita"]
+      },
+      {
+        "id": "toddler",
+        "name": "Toddler",
+        "age": "2.5–3.5 years",
+        "schedule": "Mon-Fri, 09:00–15:00",
+        "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
+        "routine": [
+          "Welcoming & arrival routine",
+          "Montessori work cycle with child-led choices",
+          "Language (stories, songs, naming and classification)",
+          "Practical life (preparing food, cleaning, setting up)",
+          "Outdoor play & movement",
+          "Snack and social interaction",
+          "Toileting & care routines",
+          "Group activities (grace & courtesy, creative arts, music)"
+        ],
+        "environment": [
+          "Low shelves and accessible materials",
+          "Clear work areas for self-chosen activities",
+          "Opportunities to care for self and environment",
+          "Peaceful atmosphere supporting emotional stability"
+        ],
+        "development": [
+          "Practical Life (dressing frames, cleaning, watering, snack prep)",
+          "Sensorial (sorting by size/color/texture)",
+          "Language & Early Literacy (classification, matching, sound games)",
+          "Mathematical Concepts (counting, quantity comparison)",
+          "Movement (fine motor and gross motor)",
+          "Social–Emotional (cooperation, turn-taking, respectful communication)"
+        ],
+        "outcomes": [
+          {
+            "title": "Growing Independence",
+            "content": "Children confidently care for themselves and their environment through dressing, toileting readiness, cleaning, snack preparation, and responsibility for belongings."
+          },
+          {
+            "title": "Language & Communication",
+            "content": "Expands vocabulary, sentence formation, storytelling skills, and verbal expression through songs, classification activities, and group conversations."
+          },
+          {
+            "title": "Early Cognitive & Mathematical Concepts",
+            "content": "Introduces counting, quantity comparison, sorting, matching, and early problem-solving using concrete Montessori materials."
+          },
+          {
+            "title": "Sensorial Refinement",
+            "content": "Refines visual, tactile, auditory, and spatial senses through size, color, texture, and shape discrimination activities."
+          },
+          {
+            "title": "Social & Emotional Development",
+            "content": "Encourages cooperation, turn-taking, respectful communication, emotional regulation, and confidence within a community setting."
+          },
+          {
+            "title": "Movement & Coordination",
+            "content": "Strengthens fine and gross motor skills through purposeful work, outdoor play, creative movement, and hands-on activities."
+          }
+        ],
+        "details": {
+          "bring": [
+            "Water bottle",
+            "Extra clothes (labeled)",
+            "Toileting essentials (if needed)",
+            "Comfortable shoes for movement"
+          ]
+        },
+        "gallery": [
+          "/images/toddler_daily_activity_1.png",
+          "/images/toddler_daily_activity_2.png",
+          "/images/toddler_daily_activity_3.png"
+        ],
+        "teachers": ["miss-irma", "miss-ayu"]
+      },
+      {
+        "id": "casa",
+        "name": "Casa dei Bambini",
+        "age": "3–6 years",
+        "schedule": "Mon-Fri, 09:00–15:00",
+        "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
+        "curriculum": [
+          "Practical Life (food prep, polishing, sweeping, care of environment)",
+          "Sensorial (refining senses; foundations for math/language)",
+          "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
+          "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
+          "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
+          "Creative Arts & Music",
+          "Social & Emotional (leadership, conflict resolution, empathy)"
+        ],
+        "outcomes": [
+          {
+            "title": "Advanced Independence & Responsibility",
+            "content": "Children demonstrate self-discipline, concentration, leadership, and responsibility through complex practical life tasks and mixed-age collaboration."
+          },
+          {
+            "title": "Language & Literacy",
+            "content": "Develops phonetic awareness, writing before reading, early reading fluency, vocabulary growth, and introduction to grammar concepts."
+          },
+          {
+            "title": "Mathematics",
+            "content": "Builds strong mathematical understanding using concrete materials for quantities, decimal system, and operations progressing toward abstract thinking."
+          },
+          {
+            "title": "Sensorial Integration",
+            "content": "Internalizes sensorial impressions that support higher-level thinking, mathematical reasoning, and precise language use."
+          },
+          {
+            "title": "Cultural Studies & World Awareness",
+            "content": "Explores geography, science, biology, nature, seasons, and local culture, fostering curiosity and respect for the world."
+          },
+          {
+            "title": "Social & Emotional Maturity",
+            "content": "Strengthens empathy, cooperation, peaceful conflict resolution, confidence, and readiness for primary education."
+          }
+        ],
+        "routine": [
+          "A typical morning includes a three-hour Montessori work cycle for deep concentration, individual/small-group lessons, snack preparation, outdoor play, and group activities."
+        ],
+        "environment": [
+          "Orderly, child-centered layout",
+          "Open shelves with scientifically designed materials",
+          "Mixed-age community supporting social learning"
+        ],
+        "details": {
+          "bring": [
+            "Water bottle",
+            "Extra clothing (as needed)",
+            "Comfortable shoes for movement"
+          ]
+        },
+        "gallery": [
+          "/images/casa_daily_activity_1.png",
+          "/images/casa_daily_activity_2.png",
+          "/images/casa_daily_activity_3.png"
+        ],
+        "teachers": ["miss-agung", "miss-dewi", "miss-yuni"]
+      }
+    ]
+  }
+}
