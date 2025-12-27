@@ -189,7 +189,7 @@ collections:
                       - {label: "Toileting (Optional)", name: "toileting", widget: "string", required: false}
                       - {label: "What to Bring", name: "bring", widget: "list"}
                   - {label: "Teachers (IDs)", name: "teachers", widget: "list"}
-                  - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", widget: "image"}}
+                  - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", name: "image", widget: "image"}}
 
           # 5. Team
           - label: "Team Members"
