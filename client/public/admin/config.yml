@@ -62,7 +62,7 @@ collections:
     files:
       - name: "announcementBar"
         label: "Announcement Bar"
-        file: "client/src/content/announcement-page.json"
+        file: "client/src/content/announcement-bar.json"
         fields:
           - label: "Announcement Bar Settings"
             name: "announcement"
@@ -203,29 +203,7 @@ collections:
             widget: "object"
             fields:
               - {label: "Overview", name: "overview", widget: "text"}
-              - label: "Fees"
-                name: "fees"
-                widget: "object"
-                fields:
-                  - {label: "Enrollment Fee", name: "enrollment", widget: "string"}
-                  - {label: "Capital Levy", name: "capitalLevy", widget: "string"}
-                  - label: "Toddler & Casa Fees"
-                    name: "toddlerCasa"
-                    widget: "object"
-                    fields:
-                      - {label: "Monthly", name: "monthly", widget: "string"}
-                      - {label: "Termly", name: "termly", widget: "string"}
-                      - {label: "Semester", name: "semester", widget: "string"}
-                      - {label: "Annually", name: "annually", widget: "string"}
-                  - label: "Nursery Fees"
-                    name: "nursery"
-                    widget: "object"
-                    fields:
-                      - {label: "Monthly", name: "monthly", widget: "string"}
-                      - {label: "Termly", name: "termly", widget: "string"}
-                      - {label: "Semester", name: "semester", widget: "string"}
-                      - {label: "Annually", name: "annually", widget: "string"}
-              
+                            
               - label: "Adaptation Period"
                 name: "adaptation"
                 widget: "object"

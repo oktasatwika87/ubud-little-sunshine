@@ -1,22 +1,6 @@
 {
   "programs": {
     "overview": "We offer three early-years Montessori programs:\n\n- Nursery (1.5–2.5 years)\n- Toddler (2.5–3.5 years)\n- Casa dei Bambini (3–6 years)",
-    "fees": {
-      "enrollment": "3.000.000",
-      "capitalLevy": "10.000.000",
-      "toddlerCasa": {
-        "monthly": "7.000.000",
-        "termly": "19.950.000",
-        "semester": "37.800.000",
-        "annually": "71.400.000"
-      },
-      "nursery": {
-        "monthly": "5.000.000",
-        "termly": "14.250.000",
-        "semester": "27.000.000",
-        "annually": "51.000.000"
-      }
-    },
     "adaptation": {
       "title": "Adaptation Period",
       "items": [

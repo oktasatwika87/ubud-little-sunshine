@@ -5,6 +5,7 @@ import montessoriData from './content/montessori.json';
 import programsData from './content/programs.json';
 import teamData from './content/team.json';
 import announcementPageData from './content/announcement-page.json';
+import announcementBarData from './content/announcement-bar.json';
 
 export interface SiteContact {
   address: string;
@@ -230,4 +231,5 @@ export const siteData: SiteData = {
   programs,
   ...(teamData as TeamData),
   ...(announcementPageData as AnnouncementData),
+  ...(announcementBarData as AnnouncementData),
 };
