@@ -114,20 +114,24 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
                 <NavLink key={link.href} {...link} />
               ))}
               <div className="flex gap-3">
-                <Button variant="outline" className={cn(
-                  "rounded-full px-6 font-bold shadow-sm transition-all hover:scale-105 border-2",
-                  scrolled ? "border-primary text-secondary hover:bg-primary/10" : 
-                  headerVariant === 'light' ? "border-white text-white hover:bg-white/10" : "border-primary text-secondary hover:bg-primary/10"
-                )}>
-                  Book a Tour
-                </Button>
-                <Button className={cn(
-                  "rounded-full px-6 font-bold shadow-lg transition-all hover:scale-105",
-                  scrolled ? "bg-primary text-secondary hover:bg-primary/90" : 
-                  headerVariant === 'light' ? "bg-white text-secondary hover:bg-white/90" : "bg-primary text-secondary hover:bg-primary/90"
-                )}>
-                  Enroll Now
-                </Button>
+                <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer">
+                  <Button variant="outline" className={cn(
+                    "rounded-full px-6 font-bold shadow-sm transition-all hover:scale-105 border-2",
+                    scrolled ? "border-primary text-secondary hover:bg-primary/10" : 
+                    headerVariant === 'light' ? "border-white text-white hover:bg-white/10" : "border-primary text-secondary hover:bg-primary/10"
+                  )}>
+                    Book a Tour
+                  </Button>
+                </a>
+                <a href="https://form.jotform.com/info203_info_Info/Registrationform2025-26" target="_blank" rel="noopener noreferrer">
+                  <Button className={cn(
+                    "rounded-full px-6 font-bold shadow-lg transition-all hover:scale-105",
+                    scrolled ? "bg-primary text-secondary hover:bg-primary/90" : 
+                    headerVariant === 'light' ? "bg-white text-secondary hover:bg-white/90" : "bg-primary text-secondary hover:bg-primary/90"
+                  )}>
+                    Enroll Now
+                  </Button>
+                </a>
               </div>
             </nav>
 
@@ -151,12 +155,16 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
                       <NavLink key={link.href} {...link} mobile />
                     ))}
                     <div className="flex flex-col gap-3 mt-4">
-                      <Button variant="outline" className="w-full border-2 border-primary text-secondary hover:bg-primary/10 rounded-full font-bold h-12 text-lg">
-                        Book a Tour
-                      </Button>
-                      <Button className="w-full bg-primary text-secondary hover:bg-primary/90 rounded-full font-bold h-12 text-lg shadow-md">
-                        Enroll Now
-                      </Button>
+                      <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer" className="w-full">
+                        <Button variant="outline" className="w-full border-2 border-primary text-secondary hover:bg-primary/10 rounded-full font-bold h-12 text-lg">
+                          Book a Tour
+                        </Button>
+                      </a>
+                      <a href="https://form.jotform.com/info203_info_Info/Registrationform2025-26" target="_blank" rel="noopener noreferrer" className="w-full">
+                        <Button className="w-full bg-primary text-secondary hover:bg-primary/90 rounded-full font-bold h-12 text-lg shadow-md">
+                          Enroll Now
+                        </Button>
+                      </a>
                     </div>
                   </div>
                 </SheetContent>
@@ -192,10 +200,10 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
               Nurturing independence, curiosity, and kindness in every child through the Montessori method.
             </p>
             <div className="flex gap-4 pt-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-secondary transition-all hover:scale-110">
+              <a href="https://www.instagram.com/ubudlittlesunshine" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-secondary transition-all hover:scale-110">
                 <Instagram size={20} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-secondary transition-all hover:scale-110">
+              <a href="https://www.facebook.com/Ubudkidsclub" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary hover:text-secondary transition-all hover:scale-110">
                 <Facebook size={20} />
               </a>
             </div>
@@ -228,16 +236,20 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
                 )}
               </li>
               <li className="flex items-center gap-4">
-                <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-primary">
-                  <Phone size={16} />
-                </div>
-                <span>{siteData.site.contact ? siteData.site.contact.phone : "+62 812 3456 7890"}</span>
+                <a href="https://wa.me/6285337282662" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 hover:text-primary transition-colors group">
+                  <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-primary group-hover:bg-primary group-hover:text-secondary transition-colors">
+                    <Phone size={16} />
+                  </div>
+                  <span>{siteData.site.contact ? siteData.site.contact.phone : "+62 812 3456 7890"}</span>
+                </a>
               </li>
               <li className="flex items-center gap-4">
-                 <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-primary">
-                  <Mail size={16} />
-                </div>
-                <span>{siteData.site.contact ? siteData.site.contact.email : "hello@ubudlittlesunshine.com"}</span>
+                <a href={`mailto:${siteData.site.contact ? siteData.site.contact.email : "hello@ubudlittlesunshine.com"}`} className="flex items-center gap-4 hover:text-primary transition-colors group">
+                   <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-primary group-hover:bg-primary group-hover:text-secondary transition-colors">
+                    <Mail size={16} />
+                  </div>
+                  <span>{siteData.site.contact ? siteData.site.contact.email : "hello@ubudlittlesunshine.com"}</span>
+                </a>
               </li>
             </ul>
           </div>
