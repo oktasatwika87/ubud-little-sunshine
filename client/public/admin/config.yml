@@ -58,10 +58,23 @@ collections:
                       - {label: "Link", name: "href", widget: "string"}
 
   - name: "announcement"
-    label: "Announcement Page"
+    label: "Announcement"
     files:
+      - name: "announcementBar"
+        label: "Announcement Bar"
+        file: "client/src/content/announcement-page.json"
+        fields:
+          - label: "Announcement Bar Settings"
+            name: "announcement"
+            widget: "object"
+            fields:
+              - {label: "Visible", name: "visible", widget: "boolean", default: false}
+              - {label: "Message", name: "text", widget: "string"}
+              - {label: "Link URL (Optional)", name: "link", widget: "string", required: false}
+              - {label: "Link Text (Optional)", name: "linkText", widget: "string", required: false}
+
       - name: "announcementPage"
-        label: "Announcement Page Detail"
+        label: "Announcement Page"
         file: "client/src/content/announcement-page.json"
         fields:
           - label: "Announcement Page"
@@ -77,15 +90,6 @@ collections:
               - {label: "RSVP Link", name: "rsvpLink", widget: "string", required: false}
               - {label: "Description", name: "body", widget: "text"}
               - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", name: "image", widget: "image"}}
-
-          - label: "Announcement Bar Settings"
-            name: "announcement"
-            widget: "object"
-            fields:
-              - {label: "Visible", name: "visible", widget: "boolean", default: false}
-              - {label: "Message", name: "text", widget: "string"}
-              - {label: "Link URL (Optional)", name: "link", widget: "string", required: false}
-              - {label: "Link Text (Optional)", name: "linkText", widget: "string", required: false}
 
   - name: "about"
     label: "About Page"
@@ -248,7 +252,7 @@ collections:
 
 
   - name: "programClasses"
-    label: "Program Classes"
+    label: "Class Pages"
     folder: "client/src/content/program-classes"
     create: true
     format: "json"
