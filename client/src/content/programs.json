@@ -1,0 +1,278 @@
+{
+  "programs": {
+    "overview": "We offer three early-years Montessori programs:\n\n- Nursery (1.5–2.5 years)\n- Toddler (2.5–3.5 years)\n- Casa dei Bambini (3–6 years)",
+    "fees": {
+      "enrollment": "3.000.000",
+      "capitalLevy": "10.000.000",
+      "toddlerCasa": {
+        "monthly": "7.000.000",
+        "termly": "19.950.000",
+        "semester": "37.800.000",
+        "annually": "71.400.000"
+      },
+      "nursery": {
+        "monthly": "5.000.000",
+        "termly": "14.250.000",
+        "semester": "27.000.000",
+        "annually": "51.000.000"
+      }
+    },
+    "adaptation": {
+      "title": "Adaptation Period",
+      "items": [
+        {
+          "title": "Purpose",
+          "body": [
+            "The adaptation period supports a smooth transition for parent and child during the first weeks of school."
+          ]
+        },
+        {
+          "title": "Guidelines During Adaptation",
+          "body": [
+            "A parent/nanny may stay for up to one week to help the child build trust.",
+            "Avoid screen time while at school.",
+            "Arrive on time and cooperate during school hours to avoid classroom distraction.",
+            "Talk daily about school routine, school name, teacher name, and activities.",
+            "Introduce friends and reinforce that school is a safe place.",
+            "Be honest and cooperative with teachers.",
+            "Children may bring a favorite comfort item from home if needed.",
+            "Teachers observe adaptation progress after 1–2 weeks and share feedback."
+          ]
+        }
+      ]
+    },
+    "afterClass": {
+      "title": "After Class Activities",
+      "items": [
+        {
+          "title": "Program Overview (3:15 PM – 4:00 PM)",
+          "body": [
+            "Optional enrichment sessions that support creativity, physical development, cultural understanding, and social growth."
+          ]
+        },
+        {
+          "title": "Weekly Activities",
+          "body": [
+            "**Monday**: Bahasa Indonesia & Indonesian Culture (ages 3–6)",
+            "**Tuesday**: Music (ages 3–6)",
+            "**Wednesday**: Taekwondo (ages 4–6)",
+            "**Friday**: Art & Craft (ages 3–6)"
+          ]
+        },
+        {
+          "title": "Participation for Younger Children (Age 2)",
+          "body": [
+            "Selected activities (e.g., Music or Art & Craft) may be available for age 2 depending on readiness, with teacher recommendation."
+          ]
+        },
+        {
+          "title": "Purpose",
+          "body": [
+            "Expand interests and talents",
+            "Provide creative, cultural, and physical enrichment",
+            "Support confidence, coordination, and self-expression",
+            "Build community and social skills"
+          ]
+        }
+      ]
+    },
+    "list": [
+      {
+        "id": "nursery",
+        "name": "Nursery",
+        "age": "1.5–2.5 years",
+        "schedule": "Mon-Fri, 09:00–12:00",
+        "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
+        "routine": [
+          "Warm welcome and arrival routine",
+          "Individual Montessori work time",
+          "Language (songs, storytelling, object naming)",
+          "Practical Life (pouring, transferring, self-feeding)",
+          "Outdoor play and gross motor",
+          "Snack time",
+          "Music and movement",
+          "Diapering/toileting based on readiness",
+          "Calm dismissal routine"
+        ],
+        "environment": [
+          "Low shelves, accessible materials",
+          "Soft, safe, child-sized furnishings",
+          "Natural, beautiful elements",
+          "Calm atmosphere supporting focus and emotional security"
+        ],
+        "development": [
+          "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
+          "Language (real objects, songs, conversations)",
+          "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
+          "Gross Motor (climbing, balancing, running outdoors)",
+          "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
+        ],
+        "outcomes": [
+          {
+            "title": "Practical Life & Independence",
+            "content": "Develops early independence through self-feeding, carrying objects, tidying up, and participating in simple care-of-self routines."
+          },
+          {
+            "title": "Language Development",
+            "content": "Builds receptive and expressive language through songs, storytelling, object naming, and daily conversations with teachers."
+          },
+          {
+            "title": "Sensorial & Fine Motor Skills",
+            "content": "Strengthens fine motor control and sensory awareness through posting, stacking, threading, sorting, and tactile exploration."
+          },
+          {
+            "title": "Gross Motor Development",
+            "content": "Enhances coordination, balance, and body awareness through outdoor play, climbing, running, and movement activities."
+          },
+          {
+            "title": "Social & Emotional Growth",
+            "content": "Supports trust-building, gentle separation, emotional security, early peer interaction, and introduction to grace and courtesy."
+          }
+        ],
+        "details": {
+          "toileting": "Readiness guides toileting. Children are not rushed. Diaper changing is respectful and hygienic, supporting comfort and dignity.",
+          "bring": [
+            "Water bottle",
+            "Extra clothes (labelled)",
+            "Diapers and wipes",
+            "Appropriate shoes for movement",
+            "Comfort item if needed during adaptation"
+          ]
+        },
+        "gallery": [
+          "/images/nursery_daily_activity_1.png",
+          "/images/nursery_daily_activity_2.png",
+          "/images/nursery_daily_activity_3.png"
+        ],
+        "teachers": ["miss-komang", "miss-nita"]
+      },
+      {
+        "id": "toddler",
+        "name": "Toddler",
+        "age": "2.5–3.5 years",
+        "schedule": "Mon-Fri, 09:00–15:00",
+        "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
+        "routine": [
+          "Welcoming & arrival routine",
+          "Montessori work cycle with child-led choices",
+          "Language (stories, songs, naming and classification)",
+          "Practical life (preparing food, cleaning, setting up)",
+          "Outdoor play & movement",
+          "Snack and social interaction",
+          "Toileting & care routines",
+          "Group activities (grace & courtesy, creative arts, music)"
+        ],
+        "environment": [
+          "Low shelves and accessible materials",
+          "Clear work areas for self-chosen activities",
+          "Opportunities to care for self and environment",
+          "Peaceful atmosphere supporting emotional stability"
+        ],
+        "development": [
+          "Practical Life (dressing frames, cleaning, watering, snack prep)",
+          "Sensorial (sorting by size/color/texture)",
+          "Language & Early Literacy (classification, matching, sound games)",
+          "Mathematical Concepts (counting, quantity comparison)",
+          "Movement (fine motor and gross motor)",
+          "Social–Emotional (cooperation, turn-taking, respectful communication)"
+        ],
+        "outcomes": [
+          {
+            "title": "Growing Independence",
+            "content": "Children confidently care for themselves and their environment through dressing, toileting readiness, cleaning, snack preparation, and responsibility for belongings."
+          },
+          {
+            "title": "Language & Communication",
+            "content": "Expands vocabulary, sentence formation, storytelling skills, and verbal expression through songs, classification activities, and group conversations."
+          },
+          {
+            "title": "Early Cognitive & Mathematical Concepts",
+            "content": "Introduces counting, quantity comparison, sorting, matching, and early problem-solving using concrete Montessori materials."
+          },
+          {
+            "title": "Sensorial Refinement",
+            "content": "Refines visual, tactile, auditory, and spatial senses through size, color, texture, and shape discrimination activities."
+          },
+          {
+            "title": "Social & Emotional Development",
+            "content": "Encourages cooperation, turn-taking, respectful communication, emotional regulation, and confidence within a community setting."
+          },
+          {
+            "title": "Movement & Coordination",
+            "content": "Strengthens fine and gross motor skills through purposeful work, outdoor play, creative movement, and hands-on activities."
+          }
+        ],
+        "details": {
+          "bring": [
+            "Water bottle",
+            "Extra clothes (labeled)",
+            "Toileting essentials (if needed)",
+            "Comfortable shoes for movement"
+          ]
+        },
+        "gallery": [
+          "/images/toddler_daily_activity_1.png",
+          "/images/toddler_daily_activity_2.png",
+          "/images/toddler_daily_activity_3.png"
+        ],
+        "teachers": ["miss-irma", "miss-ayu"]
+      },
+      {
+        "id": "casa",
+        "name": "Casa dei Bambini",
+        "age": "3–6 years",
+        "schedule": "Mon-Fri, 09:00–15:00",
+        "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
+        "curriculum": [
+          "Practical Life (food prep, polishing, sweeping, care of environment)",
+          "Sensorial (refining senses; foundations for math/language)",
+          "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
+          "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
+          "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
+          "Creative Arts & Music",
+          "Social & Emotional (leadership, conflict resolution, empathy)"
+        ],
+        "outcomes": [
+          {
+            "title": "Advanced Independence & Responsibility",
+            "content": "Children demonstrate self-discipline, concentration, leadership, and responsibility through complex practical life tasks and mixed-age collaboration."
+          },
+          {
+            "title": "Language & Literacy",
+            "content": "Develops phonetic awareness, writing before reading, early reading fluency, vocabulary growth, and introduction to grammar concepts."
+          },
+          {
+            "title": "Mathematics",
+            "content": "Builds strong mathematical understanding using concrete materials for quantities, decimal system, and operations progressing toward abstract thinking."
+          },
+          {
+            "title": "Sensorial Integration",
+            "content": "Internalizes sensorial impressions that support higher-level thinking, mathematical reasoning, and precise language use."
+          },
+          {
+            "title": "Cultural Studies & World Awareness",
+            "content": "Explores geography, science, biology, nature, seasons, and local culture, fostering curiosity and respect for the world."
+          },
+          {
+            "title": "Social & Emotional Maturity",
+            "content": "Practices grace and courtesy, conflict resolution, empathy, and collaborative learning within a supportive community."
+          }
+        ],
+        "details": {
+          "bring": [
+            "Water bottle",
+            "Extra clothes (labeled)",
+            "Hat for outdoor play",
+            "Comfortable shoes for movement"
+          ]
+        },
+        "gallery": [
+          "/images/casa_daily_activity_1.png",
+          "/images/casa_daily_activity_2.png",
+          "/images/casa_daily_activity_3.png"
+        ],
+        "teachers": ["miss-agung", "miss-dewi", "miss-yuni"]
+      }
+    ]
+  }
+}

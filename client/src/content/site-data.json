@@ -9,6 +9,26 @@
       "email": "info@ubudlittlesunshine.com"
     }
   },
+  "announcement": {
+    "visible": true,
+    "text": "Join us for our Annual Christmas Party on December 15th! Parents and children welcome.",
+    "link": "/announcement",
+    "linkText": "Read More"
+  },
+  "announcementPage": {
+    "title": "Annual Christmas Party 2025",
+    "subtitle": "Celebrating Joy, Community, and Peace on Earth",
+    "image": "/images/nursery_daily_activity_2.png",
+    "date": "December 15, 2025",
+    "time": "4:00 PM - 7:00 PM",
+    "location": "Ubud Little Sunshine Main Hall",
+    "rsvpLink": "#",
+    "body": "We are delighted to invite all our families to the Ubud Little Sunshine Annual Christmas Party! This year, we are celebrating with a special theme: 'Peace on Earth'.\n\nThe evening will be filled with joy, music, and community spirit. Our children have been practicing special songs to share with you, and we will have a collaborative art project for families to create together.\n\nSchedule of Events:\n- 4:00 PM: Arrival and Welcome Drinks\n- 4:30 PM: Children's Performance\n- 5:00 PM: Family Art Activity\n- 5:45 PM: Potluck Dinner (please bring a dish to share!)\n- 6:30 PM: Gift Exchange and Closing Circle\n\nWe look forward to celebrating this magical season with our wonderful community.",
+    "gallery": [
+       "/images/toddler_daily_activity_1.png",
+       "/images/nursery_daily_activity_3.png"
+    ]
+  },
   "home": {
     "welcome": {
       "title": "Welcome",
@@ -17,7 +37,10 @@
     "whatYouFind": {
       "title": "What You’ll Find on This Website",
       "items": [
-        { "label": "Who we are: philosophy, mission, vision, and values", "href": "/about" },
+        {
+          "label": "Who we are: philosophy, mission, vision, and values",
+          "href": "/about"
+        },
         { "label": "Our Montessori approach", "href": "/montessori" },
         { "label": "Programs (Nursery, Toddler, Casa)", "href": "/programs" },
         { "label": "Enrollment steps", "href": "/programs" },
@@ -36,12 +59,30 @@
     "values": {
       "title": "Our Core Values",
       "items": [
-        { "title": "Respect for the Child", "body": "Every child is capable, unique, and deserves kindness, dignity, and trust." },
-        { "title": "Love for Learning", "body": "We nurture curiosity and joy in discovery." },
-        { "title": "Independence", "body": "Children grow confidence through real responsibility." },
-        { "title": "Community, Grace & Courtesy", "body": "Empathy, compassion, belonging." },
-        { "title": "Holistic Development", "body": "Emotional, social, physical, intellectual." },
-        { "title": "Connection to Nature & Local Culture", "body": "Honoring environment, traditions, and community." }
+        {
+          "title": "Respect for the Child",
+          "body": "Every child is capable, unique, and deserves kindness, dignity, and trust."
+        },
+        {
+          "title": "Love for Learning",
+          "body": "We nurture curiosity and joy in discovery."
+        },
+        {
+          "title": "Independence",
+          "body": "Children grow confidence through real responsibility."
+        },
+        {
+          "title": "Community, Grace & Courtesy",
+          "body": "Empathy, compassion, belonging."
+        },
+        {
+          "title": "Holistic Development",
+          "body": "Emotional, social, physical, intellectual."
+        },
+        {
+          "title": "Connection to Nature & Local Culture",
+          "body": "Honoring environment, traditions, and community."
+        }
       ]
     },
     "principles": {
@@ -110,11 +151,26 @@
     "principles": {
       "title": "Key Principles",
       "items": [
-        { "title": "The Child as the Centre of Learning", "body": "We follow the child, not a rigid schedule." },
-        { "title": "Prepared Environment", "body": "Calm, orderly, child-sized, and filled with purposeful materials." },
-        { "title": "Hands-On Learning", "body": "Children learn by doing with scientifically designed materials." },
-        { "title": "Freedom Within Limits", "body": "Choice and movement within clear boundaries." },
-        { "title": "Intrinsic Motivation", "body": "No stickers, grades, or rewards—joy and purpose drive learning." }
+        {
+          "title": "The Child as the Centre of Learning",
+          "body": "We follow the child, not a rigid schedule."
+        },
+        {
+          "title": "Prepared Environment",
+          "body": "Calm, orderly, child-sized, and filled with purposeful materials."
+        },
+        {
+          "title": "Hands-On Learning",
+          "body": "Children learn by doing with scientifically designed materials."
+        },
+        {
+          "title": "Freedom Within Limits",
+          "body": "Choice and movement within clear boundaries."
+        },
+        {
+          "title": "Intrinsic Motivation",
+          "body": "No stickers, grades, or rewards—joy and purpose drive learning."
+        }
       ]
     },
     "why": {
@@ -147,89 +203,89 @@
       "id": "miss-ajeng",
       "name": "Miss Ajeng", 
       "role": "Founder", 
-      "bio": "Founded ULS in June 2023; AMI Certified; inspired by Balinese values and Montessori.",
+      "bio": "Founded ULS in June 2023; inspired by Balinese values and Montessori.",
       "image": "/images/portrait_of_miss_ajeng,_founder.png",
-      "certifications": ["AMI Certified", "Montessori Diploma"],
+      "certifications": [],
       "program": "Administration"
     },
     { 
       "id": "miss-irina",
       "name": "Miss Irina", 
       "role": "Co-Founder", 
-      "bio": "Montessori Certified; brings a multicultural background and commitment to early childhood education.",
+      "bio": "Brings a multicultural background and commitment to early childhood education.",
       "image": "/images/portrait_of_miss_irina,_co-founder.png",
-      "certifications": ["Montessori Certified"],
+      "certifications": [],
       "program": "Administration"
     },
-    { 
+    {
       "id": "miss-echa",
-      "name": "Miss Echa", 
-      "role": "Secretary/Admin", 
+      "name": "Miss Echa",
+      "role": "Secretary/Admin",
       "bio": "Parent communication bridge; supports smooth communication and welcoming atmosphere.",
       "image": "/images/portrait_of_miss_echa,_secretary.png",
       "certifications": [],
       "program": "Administration"
     },
-    { 
+    {
       "id": "miss-agung",
-      "name": "Miss Agung", 
-      "role": "Lead Teacher", 
+      "name": "Miss Agung",
+      "role": "Lead Teacher",
       "bio": " Experienced Montessori guide fostering independence and academic growth.",
-      "image": "/images/professional_portrait_of_miss_agung_lead_teacher.png",
+      "image": "/images/miss_agung_portrait.png",
       "certifications": ["Montessori Diploma", "First Aid Certified"],
       "program": "Casa dei Bambini"
     },
-    { 
+    {
       "id": "miss-irma",
-      "name": "Miss Irma", 
-      "role": "Main Teacher", 
+      "name": "Miss Irma",
+      "role": "Main Teacher",
       "bio": "Montessori Diploma; leads lesson planning and classroom alignment with Montessori principles.",
-      "image": "/images/friendly_asian_female_teacher_portrait.png",
+      "image": "/images/miss_irma_portrait.png",
       "certifications": ["Montessori Diploma", "First Aid Certified"],
       "program": "Toddler"
     },
-    { 
+    {
       "id": "miss-nita",
-      "name": "Miss Nita", 
-      "role": "Teacher", 
+      "name": "Miss Nita",
+      "role": "Teacher",
       "bio": "Montessori-certified (9-month course); warm, nurturing guidance for youngest learners.",
-      "image": "/images/kind_female_teacher_portrait.png",
+      "image": "/images/miss_nita_portrait.png",
       "certifications": ["Montessori Diploma", "First Aid Certified"],
       "program": "Nursery"
     },
-    { 
+    {
       "id": "miss-komang",
-      "name": "Miss Komang", 
-      "role": "Teacher", 
+      "name": "Miss Komang",
+      "role": "Teacher",
       "bio": "Experienced with toddlers; supports a joyful classroom environment.",
-      "image": "/images/friendly_balinese_female_preschool_teacher_portrait.png",
+      "image": "/images/miss_komang_portrait.png",
       "certifications": ["First Aid Certified"],
       "program": "Nursery"
     },
-    { 
+    {
       "id": "miss-ayu",
-      "name": "Miss Ayu", 
-      "role": "Assistant Teacher", 
+      "name": "Miss Ayu",
+      "role": "Assistant Teacher",
       "bio": "Supports routines and child confidence through gentle guidance.",
-      "image": "/images/warm_female_teacher_portrait.png",
+      "image": "/images/miss_ayu_portrait.png",
       "certifications": ["First Aid Certified"],
       "program": "Toddler"
     },
-    { 
+    {
       "id": "miss-dewi",
-      "name": "Miss Dewi", 
-      "role": "Assistant Teacher", 
+      "name": "Miss Dewi",
+      "role": "Assistant Teacher",
       "bio": "Dedicated to supporting the prepared environment and individual child progress.",
-      "image": "/images/professional_portrait_of_miss_dewi_assistant_teacher.png",
+      "image": "/images/miss_dewi_portrait.png",
       "certifications": ["First Aid Certified"],
       "program": "Casa dei Bambini"
     },
-    { 
+    {
       "id": "miss-yuni",
-      "name": "Miss Yuni", 
-      "role": "Assistant Teacher", 
+      "name": "Miss Yuni",
+      "role": "Assistant Teacher",
       "bio": "Brings creativity and patience to the classroom, supporting social development.",
-      "image": "/images/professional_portrait_of_miss_yuni_assistant_teacher.png",
+      "image": "/images/miss_yuni_portrait.png",
       "certifications": ["First Aid Certified"],
       "program": "Casa dei Bambini"
     }

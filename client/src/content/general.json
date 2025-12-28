@@ -1,0 +1,18 @@
+{
+  "site": {
+    "name": "Ubud Little Sunshine",
+    "type": "Early Years Montessori School",
+    "contact": {
+      "address": "Jl. Banjar Taman 100X Gianyar - Bali",
+      "mapLink": "https://maps.app.goo.gl/itBeQJ33TEU2u6yq6",
+      "phone": "085337282662",
+      "email": "info@ubudlittlesunshine.com"
+    }
+  },
+  "announcement": {
+    "visible": true,
+    "text": "Join us for our Annual Christmas Party on December 15th! Parents and children welcome.",
+    "link": "/announcement",
+    "linkText": "Read More"
+  }
+}

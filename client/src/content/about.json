@@ -1,0 +1,94 @@
+{
+  "about": {
+    "philosophy": {
+      "title": "Our Philosophy",
+      "body": "Our philosophy is rooted in the Montessori approach, emphasizing respect, independence, and a love of learning. We believe children are naturally curious and capable, and they thrive when supported by the right environment and guidance."
+    },
+    "values": {
+      "title": "Our Core Values",
+      "items": [
+        {
+          "title": "Respect for the Child",
+          "body": "Every child is capable, unique, and deserves kindness, dignity, and trust."
+        },
+        {
+          "title": "Love for Learning",
+          "body": "We nurture curiosity and joy in discovery."
+        },
+        {
+          "title": "Independence",
+          "body": "Children grow confidence through real responsibility."
+        },
+        {
+          "title": "Community, Grace & Courtesy",
+          "body": "Empathy, compassion, belonging."
+        },
+        {
+          "title": "Holistic Development",
+          "body": "Emotional, social, physical, intellectual."
+        },
+        {
+          "title": "Connection to Nature & Local Culture",
+          "body": "Honoring environment, traditions, and community."
+        }
+      ]
+    },
+    "principles": {
+      "title": "Our Core Principles",
+      "items": [
+        "Freedom Within Limits",
+        "Hands-On Learning",
+        "Prepared Environment",
+        "Child-Centered Approach",
+        "Intrinsic Motivation"
+      ]
+    },
+    "mission": {
+      "title": "Mission",
+      "body": "We provide a nurturing, safe, and purposeful Montessori environment where children are guided by their natural curiosity. We respect each child’s pace and support holistic development—intellectual, physical, social, emotional, and spiritual—rooted in nature and local culture."
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "To inspire children to shine with confidence, curiosity, and kindness—connected to their roots, caring for their world, and ready to contribute with a peaceful heart."
+    },
+    "policies": [
+      {
+        "title": "Birthday Celebration",
+        "body": "Parents may join birthday celebrations. Please bring **nutritious snacks** for goodie bags and a **healthy cake**. Coordinate timing with the school admin in advance."
+      },
+      {
+        "title": "Illness and Health Policy",
+        "body": "Children who are ill or show symptoms (fever, coughing, contagious conditions) should stay at home until fully recovered. If a child becomes unwell at school, parents will be notified for immediate pick-up."
+      },
+      {
+        "title": "Injuries & First Aid",
+        "body": "Minor injuries will be treated at school. The school has first-aid kits and teachers have basic first-aid training. Parents/registered contacts will be contacted for injuries."
+      },
+      {
+        "title": "Allergy / Food Allergy",
+        "body": "Parents must inform the school of allergies or sensitivities. The school keeps records and takes precautions. For severe allergies, parents may need to provide instructions, medications, or emergency plans."
+      },
+      {
+        "title": "Head Lice",
+        "body": "Parents should check regularly and report cases to the admin. Children with head lice must stay home until completely free of lice and eggs."
+      }
+    ],
+    "parentPartnership": {
+      "title": "Parent Partnership",
+      "items": [
+        {
+          "title": "Teacher Observation",
+          "body": "Teachers observe children to understand progress, interests, and needs. Observations guide lesson planning and are shared with parents during scheduled meetings."
+        },
+        {
+          "title": "Monthly Communication Book",
+          "body": "A digital communication book shares monthly reports of activities, lessons, and developmental milestones. Admin shares the link in the Parent WhatsApp group each month."
+        },
+        {
+          "title": "Classroom Parent Meetings",
+          "body": "Held in **December** and **June**. The schedule is shared one week prior. Teachers share observations, address concerns, and discuss learning goals."
+        }
+      ]
+    }
+  }
+}

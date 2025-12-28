@@ -5,6 +5,7 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { siteData } from "@/data";
+import { AnnouncementBar } from "./AnnouncementBar";
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -76,91 +77,94 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
       {/* Navigation */}
       <header
         className={cn(
-          "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b",
-          scrolled ? "bg-white/95 backdrop-blur-md shadow-sm border-border/50 py-3" : "bg-transparent border-transparent py-6"
+          "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b flex flex-col",
+          scrolled ? "bg-white/95 backdrop-blur-md shadow-sm border-border/50" : "bg-transparent border-transparent"
         )}
       >
-        <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between">
-          <Link href="/">
-            <div className="flex items-center gap-3 cursor-pointer group">
-              <div className={cn(
-                "w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 shadow-md group-hover:scale-110 overflow-hidden",
-                scrolled ? "bg-white" : headerVariant === 'light' ? "bg-white" : "bg-white"
-              )}>
-                <img src="/logo.png" alt="Logo" className="w-full h-full object-cover" />
-              </div>
-              <div className="flex flex-col">
-                <span className={cn(
-                  "font-display font-bold text-xl leading-tight tracking-tight transition-colors",
-                  scrolled ? "text-secondary" : headerVariant === 'light' ? "text-white drop-shadow-md" : "text-secondary"
-                )}>
-                  Ubud Little Sunshine
-                </span>
-                <span className={cn(
-                  "text-[10px] uppercase tracking-wider font-bold transition-colors",
-                  scrolled ? "text-secondary/60" : headerVariant === 'light' ? "text-white/80 drop-shadow-md" : "text-secondary/60"
-                )}>
-                  Montessori Learning Center
-                </span>
-              </div>
-            </div>
-          </Link>
-
-          {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-6">
-            {navLinks.map((link) => (
-              <NavLink key={link.href} {...link} />
-            ))}
-            <div className="flex gap-3">
-              <Button variant="outline" className={cn(
-                "rounded-full px-6 font-bold shadow-sm transition-all hover:scale-105 border-2",
-                scrolled ? "border-primary text-secondary hover:bg-primary/10" : 
-                headerVariant === 'light' ? "border-white text-white hover:bg-white/10" : "border-primary text-secondary hover:bg-primary/10"
-              )}>
-                Book a Tour
-              </Button>
-              <Button className={cn(
-                "rounded-full px-6 font-bold shadow-lg transition-all hover:scale-105",
-                scrolled ? "bg-primary text-secondary hover:bg-primary/90" : 
-                headerVariant === 'light' ? "bg-white text-secondary hover:bg-white/90" : "bg-primary text-secondary hover:bg-primary/90"
-              )}>
-                Enroll Now
-              </Button>
-            </div>
-          </nav>
-
-          {/* Mobile Nav */}
-          <div className="md:hidden">
-            <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
-              <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className={scrolled || headerVariant === 'dark' ? "text-secondary" : "text-white"}>
-                  <Menu size={28} />
-                </Button>
-              </SheetTrigger>
-              <SheetContent side="right" className="w-[85%] sm:w-[350px] bg-[#FFFDF5] border-l-primary/20">
-                <div className="flex flex-col gap-6 mt-10">
-                  <div className="flex items-center gap-3 mb-6">
-                     <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center overflow-hidden border border-border/10">
-                        <img src="/logo.png" alt="Logo" className="w-full h-full object-cover" />
-                     </div>
-                     <span className="font-display font-bold text-lg text-secondary">Ubud Little Sunshine</span>
-                  </div>
-                  {navLinks.map((link) => (
-                    <NavLink key={link.href} {...link} mobile />
-                  ))}
-                  <div className="flex flex-col gap-3 mt-4">
-                    <Button variant="outline" className="w-full border-2 border-primary text-secondary hover:bg-primary/10 rounded-full font-bold h-12 text-lg">
-                      Book a Tour
-                    </Button>
-                    <Button className="w-full bg-primary text-secondary hover:bg-primary/90 rounded-full font-bold h-12 text-lg shadow-md">
-                      Enroll Now
-                    </Button>
-                  </div>
+        <div className={cn(
+          "w-full transition-all duration-300",
+          scrolled ? "py-3" : "py-6"
+        )}>
+          <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between">
+            <Link href="/">
+              <div className="flex items-center gap-3 cursor-pointer group">
+                <div className="w-14 h-14 flex items-center justify-center transition-all duration-300 group-hover:scale-110">
+                  <img src="/logo.png" alt="Logo" className="w-full h-full object-contain" />
                 </div>
-              </SheetContent>
-            </Sheet>
+                <div className="flex flex-col">
+                  <span className={cn(
+                    "font-display font-bold text-xl leading-tight tracking-tight transition-colors",
+                    scrolled ? "text-secondary" : headerVariant === 'light' ? "text-white drop-shadow-md" : "text-secondary"
+                  )}>
+                    Ubud Little Sunshine
+                  </span>
+                  <span className={cn(
+                    "text-[10px] uppercase tracking-wider font-bold transition-colors",
+                    scrolled ? "text-secondary/60" : headerVariant === 'light' ? "text-white/80 drop-shadow-md" : "text-secondary/60"
+                  )}>
+                    Montessori Learning Center
+                  </span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Desktop Nav */}
+            <nav className="hidden md:flex items-center gap-6">
+              {navLinks.map((link) => (
+                <NavLink key={link.href} {...link} />
+              ))}
+              <div className="flex gap-3">
+                <Button variant="outline" className={cn(
+                  "rounded-full px-6 font-bold shadow-sm transition-all hover:scale-105 border-2",
+                  scrolled ? "border-primary text-secondary hover:bg-primary/10" : 
+                  headerVariant === 'light' ? "border-white text-white hover:bg-white/10" : "border-primary text-secondary hover:bg-primary/10"
+                )}>
+                  Book a Tour
+                </Button>
+                <Button className={cn(
+                  "rounded-full px-6 font-bold shadow-lg transition-all hover:scale-105",
+                  scrolled ? "bg-primary text-secondary hover:bg-primary/90" : 
+                  headerVariant === 'light' ? "bg-white text-secondary hover:bg-white/90" : "bg-primary text-secondary hover:bg-primary/90"
+                )}>
+                  Enroll Now
+                </Button>
+              </div>
+            </nav>
+
+            {/* Mobile Nav */}
+            <div className="md:hidden">
+              <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
+                <SheetTrigger asChild>
+                  <Button variant="ghost" size="icon" className={scrolled || headerVariant === 'dark' ? "text-secondary" : "text-white"}>
+                    <Menu size={28} />
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="right" className="w-[85%] sm:w-[350px] bg-[#FFFDF5] border-l-primary/20">
+                  <div className="flex flex-col gap-6 mt-10">
+                    <div className="flex items-center gap-3 mb-6">
+                      <div className="w-12 h-12 flex items-center justify-center">
+                          <img src="/logo.png" alt="Logo" className="w-full h-full object-contain" />
+                      </div>
+                      <span className="font-display font-bold text-lg text-secondary">Ubud Little Sunshine</span>
+                    </div>
+                    {navLinks.map((link) => (
+                      <NavLink key={link.href} {...link} mobile />
+                    ))}
+                    <div className="flex flex-col gap-3 mt-4">
+                      <Button variant="outline" className="w-full border-2 border-primary text-secondary hover:bg-primary/10 rounded-full font-bold h-12 text-lg">
+                        Book a Tour
+                      </Button>
+                      <Button className="w-full bg-primary text-secondary hover:bg-primary/90 rounded-full font-bold h-12 text-lg shadow-md">
+                        Enroll Now
+                      </Button>
+                    </div>
+                  </div>
+                </SheetContent>
+              </Sheet>
+            </div>
           </div>
         </div>
+        <AnnouncementBar />
       </header>
 
       {/* Main Content */}
@@ -179,8 +183,8 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
           {/* Brand */}
           <div className="space-y-6">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center text-secondary overflow-hidden">
-                 <img src="/logo.png" alt="Logo" className="w-full h-full object-cover" />
+              <div className="w-12 h-12 flex items-center justify-center text-secondary">
+                 <img src="/logo.png" alt="Logo" className="w-full h-full object-contain" />
               </div>
               <h3 className="font-display font-bold text-2xl text-primary">Ubud Little Sunshine</h3>
             </div>

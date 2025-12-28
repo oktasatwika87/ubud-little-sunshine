@@ -11,6 +11,7 @@ import Montessori from "@/pages/Montessori";
 import Programs from "@/pages/Programs";
 import ProgramDetail from "@/pages/ProgramDetail";
 import Team from "@/pages/Team";
+import AnnouncementPage from "@/pages/Announcement";
 
 function Router() {
   return (
@@ -21,6 +22,7 @@ function Router() {
       <Route path="/programs" component={Programs} />
       <Route path="/programs/:id" component={ProgramDetail} />
       <Route path="/team" component={Team} />
+      <Route path="/announcement" component={AnnouncementPage} />
       <Route component={NotFound} />
     </Switch>
   );

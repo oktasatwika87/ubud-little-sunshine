@@ -1,0 +1,24 @@
+{
+  "home": {
+    "welcome": {
+      "title": "Welcome",
+      "body": "Welcome to Ubud Little Sunshine Montessori Learning Center.\n\nOur mission is to provide a thoughtfully prepared Montessori environment where children can explore, grow, and develop into confident, independent individuals who love learning. We value open communication and collaboration with families to support each child’s journey."
+    },
+    "whatYouFind": {
+      "title": "What You’ll Find on This Website",
+      "items": [
+        {
+          "label": "Who we are: philosophy, mission, vision, and values",
+          "href": "/about"
+        },
+        { "label": "Our Montessori approach", "href": "/montessori" },
+        { "label": "Programs (Nursery, Toddler, Casa)", "href": "/programs" },
+        { "label": "Enrollment steps", "href": "/programs" },
+        { "label": "Fees and payment terms", "href": "/programs" },
+        { "label": "Adaptation Period", "href": "/programs" },
+        { "label": "After Class Activities", "href": "/programs" },
+        { "label": "School Guidelines and Policies", "href": "/about" }
+      ]
+    }
+  }
+}

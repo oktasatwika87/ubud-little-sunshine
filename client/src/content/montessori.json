@@ -1,0 +1,57 @@
+{
+  "montessori": {
+    "intro": {
+      "title": "What is Montessori?",
+      "body": "The Montessori Method (developed by Dr. Maria Montessori) is based on the belief that children learn best through hands-on experiences, real-life activities, and freedom to explore at their own pace."
+    },
+    "principles": {
+      "title": "Key Principles",
+      "items": [
+        {
+          "title": "The Child as the Centre of Learning",
+          "body": "We follow the child, not a rigid schedule."
+        },
+        {
+          "title": "Prepared Environment",
+          "body": "Calm, orderly, child-sized, and filled with purposeful materials."
+        },
+        {
+          "title": "Hands-On Learning",
+          "body": "Children learn by doing with scientifically designed materials."
+        },
+        {
+          "title": "Freedom Within Limits",
+          "body": "Choice and movement within clear boundaries."
+        },
+        {
+          "title": "Intrinsic Motivation",
+          "body": "No stickers, grades, or rewards—joy and purpose drive learning."
+        }
+      ]
+    },
+    "why": {
+      "title": "Why We Use Montessori at ULS",
+      "items": [
+        "Builds independence (“help me do it myself”)",
+        "Follows each child’s pace",
+        "Uses real, hands-on learning",
+        "Nurtures emotional & social skills (Grace & Courtesy)",
+        "Aligns with nature & local culture",
+        "Creates a calm, prepared environment",
+        "Builds life skills beyond academics"
+      ]
+    },
+    "daily": {
+      "title": "How We Apply Montessori Daily",
+      "items": [
+        "Beautiful, prepared classrooms (child-sized furniture, open shelves, defined areas)",
+        "Child-led choice with respectful boundaries",
+        "Practical life (pouring, washing, sweeping, caring for plants)",
+        "Daily independence routines (belongings, snacks, clean-up, self-care)",
+        "Grace & Courtesy (greeting, waiting, kind words, peaceful conflict resolution)",
+        "Observation-based lessons (individual/small group)",
+        "Nature and cultural connection"
+      ]
+    }
+  }
+}

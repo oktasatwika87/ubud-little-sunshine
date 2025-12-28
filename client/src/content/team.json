@@ -1,0 +1,110 @@
+{
+  "team": [
+    { 
+      "id": "miss-ajeng",
+      "name": "Miss Ajeng", 
+      "role": "Founder", 
+      "bio": "Founded ULS in June 2023; inspired by Balinese values and Montessori.",
+      "image": "/images/portrait_of_miss_ajeng,_founder.png",
+      "certifications": [],
+      "program": "Administration"
+    },
+    { 
+      "id": "miss-irina",
+      "name": "Miss Irina", 
+      "role": "Co-Founder", 
+      "bio": "Brings a multicultural background and commitment to early childhood education.",
+      "image": "/images/portrait_of_miss_irina,_co-founder.png",
+      "certifications": [],
+      "program": "Administration"
+    },
+    {
+      "id": "miss-echa",
+      "name": "Miss Echa",
+      "role": "Secretary/Admin",
+      "bio": "Parent communication bridge; supports smooth communication and welcoming atmosphere.",
+      "image": "/images/portrait_of_miss_echa,_secretary.png",
+      "certifications": [],
+      "program": "Administration"
+    },
+    {
+      "id": "miss-agung",
+      "name": "Miss Agung",
+      "role": "Lead Teacher",
+      "bio": " Experienced Montessori guide fostering independence and academic growth.",
+      "image": "/images/miss_agung_portrait.png",
+      "certifications": ["Montessori Diploma", "First Aid Certified"],
+      "program": "Casa dei Bambini"
+    },
+    {
+      "id": "miss-irma",
+      "name": "Miss Irma",
+      "role": "Main Teacher",
+      "bio": "Montessori Diploma; leads lesson planning and classroom alignment with Montessori principles.",
+      "image": "/images/miss_irma_portrait.png",
+      "certifications": ["Montessori Diploma", "First Aid Certified"],
+      "program": "Toddler"
+    },
+    {
+      "id": "miss-nita",
+      "name": "Miss Nita",
+      "role": "Teacher",
+      "bio": "Montessori-certified (9-month course); warm, nurturing guidance for youngest learners.",
+      "image": "/images/miss_nita_portrait.png",
+      "certifications": ["Montessori Diploma", "First Aid Certified"],
+      "program": "Nursery"
+    },
+    {
+      "id": "miss-komang",
+      "name": "Miss Komang",
+      "role": "Teacher",
+      "bio": "Experienced with toddlers; supports a joyful classroom environment.",
+      "image": "/images/miss_komang_portrait.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Nursery"
+    },
+    {
+      "id": "miss-ayu",
+      "name": "Miss Ayu",
+      "role": "Assistant Teacher",
+      "bio": "Supports routines and child confidence through gentle guidance.",
+      "image": "/images/miss_ayu_portrait.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Toddler"
+    },
+    {
+      "id": "miss-dewi",
+      "name": "Miss Dewi",
+      "role": "Assistant Teacher",
+      "bio": "Dedicated to supporting the prepared environment and individual child progress.",
+      "image": "/images/miss_dewi_portrait.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Casa dei Bambini"
+    },
+    {
+      "id": "miss-yuni",
+      "name": "Miss Yuni",
+      "role": "Assistant Teacher",
+      "bio": "Brings creativity and patience to the classroom, supporting social development.",
+      "image": "/images/miss_yuni_portrait.png",
+      "certifications": ["First Aid Certified"],
+      "program": "Casa dei Bambini"
+    }
+  ],
+  "teamPage": {
+    "culture": [
+      {
+        "title": "Happy Environment",
+        "body": "We believe that happy teachers inspire happy children. Our team works in a supportive, positive, and joyful environment where collaboration and kindness are valued."
+      },
+      {
+        "title": "Professional Growth",
+        "body": "We are committed to continuous improvement. We provide 2 slots yearly for our team members to join the certified Montessori training program in Jakarta."
+      },
+      {
+        "title": "Safety & First Aid",
+        "body": "Your child's safety is our priority. Our entire team regularly updates their First Aid knowledge and safety protocols to maintain a secure learning environment."
+      }
+    ]
+  }
+}
