@@ -296,6 +296,16 @@ collections:
       - {label: "Name", name: "name", widget: "string"}
       - {label: "Age Range", name: "age", widget: "string"}
       - {label: "Schedule", name: "schedule", widget: "string"}
+      - label: "Fees"
+        name: "fees"
+        widget: "object"
+        fields:
+          - {label: "Enrollment Fee", name: "enrollment", widget: "string"}
+          - {label: "Capital Levy", name: "capitalLevy", widget: "string"}
+          - {label: "Monthly", name: "monthly", widget: "string"}
+          - {label: "Termly", name: "termly", widget: "string"}
+          - {label: "Semester", name: "semester", widget: "string"}
+          - {label: "Annually", name: "annually", widget: "string"}
       - {label: "Purpose", name: "purpose", widget: "text"}
       - {label: "Daily Routine", name: "routine", widget: "list", required: false}
       - {label: "Environment", name: "environment", widget: "list", required: false}

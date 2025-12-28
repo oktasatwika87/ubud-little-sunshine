@@ -33,7 +33,7 @@ export default function ProgramDetail() {
       .substring(0, 2);
   };
 
-  const fees = program.id === 'nursery' ? siteData.programs.fees.nursery : siteData.programs.fees.toddlerCasa;
+  const fees = program.fees;
   const scheduleTime = program.schedule?.split(', ')[1] ?? program.schedule;
 
   return (
@@ -200,11 +200,11 @@ export default function ProgramDetail() {
                       <div className="grid gap-2 pb-3 border-b border-secondary/10">
                         <div className="flex justify-between items-center text-sm">
                           <span className="text-muted-foreground">Enrollment Fee</span>
-                          <span className="font-bold text-secondary">IDR {siteData.programs.fees.enrollment}</span>
+                          <span className="font-bold text-secondary">IDR {fees.enrollment}</span>
                         </div>
                         <div className="flex justify-between items-center text-sm">
                            <span className="text-muted-foreground">Capital Levy</span>
-                           <span className="font-bold text-secondary">IDR {siteData.programs.fees.capitalLevy}</span>
+                           <span className="font-bold text-secondary">IDR {fees.capitalLevy}</span>
                         </div>
                       </div>
                       

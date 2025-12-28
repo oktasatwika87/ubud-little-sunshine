@@ -4,6 +4,14 @@
   "name": "Toddler",
   "age": "2.5–3.5 years",
   "schedule": "Mon-Fri, 09:00–15:00",
+  "fees": {
+    "monthly": "7.000.000",
+    "termly": "19.950.000",
+    "semester": "37.800.000",
+    "annually": "71.400.000",
+    "enrollment": "3.000.000",
+    "capitalLevy": "10.000.000"
+  },
   "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
   "routine": [
     "Welcoming & arrival routine",

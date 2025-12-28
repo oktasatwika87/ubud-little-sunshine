@@ -4,6 +4,14 @@
   "name": "Casa dei Bambini",
   "age": "3–6 years",
   "schedule": "Mon-Fri, 09:00–15:00",
+  "fees": {
+    "monthly": "7.000.000",
+    "termly": "19.950.000",
+    "semester": "37.800.000",
+    "annually": "71.400.000",
+    "enrollment": "3.000.000",
+    "capitalLevy": "10.000.000"
+  },
   "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
   "curriculum": [
     "Practical Life (food prep, polishing, sweeping, care of environment)",

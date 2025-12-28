@@ -100,18 +100,14 @@ export interface MontessoriData {
 }
 
 export interface ProgramFeesBreakdown {
+  enrollment: string;
+  capitalLevy: string;
   monthly: string;
   termly: string;
   semester: string;
   annually: string;
 }
 
-export interface ProgramFees {
-  enrollment: string;
-  capitalLevy: string;
-  toddlerCasa: ProgramFeesBreakdown;
-  nursery: ProgramFeesBreakdown;
-}
 
 export interface ProgramSectionItem {
   title: string;
@@ -134,6 +130,7 @@ export interface ProgramClass {
   name: string;
   age: string;
   schedule: string;
+  fees: ProgramFeesBreakdown;
   purpose: string;
   routine?: string[];
   environment?: string[];
@@ -147,7 +144,6 @@ export interface ProgramClass {
 
 export interface ProgramsContent {
   overview: string;
-  fees: ProgramFees;
   adaptation: {
     title: string;
     items: ProgramSectionItem[];

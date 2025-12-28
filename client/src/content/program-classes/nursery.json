@@ -4,6 +4,14 @@
   "name": "Nursery",
   "age": "1.5–2.5 years",
   "schedule": "Mon-Fri, 09:00–12:00",
+  "fees": {
+    "monthly": "5.000.000",
+    "termly": "14.250.000",
+    "semester": "27.000.000",
+    "annually": "51.000.000",
+    "enrollment": "3.000.000",
+    "capitalLevy": "10.000.000"
+  },
   "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
   "routine": [
     "Warm welcome and arrival routine",

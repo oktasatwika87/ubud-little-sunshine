@@ -20,8 +20,6 @@ export default function Programs() {
     casa: casaImage
   };
 
-  const fees = siteData.programs.fees;
-
   return (
     <Layout>
       <Section 
@@ -75,17 +73,17 @@ export default function Programs() {
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Enrollment (One-time)</span>
-                      <span className="font-bold text-secondary">IDR {fees.enrollment}</span>
+                      <span className="font-bold text-secondary">IDR {program.fees?.enrollment}</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Capital Levy (Yearly)</span>
-                      <span className="font-bold text-secondary">IDR {fees.capitalLevy}</span>
+                      <span className="font-bold text-secondary">IDR {program.fees?.capitalLevy}</span>
                     </div>
                     <div className="border-t border-border/50 my-2 pt-2">
                       <div className="flex justify-between">
                         <span className="text-muted-foreground">Monthly Tuition</span>
                         <span className="font-bold text-secondary">
-                          IDR {program.id === 'nursery' ? fees.nursery.monthly : fees.toddlerCasa.monthly}
+                          IDR {program.fees?.monthly}
                         </span>
                       </div>
                     </div>
