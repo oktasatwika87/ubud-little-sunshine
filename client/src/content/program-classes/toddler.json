@@ -1,0 +1,75 @@
+{
+  "id": "toddler",
+  "order": 2,
+  "name": "Toddler",
+  "age": "2.5–3.5 years",
+  "schedule": "Mon-Fri, 09:00–15:00",
+  "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
+  "routine": [
+    "Welcoming & arrival routine",
+    "Montessori work cycle with child-led choices",
+    "Language (stories, songs, naming and classification)",
+    "Practical life (preparing food, cleaning, setting up)",
+    "Outdoor play & movement",
+    "Snack and social interaction",
+    "Toileting & care routines",
+    "Group activities (grace & courtesy, creative arts, music)"
+  ],
+  "environment": [
+    "Low shelves and accessible materials",
+    "Clear work areas for self-chosen activities",
+    "Opportunities to care for self and environment",
+    "Peaceful atmosphere supporting emotional stability"
+  ],
+  "development": [
+    "Practical Life (dressing frames, cleaning, watering, snack prep)",
+    "Sensorial (sorting by size/color/texture)",
+    "Language & Early Literacy (classification, matching, sound games)",
+    "Mathematical Concepts (counting, quantity comparison)",
+    "Movement (fine motor and gross motor)",
+    "Social–Emotional (cooperation, turn-taking, respectful communication)"
+  ],
+  "outcomes": [
+    {
+      "title": "Growing Independence",
+      "content": "Children confidently care for themselves and their environment through dressing, toileting readiness, cleaning, snack preparation, and responsibility for belongings."
+    },
+    {
+      "title": "Language & Communication",
+      "content": "Expands vocabulary, sentence formation, storytelling skills, and verbal expression through songs, classification activities, and group conversations."
+    },
+    {
+      "title": "Early Cognitive & Mathematical Concepts",
+      "content": "Introduces counting, quantity comparison, sorting, matching, and early problem-solving using concrete Montessori materials."
+    },
+    {
+      "title": "Sensorial Refinement",
+      "content": "Refines visual, tactile, auditory, and spatial senses through size, color, texture, and shape discrimination activities."
+    },
+    {
+      "title": "Social & Emotional Development",
+      "content": "Encourages cooperation, turn-taking, respectful communication, emotional regulation, and confidence within a community setting."
+    },
+    {
+      "title": "Movement & Coordination",
+      "content": "Strengthens fine and gross motor skills through purposeful work, outdoor play, creative movement, and hands-on activities."
+    }
+  ],
+  "details": {
+    "bring": [
+      "Water bottle",
+      "Extra clothes (labeled)",
+      "Toileting essentials (if needed)",
+      "Comfortable shoes for movement"
+    ]
+  },
+  "gallery": [
+    "/images/toddler_daily_activity_1.png",
+    "/images/toddler_daily_activity_2.png",
+    "/images/toddler_daily_activity_3.png"
+  ],
+  "teachers": [
+    "miss-irma",
+    "miss-ayu"
+  ]
+}

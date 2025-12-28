@@ -1,0 +1,73 @@
+{
+  "id": "nursery",
+  "order": 1,
+  "name": "Nursery",
+  "age": "1.5–2.5 years",
+  "schedule": "Mon-Fri, 09:00–12:00",
+  "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
+  "routine": [
+    "Warm welcome and arrival routine",
+    "Individual Montessori work time",
+    "Language (songs, storytelling, object naming)",
+    "Practical Life (pouring, transferring, self-feeding)",
+    "Outdoor play and gross motor",
+    "Snack time",
+    "Music and movement",
+    "Diapering/toileting based on readiness",
+    "Calm dismissal routine"
+  ],
+  "environment": [
+    "Low shelves, accessible materials",
+    "Soft, safe, child-sized furnishings",
+    "Natural, beautiful elements",
+    "Calm atmosphere supporting focus and emotional security"
+  ],
+  "development": [
+    "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
+    "Language (real objects, songs, conversations)",
+    "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
+    "Gross Motor (climbing, balancing, running outdoors)",
+    "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
+  ],
+  "outcomes": [
+    {
+      "title": "Practical Life & Independence",
+      "content": "Develops early independence through self-feeding, carrying objects, tidying up, and participating in simple care-of-self routines."
+    },
+    {
+      "title": "Language Development",
+      "content": "Builds receptive and expressive language through songs, storytelling, object naming, and daily conversations with teachers."
+    },
+    {
+      "title": "Sensorial & Fine Motor Skills",
+      "content": "Strengthens fine motor control and sensory awareness through posting, stacking, threading, sorting, and tactile exploration."
+    },
+    {
+      "title": "Gross Motor Development",
+      "content": "Enhances coordination, balance, and body awareness through outdoor play, climbing, running, and movement activities."
+    },
+    {
+      "title": "Social & Emotional Growth",
+      "content": "Supports trust-building, gentle separation, emotional security, early peer interaction, and introduction to grace and courtesy."
+    }
+  ],
+  "details": {
+    "toileting": "Readiness guides toileting. Children are not rushed. Diaper changing is respectful and hygienic, supporting comfort and dignity.",
+    "bring": [
+      "Water bottle",
+      "Extra clothes (labelled)",
+      "Diapers and wipes",
+      "Appropriate shoes for movement",
+      "Comfort item if needed during adaptation"
+    ]
+  },
+  "gallery": [
+    "/images/nursery_daily_activity_1.png",
+    "/images/nursery_daily_activity_2.png",
+    "/images/nursery_daily_activity_3.png"
+  ],
+  "teachers": [
+    "miss-komang",
+    "miss-nita"
+  ]
+}

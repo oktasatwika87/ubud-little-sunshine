@@ -6,12 +6,228 @@ import programsData from './content/programs.json';
 import teamData from './content/team.json';
 import announcementPageData from './content/announcement-page.json';
 
-export const siteData = {
-  ...generalData,
-  ...homeData,
-  ...aboutData,
-  ...montessoriData,
-  ...programsData,
-  ...teamData,
-  ...announcementPageData,
+export interface SiteContact {
+  address: string;
+  mapLink: string;
+  phone: string;
+  email: string;
+}
+
+export interface GeneralData {
+  site: {
+    name: string;
+    type: string;
+    contact: SiteContact;
+  };
+}
+
+export interface HomeItem {
+  label: string;
+  href: string;
+}
+
+export interface HomeData {
+  home: {
+    welcome: {
+      title: string;
+      body: string;
+    };
+    whatYouFind: {
+      title: string;
+      items: HomeItem[];
+    };
+  };
+}
+
+export interface TitledText {
+  title: string;
+  body: string;
+}
+
+export interface AboutData {
+  about: {
+    philosophy: TitledText;
+    values: {
+      title: string;
+      items: TitledText[];
+    };
+    principles: {
+      title: string;
+      items: string[];
+    };
+    mission: TitledText;
+    vision: TitledText;
+    policies: TitledText[];
+    parentPartnership: {
+      title: string;
+      items: TitledText[];
+    };
+  };
+}
+
+export interface MontessoriItem {
+  title: string;
+  body: string;
+}
+
+export interface MontessoriData {
+  montessori: {
+    intro: {
+      title: string;
+      body: string;
+    };
+    principles: {
+      title: string;
+      items: MontessoriItem[];
+    };
+    why: {
+      title: string;
+      items: string[];
+    };
+    daily: {
+      title: string;
+      items: string[];
+    };
+  };
+}
+
+export interface ProgramFeesBreakdown {
+  monthly: string;
+  termly: string;
+  semester: string;
+  annually: string;
+}
+
+export interface ProgramFees {
+  enrollment: string;
+  capitalLevy: string;
+  toddlerCasa: ProgramFeesBreakdown;
+  nursery: ProgramFeesBreakdown;
+}
+
+export interface ProgramSectionItem {
+  title: string;
+  body: string[] | string;
+}
+
+export interface ProgramOutcome {
+  title: string;
+  content: string;
+}
+
+export interface ProgramDetails {
+  toileting?: string;
+  bring?: string[];
+}
+
+export interface ProgramClass {
+  id: string;
+  order: number;
+  name: string;
+  age: string;
+  schedule: string;
+  purpose: string;
+  routine?: string[];
+  environment?: string[];
+  development?: string[];
+  curriculum?: string[];
+  outcomes?: ProgramOutcome[];
+  details?: ProgramDetails;
+  teachers?: string[];
+  gallery?: string[];
+}
+
+export interface ProgramsContent {
+  overview: string;
+  fees: ProgramFees;
+  adaptation: {
+    title: string;
+    items: ProgramSectionItem[];
+  };
+  afterClass: {
+    title: string;
+    items: ProgramSectionItem[];
+  };
+  list: ProgramClass[];
+}
+
+export interface ProgramsData {
+  programs: Omit<ProgramsContent, 'list'>;
+}
+
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  bio: string;
+  image: string;
+  certifications: string[];
+  program: string;
+}
+
+export interface TeamData {
+  team: TeamMember[];
+  teamPage: {
+    culture: TitledText[];
+  };
+}
+
+export interface AnnouncementPage {
+  body: string;
+  time: string;
+  date: string;
+  gallery: string[];
+  rsvpLink?: string;
+  location: string;
+  subtitle: string;
+  title: string;
+  image: string;
+}
+
+export interface AnnouncementBar {
+  visible: boolean;
+  text: string;
+  link?: string;
+  linkText?: string;
+}
+
+export interface AnnouncementData {
+  announcementPage: AnnouncementPage;
+  announcement: AnnouncementBar;
+}
+
+export type SiteData = GeneralData &
+  HomeData &
+  AboutData &
+  MontessoriData &
+  TeamData &
+  AnnouncementData & {
+    programs: ProgramsContent;
+  };
+
+const programClassModules = import.meta.glob('./content/program-classes/*.json', { eager: true }) as Record<
+  string,
+  { default: ProgramClass } | ProgramClass
+>;
+const programClasses = Object.values(programClassModules).map((module) =>
+  'default' in module ? module.default : module
+);
+const programClassesSorted = programClasses
+  .slice()
+  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || String(a.id).localeCompare(String(b.id)));
+
+const programsDataTyped = programsData as ProgramsData;
+const programs: ProgramsContent = {
+  ...programsDataTyped.programs,
+  list: programClassesSorted,
+};
+
+export const siteData: SiteData = {
+  ...(generalData as GeneralData),
+  ...(homeData as HomeData),
+  ...(aboutData as AboutData),
+  ...(montessoriData as MontessoriData),
+  programs,
+  ...(teamData as TeamData),
+  ...(announcementPageData as AnnouncementData),
 };

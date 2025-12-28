@@ -1,0 +1,61 @@
+{
+  "id": "casa",
+  "order": 3,
+  "name": "Casa dei Bambini",
+  "age": "3–6 years",
+  "schedule": "Mon-Fri, 09:00–15:00",
+  "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
+  "curriculum": [
+    "Practical Life (food prep, polishing, sweeping, care of environment)",
+    "Sensorial (refining senses; foundations for math/language)",
+    "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
+    "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
+    "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
+    "Creative Arts & Music",
+    "Social & Emotional (leadership, conflict resolution, empathy)"
+  ],
+  "outcomes": [
+    {
+      "title": "Advanced Independence & Responsibility",
+      "content": "Children demonstrate self-discipline, concentration, leadership, and responsibility through complex practical life tasks and mixed-age collaboration."
+    },
+    {
+      "title": "Language & Literacy",
+      "content": "Develops phonetic awareness, writing before reading, early reading fluency, vocabulary growth, and introduction to grammar concepts."
+    },
+    {
+      "title": "Mathematics",
+      "content": "Builds strong mathematical understanding using concrete materials for quantities, decimal system, and operations progressing toward abstract thinking."
+    },
+    {
+      "title": "Sensorial Integration",
+      "content": "Internalizes sensorial impressions that support higher-level thinking, mathematical reasoning, and precise language use."
+    },
+    {
+      "title": "Cultural Studies & World Awareness",
+      "content": "Explores geography, science, biology, nature, seasons, and local culture, fostering curiosity and respect for the world."
+    },
+    {
+      "title": "Social & Emotional Maturity",
+      "content": "Practices grace and courtesy, conflict resolution, empathy, and collaborative learning within a supportive community."
+    }
+  ],
+  "details": {
+    "bring": [
+      "Water bottle",
+      "Extra clothes (labeled)",
+      "Hat for outdoor play",
+      "Comfortable shoes for movement"
+    ]
+  },
+  "gallery": [
+    "/images/casa_daily_activity_1.png",
+    "/images/casa_daily_activity_2.png",
+    "/images/casa_daily_activity_3.png"
+  ],
+  "teachers": [
+    "miss-agung",
+    "miss-dewi",
+    "miss-yuni"
+  ]
+}

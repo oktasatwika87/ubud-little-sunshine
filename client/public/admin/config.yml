@@ -245,33 +245,40 @@ collections:
                       - {label: "Title", name: "title", widget: "string"}
                       - {label: "Content", name: "body", widget: "list"}
 
-              - label: "Classes List"
-                name: "list"
-                widget: "list"
-                fields:
-                  - {label: "ID", name: "id", widget: "string"}
-                  - {label: "Name", name: "name", widget: "string"}
-                  - {label: "Age Range", name: "age", widget: "string"}
-                  - {label: "Schedule", name: "schedule", widget: "string"}
-                  - {label: "Purpose", name: "purpose", widget: "text"}
-                  - {label: "Daily Routine", name: "routine", widget: "list"}
-                  - {label: "Environment", name: "environment", widget: "list"}
-                  - {label: "Development Areas (Nursery/Toddler)", name: "development", widget: "list", required: false}
-                  - {label: "Curriculum (Casa)", name: "curriculum", widget: "list", required: false}
-                  - label: "Outcomes"
-                    name: "outcomes"
-                    widget: "list"
-                    fields:
-                      - {label: "Title", name: "title", widget: "string"}
-                      - {label: "Content", name: "content", widget: "text"}
-                  - label: "Details"
-                    name: "details"
-                    widget: "object"
-                    fields:
-                      - {label: "Toileting (Optional)", name: "toileting", widget: "string", required: false}
-                      - {label: "What to Bring", name: "bring", widget: "list"}
-                  - {label: "Teachers (IDs)", name: "teachers", widget: "list"}
-                  - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", name: "image", widget: "image"}}
+
+
+  - name: "programClasses"
+    label: "Program Classes"
+    folder: "client/src/content/program-classes"
+    create: true
+    format: "json"
+    extension: "json"
+    slug: "{{id}}"
+    fields:
+      - {label: "ID", name: "id", widget: "string"}
+      - {label: "Order", name: "order", widget: "number", value_type: "int"}
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Age Range", name: "age", widget: "string"}
+      - {label: "Schedule", name: "schedule", widget: "string"}
+      - {label: "Purpose", name: "purpose", widget: "text"}
+      - {label: "Daily Routine", name: "routine", widget: "list", required: false}
+      - {label: "Environment", name: "environment", widget: "list", required: false}
+      - {label: "Development Areas (Nursery/Toddler)", name: "development", widget: "list", required: false}
+      - {label: "Curriculum (Casa)", name: "curriculum", widget: "list", required: false}
+      - label: "Outcomes"
+        name: "outcomes"
+        widget: "list"
+        fields:
+          - {label: "Title", name: "title", widget: "string"}
+          - {label: "Content", name: "content", widget: "text"}
+      - label: "Details"
+        name: "details"
+        widget: "object"
+        fields:
+          - {label: "Toileting (Optional)", name: "toileting", widget: "string", required: false}
+          - {label: "What to Bring", name: "bring", widget: "list"}
+      - {label: "Teachers (IDs)", name: "teachers", widget: "list"}
+      - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", name: "image", widget: "image"}}
 
   - name: "team"
     label: "Team Page"

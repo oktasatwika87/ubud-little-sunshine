@@ -17,7 +17,7 @@ export default function ProgramDetail() {
   
   if (!match) return <NotFound />;
 
-  const program = siteData.programs.list.find(p => p.id === params.id);
+  const program = siteData.programs?.list?.find((p) => p.id === params.id);
   
   if (!program) return <NotFound />;
 
@@ -34,6 +34,7 @@ export default function ProgramDetail() {
   };
 
   const fees = program.id === 'nursery' ? siteData.programs.fees.nursery : siteData.programs.fees.toddlerCasa;
+  const scheduleTime = program.schedule?.split(', ')[1] ?? program.schedule;
 
   return (
     <Layout>
@@ -56,7 +57,7 @@ export default function ProgramDetail() {
               </div>
               <div className="flex items-center gap-2">
                 <Clock size={18} />
-                <span>{program.schedule.split(', ')[1]}</span>
+                <span>{scheduleTime}</span>
               </div>
             </div>
           </div>
@@ -228,7 +229,7 @@ export default function ProgramDetail() {
                     </div>
                  </div>
 
-                 {program.details.bring && (
+                 {program.details?.bring && (
                    <div>
                      <h4 className="font-bold mb-2 text-sm uppercase tracking-wider text-muted-foreground">What to Bring</h4>
                      <ul className="space-y-3 text-sm">
@@ -242,7 +243,7 @@ export default function ProgramDetail() {
                    </div>
                  )}
                  
-                 {'toileting' in program.details && (
+                 {program.details && 'toileting' in program.details && (
                    <div>
                       <h4 className="font-bold mb-2 text-sm uppercase tracking-wider text-muted-foreground">Toileting</h4>
                       <p className="text-sm text-muted-foreground">{(program.details as any).toileting}</p>
