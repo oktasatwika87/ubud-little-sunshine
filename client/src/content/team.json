@@ -90,21 +90,5 @@
       "certifications": ["First Aid Certified"],
       "program": "Casa dei Bambini"
     }
-  ],
-  "teamPage": {
-    "culture": [
-      {
-        "title": "Happy Environment",
-        "body": "We believe that happy teachers inspire happy children. Our team works in a supportive, positive, and joyful environment where collaboration and kindness are valued."
-      },
-      {
-        "title": "Professional Growth",
-        "body": "We are committed to continuous improvement. We provide 2 slots yearly for our team members to join the certified Montessori training program in Jakarta."
-      },
-      {
-        "title": "Safety & First Aid",
-        "body": "Your child's safety is our priority. Our entire team regularly updates their First Aid knowledge and safety protocols to maintain a secure learning environment."
-      }
-    ]
-  }
+  ]
 }

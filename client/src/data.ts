@@ -10,6 +10,7 @@ import aboutParentPartnershipData from './content/about/about-parentPartnership.
 import montessoriData from './content/montessori.json';
 import programsData from './content/programs.json';
 import teamData from './content/team.json';
+import teamPageData from './content/team-page.json';
 import announcementPageData from './content/announcement-page.json';
 import announcementBarData from './content/announcement-bar.json';
 
@@ -174,6 +175,9 @@ export interface TeamMember {
 
 export interface TeamData {
   team: TeamMember[];
+}
+
+export interface TeamPageData {
   teamPage: {
     culture: TitledText[];
   };
@@ -208,6 +212,7 @@ export type SiteData = GeneralData &
   AboutData &
   MontessoriData &
   TeamData &
+  TeamPageData &
   AnnouncementData & {
     programs: ProgramsContent;
   };
@@ -246,6 +251,7 @@ export const siteData: SiteData = {
   ...(montessoriData as MontessoriData),
   programs,
   ...(teamData as TeamData),
+  ...(teamPageData as TeamPageData),
   ...(announcementPageData as AnnouncementData),
   ...(announcementBarData as AnnouncementData),
 };

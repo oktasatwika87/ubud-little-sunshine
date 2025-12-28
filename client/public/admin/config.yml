@@ -319,8 +319,23 @@ collections:
   - name: "team"
     label: "Team Page"
     files:
-      - name: "team"
-        label: "Team Members & Culture"
+      - name: "teamPage"
+        label: "Culture & Values"
+        file: "client/src/content/team-page.json"
+        fields:
+          - label: "Culture & Values"
+            name: "teamPage"
+            widget: "object"
+            fields:
+              - label: "Culture & Values"
+                name: "culture"
+                widget: "list"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Description", name: "body", widget: "text"}
+
+      - name: "teamMembers"
+        label: "Team Members"
         file: "client/src/content/team.json"
         fields:
           - label: "Team Members"
@@ -335,13 +350,4 @@ collections:
               - {label: "Photo", name: "image", widget: "image"}
               - {label: "Certifications", name: "certifications", widget: "list"}
 
-          - label: "Team Page Content"
-            name: "teamPage"
-            widget: "object"
-            fields:
-              - label: "Culture & Values"
-                name: "culture"
-                widget: "list"
-                fields:
-                  - {label: "Title", name: "title", widget: "string"}
-                  - {label: "Description", name: "body", widget: "text"}
+ 
