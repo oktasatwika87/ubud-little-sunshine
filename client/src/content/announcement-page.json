@@ -1,20 +1,20 @@
 {
   "announcementPage": {
-    "title": "Annual Christmas Party 2025",
-    "subtitle": "Celebrating Joy, Community, and Peace on Earth",
-    "image": "/images/nursery_daily_activity_2.png",
-    "date": "December 15, 2025",
-    "time": "4:00 PM - 7:00 PM",
-    "location": "Ubud Little Sunshine Main Hall",
-    "rsvpLink": "#",
     "body": "We are delighted to invite all our families to the Ubud Little Sunshine Annual Christmas Party! This year, we are celebrating with a special theme: 'Peace on Earth'.\n\nThe evening will be filled with joy, music, and community spirit. Our children have been practicing special songs to share with you, and we will have a collaborative art project for families to create together.\n\nSchedule of Events:\n- 4:00 PM: Arrival and Welcome Drinks\n- 4:30 PM: Children's Performance\n- 5:00 PM: Family Art Activity\n- 5:45 PM: Potluck Dinner (please bring a dish to share!)\n- 6:30 PM: Gift Exchange and Closing Circle\n\nWe look forward to celebrating this magical season with our wonderful community.",
+    "time": "4:00 PM - 7:00 PM",
+    "date": "December 15, 2025",
     "gallery": [
-       "/images/toddler_daily_activity_1.png",
-       "/images/nursery_daily_activity_3.png"
-    ]
+      "/images/toddler_daily_activity_1.png",
+      "/images/nursery_daily_activity_3.png"
+    ],
+    "rsvpLink": "#",
+    "location": "Ubud Little Sunshine Main Hall",
+    "subtitle": "Celebrating Joy, Community, and Peace on Earth",
+    "title": "Annual Christmas Party 2025",
+    "image": "/images/nursery_daily_activity_2.png"
   },
   "announcement": {
-    "visible": true,
+    "visible": false,
     "text": "Join us for our Annual Christmas Party on December 15th! Parents and children welcome.",
     "link": "/announcement",
     "linkText": "Read More"
