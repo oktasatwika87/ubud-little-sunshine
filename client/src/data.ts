@@ -1,6 +1,12 @@
 import generalData from './content/general.json';
 import homeData from './content/home.json';
-import aboutData from './content/about.json';
+import aboutPhilosophyData from './content/about/about-philosophy.json';
+import aboutMissionData from './content/about/about-mission.json';
+import aboutVisionData from './content/about/about-vision.json';
+import aboutValuesData from './content/about/about-values.json';
+import aboutPrinciplesData from './content/about/about-principles.json';
+import aboutPoliciesData from './content/about/about-policies.json';
+import aboutParentPartnershipData from './content/about/about-parentPartnership.json';
 import montessoriData from './content/montessori.json';
 import programsData from './content/programs.json';
 import teamData from './content/team.json';
@@ -223,10 +229,20 @@ const programs: ProgramsContent = {
   list: programClassesSorted,
 };
 
+const about = {
+  ...(aboutPhilosophyData as AboutData).about,
+  ...(aboutMissionData as AboutData).about,
+  ...(aboutVisionData as AboutData).about,
+  ...(aboutValuesData as AboutData).about,
+  ...(aboutPrinciplesData as AboutData).about,
+  ...(aboutPoliciesData as AboutData).about,
+  ...(aboutParentPartnershipData as AboutData).about,
+};
+
 export const siteData: SiteData = {
   ...(generalData as GeneralData),
   ...(homeData as HomeData),
-  ...(aboutData as AboutData),
+  about,
   ...(montessoriData as MontessoriData),
   programs,
   ...(teamData as TeamData),

@@ -1,0 +1,33 @@
+{
+  "about": {
+    "values": {
+      "title": "Our Core Values",
+      "items": [
+        {
+          "title": "Respect for the Child",
+          "body": "Every child is capable, unique, and deserves kindness, dignity, and trust."
+        },
+        {
+          "title": "Love for Learning",
+          "body": "We nurture curiosity and joy in discovery."
+        },
+        {
+          "title": "Independence",
+          "body": "Children grow confidence through real responsibility."
+        },
+        {
+          "title": "Community, Grace & Courtesy",
+          "body": "Empathy, compassion, belonging."
+        },
+        {
+          "title": "Holistic Development",
+          "body": "Emotional, social, physical, intellectual."
+        },
+        {
+          "title": "Connection to Nature & Local Culture",
+          "body": "Honoring environment, traditions, and community."
+        }
+      ]
+    }
+  }
+}

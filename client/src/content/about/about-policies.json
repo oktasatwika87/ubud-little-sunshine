@@ -1,0 +1,26 @@
+{
+  "about": {
+    "policies": [
+      {
+        "title": "Birthday Celebration",
+        "body": "Parents may join birthday celebrations. Please bring **nutritious snacks** for goodie bags and a **healthy cake**. Coordinate timing with the school admin in advance."
+      },
+      {
+        "title": "Illness and Health Policy",
+        "body": "Children who are ill or show symptoms (fever, coughing, contagious conditions) should stay at home until fully recovered. If a child becomes unwell at school, parents will be notified for immediate pick-up."
+      },
+      {
+        "title": "Injuries & First Aid",
+        "body": "Minor injuries will be treated at school. The school has first-aid kits and teachers have basic first-aid training. Parents/registered contacts will be contacted for injuries."
+      },
+      {
+        "title": "Allergy / Food Allergy",
+        "body": "Parents must inform the school of allergies or sensitivities. The school keeps records and takes precautions. For severe allergies, parents may need to provide instructions, medications, or emergency plans."
+      },
+      {
+        "title": "Head Lice",
+        "body": "Parents should check regularly and report cases to the admin. Children with head lice must stay home until completely free of lice and eggs."
+      }
+    ]
+  }
+}

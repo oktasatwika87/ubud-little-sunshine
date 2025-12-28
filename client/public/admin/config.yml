@@ -94,11 +94,11 @@ collections:
   - name: "about"
     label: "About Page"
     files:
-      - name: "about"
-        label: "About Page Content"
-        file: "client/src/content/about.json"
+      - name: "aboutPhilosophy"
+        label: "Philosophy"
+        file: "client/src/content/about/about-philosophy.json"
         fields:
-          - label: "About Page"
+          - label: "Philosophy"
             name: "about"
             widget: "object"
             fields:
@@ -108,18 +108,45 @@ collections:
                 fields:
                   - {label: "Title", name: "title", widget: "string"}
                   - {label: "Body", name: "body", widget: "text"}
+
+      - name: "aboutMission"
+        label: "Mission"
+        file: "client/src/content/about/about-mission.json"
+        fields:
+          - label: "Mission"
+            name: "about"
+            widget: "object"
+            fields:
               - label: "Mission"
                 name: "mission"
                 widget: "object"
                 fields:
                   - {label: "Title", name: "title", widget: "string"}
                   - {label: "Body", name: "body", widget: "text"}
+
+      - name: "aboutVision"
+        label: "Vision"
+        file: "client/src/content/about/about-vision.json"
+        fields:
+          - label: "Vision"
+            name: "about"
+            widget: "object"
+            fields:
               - label: "Vision"
                 name: "vision"
                 widget: "object"
                 fields:
                   - {label: "Title", name: "title", widget: "string"}
                   - {label: "Body", name: "body", widget: "text"}
+
+      - name: "aboutValues"
+        label: "Core Values"
+        file: "client/src/content/about/about-values.json"
+        fields:
+          - label: "Core Values"
+            name: "about"
+            widget: "object"
+            fields:
               - label: "Core Values"
                 name: "values"
                 widget: "object"
@@ -131,12 +158,30 @@ collections:
                     fields:
                       - {label: "Value Title", name: "title", widget: "string"}
                       - {label: "Description", name: "body", widget: "string"}
+
+      - name: "aboutPrinciples"
+        label: "Core Principles"
+        file: "client/src/content/about/about-principles.json"
+        fields:
+          - label: "Core Principles"
+            name: "about"
+            widget: "object"
+            fields:
               - label: "Core Principles"
                 name: "principles"
                 widget: "object"
                 fields:
                   - {label: "Title", name: "title", widget: "string"}
                   - {label: "Items", name: "items", widget: "list"}
+
+      - name: "aboutParentPartnership"
+        label: "Parent Partnership"
+        file: "client/src/content/about/about-parentPartnership.json"
+        fields:
+          - label: "Parent Partnership"
+            name: "about"
+            widget: "object"
+            fields:
               - label: "Parent Partnership"
                 name: "parentPartnership"
                 widget: "object"
@@ -148,6 +193,15 @@ collections:
                     fields:
                       - {label: "Title", name: "title", widget: "string"}
                       - {label: "Body", name: "body", widget: "text"}
+
+      - name: "aboutPolicies"
+        label: "School Policies"
+        file: "client/src/content/about/about-policies.json"
+        fields:
+          - label: "School Policies"
+            name: "about"
+            widget: "object"
+            fields:
               - label: "School Policies"
                 name: "policies"
                 widget: "list"

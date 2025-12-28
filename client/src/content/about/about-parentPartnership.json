@@ -1,0 +1,21 @@
+{
+  "about": {
+    "parentPartnership": {
+      "title": "Parent Partnership",
+      "items": [
+        {
+          "title": "Teacher Observation",
+          "body": "Teachers observe children to understand progress, interests, and needs. Observations guide lesson planning and are shared with parents during scheduled meetings."
+        },
+        {
+          "title": "Monthly Communication Book",
+          "body": "A digital communication book shares monthly reports of activities, lessons, and developmental milestones. Admin shares the link in the Parent WhatsApp group each month."
+        },
+        {
+          "title": "Classroom Parent Meetings",
+          "body": "Held in **December** and **June**. The schedule is shared one week prior. Teachers share observations, address concerns, and discuss learning goals."
+        }
+      ]
+    }
+  }
+}
