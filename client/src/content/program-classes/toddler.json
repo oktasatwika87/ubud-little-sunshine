@@ -1,42 +1,4 @@
 {
-  "id": "toddler",
-  "order": 2,
-  "name": "Toddler",
-  "age": "2.5–3.5 years",
-  "schedule": "Mon-Fri, 09:00–15:00",
-  "fees": {
-    "monthly": "7.000.000",
-    "termly": "19.950.000",
-    "semester": "37.800.000",
-    "annually": "71.400.000",
-    "enrollment": "3.000.000",
-    "capitalLevy": "10.000.000"
-  },
-  "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
-  "routine": [
-    "Welcoming & arrival routine",
-    "Montessori work cycle with child-led choices",
-    "Language (stories, songs, naming and classification)",
-    "Practical life (preparing food, cleaning, setting up)",
-    "Outdoor play & movement",
-    "Snack and social interaction",
-    "Toileting & care routines",
-    "Group activities (grace & courtesy, creative arts, music)"
-  ],
-  "environment": [
-    "Low shelves and accessible materials",
-    "Clear work areas for self-chosen activities",
-    "Opportunities to care for self and environment",
-    "Peaceful atmosphere supporting emotional stability"
-  ],
-  "development": [
-    "Practical Life (dressing frames, cleaning, watering, snack prep)",
-    "Sensorial (sorting by size/color/texture)",
-    "Language & Early Literacy (classification, matching, sound games)",
-    "Mathematical Concepts (counting, quantity comparison)",
-    "Movement (fine motor and gross motor)",
-    "Social–Emotional (cooperation, turn-taking, respectful communication)"
-  ],
   "outcomes": [
     {
       "title": "Growing Independence",
@@ -71,13 +33,51 @@
       "Comfortable shoes for movement"
     ]
   },
+  "routine": [
+    "Welcoming & arrival routine",
+    "Montessori work cycle with child-led choices",
+    "Language (stories, songs, naming and classification)",
+    "Practical life (preparing food, cleaning, setting up)",
+    "Outdoor play & movement",
+    "Snack and social interaction",
+    "Toileting & care routines",
+    "Group activities (grace & courtesy, creative arts, music)"
+  ],
+  "name": "Toddler",
+  "fees": {
+    "monthly": "9.000.000",
+    "termly": "25.650.000",
+    "semester": "48.600.000",
+    "annually": "91.800.000",
+    "enrollment": "3.000.000",
+    "capitalLevy": "6.500.000"
+  },
+  "order": 2,
+  "teachers": [
+    "miss-irma",
+    "miss-ayu"
+  ],
   "gallery": [
     "/images/toddler_daily_activity_1.png",
     "/images/toddler_daily_activity_2.png",
     "/images/toddler_daily_activity_3.png"
   ],
-  "teachers": [
-    "miss-irma",
-    "miss-ayu"
-  ]
+  "environment": [
+    "Low shelves and accessible materials",
+    "Clear work areas for self-chosen activities",
+    "Opportunities to care for self and environment",
+    "Peaceful atmosphere supporting emotional stability"
+  ],
+  "schedule": "Mon-Fri, 09:00–15:00",
+  "id": "toddler",
+  "development": [
+    "Practical Life (dressing frames, cleaning, watering, snack prep)",
+    "Sensorial (sorting by size/color/texture)",
+    "Language & Early Literacy (classification, matching, sound games)",
+    "Mathematical Concepts (counting, quantity comparison)",
+    "Movement (fine motor and gross motor)",
+    "Social–Emotional (cooperation, turn-taking, respectful communication)"
+  ],
+  "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
+  "age": "2.5–3.5 years"
 }
