@@ -1,27 +1,4 @@
 {
-  "id": "casa",
-  "order": 3,
-  "name": "Casa dei Bambini",
-  "age": "3–6 years",
-  "schedule": "Mon-Fri, 09:00–15:00",
-  "fees": {
-    "monthly": "7.000.000",
-    "termly": "19.950.000",
-    "semester": "37.800.000",
-    "annually": "71.400.000",
-    "enrollment": "3.000.000",
-    "capitalLevy": "10.000.000"
-  },
-  "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
-  "curriculum": [
-    "Practical Life (food prep, polishing, sweeping, care of environment)",
-    "Sensorial (refining senses; foundations for math/language)",
-    "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
-    "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
-    "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
-    "Creative Arts & Music",
-    "Social & Emotional (leadership, conflict resolution, empathy)"
-  ],
   "outcomes": [
     {
       "title": "Advanced Independence & Responsibility",
@@ -56,14 +33,37 @@
       "Comfortable shoes for movement"
     ]
   },
+  "name": "Casa dei Bambini",
+  "fees": {
+    "monthly": "9.000.000",
+    "termly": "25.650.000",
+    "semester": "48.600.000",
+    "annually": "91.800.000",
+    "enrollment": "3.000.000",
+    "capitalLevy": "6.500.000"
+  },
+  "order": 3,
+  "teachers": [
+    "miss-agung",
+    "miss-dewi",
+    "miss-yuni"
+  ],
   "gallery": [
     "/images/casa_daily_activity_1.png",
     "/images/casa_daily_activity_2.png",
     "/images/casa_daily_activity_3.png"
   ],
-  "teachers": [
-    "miss-agung",
-    "miss-dewi",
-    "miss-yuni"
-  ]
+  "schedule": "Mon-Fri, 09:00–15:00",
+  "curriculum": [
+    "Practical Life (food prep, polishing, sweeping, care of environment)",
+    "Sensorial (refining senses; foundations for math/language)",
+    "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
+    "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
+    "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
+    "Creative Arts & Music",
+    "Social & Emotional (leadership, conflict resolution, empathy)"
+  ],
+  "id": "casa",
+  "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
+  "age": "3–6 years"
 }
