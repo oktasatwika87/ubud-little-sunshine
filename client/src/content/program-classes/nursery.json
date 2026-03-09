@@ -1,42 +1,4 @@
 {
-  "id": "nursery",
-  "order": 1,
-  "name": "Nursery",
-  "age": "1.5–2.5 years",
-  "schedule": "Mon-Fri, 09:00–12:00",
-  "fees": {
-    "monthly": "5.000.000",
-    "termly": "14.250.000",
-    "semester": "27.000.000",
-    "annually": "51.000.000",
-    "enrollment": "3.000.000",
-    "capitalLevy": "10.000.000"
-  },
-  "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
-  "routine": [
-    "Warm welcome and arrival routine",
-    "Individual Montessori work time",
-    "Language (songs, storytelling, object naming)",
-    "Practical Life (pouring, transferring, self-feeding)",
-    "Outdoor play and gross motor",
-    "Snack time",
-    "Music and movement",
-    "Diapering/toileting based on readiness",
-    "Calm dismissal routine"
-  ],
-  "environment": [
-    "Low shelves, accessible materials",
-    "Soft, safe, child-sized furnishings",
-    "Natural, beautiful elements",
-    "Calm atmosphere supporting focus and emotional security"
-  ],
-  "development": [
-    "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
-    "Language (real objects, songs, conversations)",
-    "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
-    "Gross Motor (climbing, balancing, running outdoors)",
-    "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
-  ],
   "outcomes": [
     {
       "title": "Practical Life & Independence",
@@ -69,13 +31,51 @@
       "Comfort item if needed during adaptation"
     ]
   },
+  "routine": [
+    "Warm welcome and arrival routine",
+    "Individual Montessori work time",
+    "Language (songs, storytelling, object naming)",
+    "Practical Life (pouring, transferring, self-feeding)",
+    "Outdoor play and gross motor",
+    "Snack time",
+    "Music and movement",
+    "Diapering/toileting based on readiness",
+    "Calm dismissal routine"
+  ],
+  "name": "Nursery",
+  "fees": {
+    "monthly": "7.000.000",
+    "termly": "19.950.000",
+    "semester": "37.800.000",
+    "annually": "71.400.000",
+    "enrollment": "3.000.000",
+    "capitalLevy": "6.500.000"
+  },
+  "order": 1,
+  "teachers": [
+    "miss-komang",
+    "miss-nita"
+  ],
   "gallery": [
     "/images/nursery_daily_activity_1.png",
     "/images/nursery_daily_activity_2.png",
     "/images/nursery_daily_activity_3.png"
   ],
-  "teachers": [
-    "miss-komang",
-    "miss-nita"
-  ]
+  "environment": [
+    "Low shelves, accessible materials",
+    "Soft, safe, child-sized furnishings",
+    "Natural, beautiful elements",
+    "Calm atmosphere supporting focus and emotional security"
+  ],
+  "schedule": "Mon-Fri, 09:00–12:00",
+  "id": "nursery",
+  "development": [
+    "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
+    "Language (real objects, songs, conversations)",
+    "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
+    "Gross Motor (climbing, balancing, running outdoors)",
+    "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
+  ],
+  "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
+  "age": "1.5–2.5 years"
 }
