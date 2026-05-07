@@ -68,11 +68,7 @@ export default function Home() {
                   Explore Programs
                 </Button>
               </Link>
-              <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer">
-                <Button size="lg" variant="outline" className="bg-white text-secondary border-white hover:bg-white/90 text-lg px-8 rounded-full h-14 font-bold">
-                  Book a Tour
-                </Button>
-              </a>
+              
             </div>
           </motion.div>
         </div>

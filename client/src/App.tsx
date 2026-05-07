@@ -22,7 +22,10 @@ function Router() {
       <Route path="/programs" component={Programs} />
       <Route path="/programs/:id" component={ProgramDetail} />
       <Route path="/team" component={Team} />
+
+      <Route path="/announcement/:id" component={AnnouncementPage} />
       <Route path="/announcement" component={AnnouncementPage} />
+
       <Route component={NotFound} />
     </Switch>
   );

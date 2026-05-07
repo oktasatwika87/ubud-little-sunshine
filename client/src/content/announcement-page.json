@@ -1,16 +1,53 @@
 {
-  "announcementPage": {
-    "body": "We are delighted to invite all our families to the Ubud Little Sunshine Annual Christmas Party! This year, we are celebrating with a special theme: 'Peace on Earth'.\n\nThe evening will be filled with joy, music, and community spirit. Our children have been practicing special songs to share with you, and we will have a collaborative art project for families to create together.\n\nSchedule of Events:\n- 4:00 PM: Arrival and Welcome Drinks\n- 4:30 PM: Children's Performance\n- 5:00 PM: Family Art Activity\n- 5:45 PM: Potluck Dinner (please bring a dish to share!)\n- 6:30 PM: Gift Exchange and Closing Circle\n\nWe look forward to celebrating this magical season with our wonderful community.",
-    "time": "4:00 PM - 7:00 PM",
-    "date": "December 15, 2025",
-    "gallery": [
-      "/images/toddler_daily_activity_1.png",
-      "/images/nursery_daily_activity_3.png"
-    ],
-    "rsvpLink": "#",
-    "location": "Ubud Little Sunshine Main Hall",
-    "subtitle": "Celebrating Joy, Community, and Peace on Earth",
-    "title": "Annual Christmas Party 2025",
-    "image": "/images/nursery_daily_activity_2.png"
-  }
+  "announcementPage": [
+    {
+      "id": "christmas-party",
+      "body": "We are delighted to invite all our families to the Ubud Little Sunshine Annual Christmas Party! This year, we are celebrating with a special theme: 'Peace on Earth'.\n\nThe evening will be filled with joy, music, and community spirit. Our children have been practicing special songs to share with you, and we will have a collaborative art project for families to create together.\n\nSchedule of Events:\n- 4:00 PM: Arrival and Welcome Drinks\n- 4:30 PM: Children's Performance\n- 5:00 PM: Family Art Activity\n- 5:45 PM: Potluck Dinner (please bring a dish to share!)\n- 6:30 PM: Gift Exchange and Closing Circle\n\nWe look forward to celebrating this magical season with our wonderful community.",
+      "time": "4:00 PM - 7:00 PM",
+      "date": "December 15, 2025",
+      "gallery": [
+        "/images/toddler_daily_activity_1.png",
+        "/images/nursery_daily_activity_3.png"
+      ],
+      "rsvpLink": "#",
+      "ctaText": "RSVP Now",
+      "location": "Ubud Little Sunshine Main Hall",
+      "subtitle": "Celebrating Joy, Community, and Peace on Earth",
+      "title": "Annual Christmas Party 2025",
+      "image": "/images/nursery_daily_activity_2.png"
+    },
+    {
+      "id": "open-house-2026",
+      "body": "You're invited to Ubud Little Sunshine Open House 2026!\n\nA special invitation for new parents to explore our Montessori environment and learn more about our school community.\n\nWhat you will experience:\n- Join a school tour\n- Learn about our philosophy and program\n- Meet our teachers\n- Children enjoy fun activities\n\nThis is a wonderful opportunity for families to see our learning environment, ask questions, and discover how Ubud Little Sunshine supports children through a warm and child-centered Montessori approach.\n\nBook your slot now and join us for this special open house event.",
+      "time": "10:00 AM - 12:00 PM",
+      "date": "9 May 2026",
+      "gallery": [
+        "/images/open-house-2026.png",
+        "/images/toddler_daily_activity_1.png",
+        "/images/nursery_daily_activity_3.png"
+      ],
+      "rsvpLink": "https://form.jotform.com/info203_info_Info/schooltourappointment",
+      "ctaText": "Book Your Slot Now",
+      "location": "Jl Raya Banjar Taman 100x Bedulu",
+      "subtitle": "A special invitation for new parents to explore our Montessori environment",
+      "title": "Open House 2026",
+      "image": "/images/open-house-2026.png"
+    },
+    {
+      "id": "example-announcement-3",
+      "body": "Example content for announcement 3. Replace this body text with your real announcement content later.\n\nYou can use this section for another event, registration information, school update, or activity announcement.",
+      "time": "Example time",
+      "date": "Example date",
+      "gallery": [
+        "/images/toddler_daily_activity_1.png",
+        "/images/nursery_daily_activity_3.png"
+      ],
+      "rsvpLink": "#",
+      "ctaText": "Read More",
+      "location": "Example location",
+      "subtitle": "Example subtitle for announcement 3",
+      "title": "Example Announcement 3",
+      "image": "/images/nursery_daily_activity_2.png"
+    }
+  ]
 }

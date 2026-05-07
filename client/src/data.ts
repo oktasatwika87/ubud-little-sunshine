@@ -108,7 +108,6 @@ export interface ProgramFeesBreakdown {
   annually: string;
 }
 
-
 export interface ProgramSectionItem {
   title: string;
   body: string[] | string;
@@ -180,6 +179,7 @@ export interface TeamPageData {
 }
 
 export interface AnnouncementPage {
+  id?: string;
   body: string;
   time: string;
   date: string;
@@ -192,6 +192,7 @@ export interface AnnouncementPage {
 }
 
 export interface AnnouncementBar {
+  id?: string;
   visible: boolean;
   text: string;
   link?: string;
@@ -199,8 +200,8 @@ export interface AnnouncementBar {
 }
 
 export interface AnnouncementData {
-  announcementPage: AnnouncementPage;
-  announcement: AnnouncementBar;
+  announcementPage: AnnouncementPage | AnnouncementPage[];
+  announcement: AnnouncementBar | AnnouncementBar[];
 }
 
 export type SiteData = GeneralData &
@@ -213,18 +214,24 @@ export type SiteData = GeneralData &
     programs: ProgramsContent;
   };
 
-const programClassModules = import.meta.glob('./content/program-classes/*.json', { eager: true }) as Record<
-  string,
-  { default: ProgramClass } | ProgramClass
->;
+const programClassModules = import.meta.glob('./content/program-classes/*.json', {
+  eager: true,
+}) as Record<string, { default: ProgramClass } | ProgramClass>;
+
 const programClasses = Object.values(programClassModules).map((module) =>
   'default' in module ? module.default : module
 );
+
 const programClassesSorted = programClasses
   .slice()
-  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || String(a.id).localeCompare(String(b.id)));
+  .sort(
+    (a, b) =>
+      (a.order ?? 0) - (b.order ?? 0) ||
+      String(a.id).localeCompare(String(b.id))
+  );
 
 const programsDataTyped = programsData as ProgramsData;
+
 const programs: ProgramsContent = {
   ...programsDataTyped.programs,
   list: programClassesSorted,

@@ -1,8 +1,25 @@
 {
-  "announcement": {
-    "visible": true,
-    "text": "Join us for our Annual Christmas Party on December 15th! Parents and children welcome.",
-    "link": "/announcement",
-    "linkText": "Read More"
-  }
+  "announcement": [
+    {
+      "id": "christmas-party",
+      "visible": true,
+      "text": "Join us for our Annual Christmas Party on December 15th! Parents and children welcome.",
+      "link": "/announcement/christmas-party",
+      "linkText": "Read More"
+    },
+    {
+      "id": "open-house-2026",
+      "visible": true,
+      "text": "Open House 2026: New parents are invited to explore our Montessori environment on 9 May 2026.",
+      "link": "/announcement/open-house-2026",
+      "linkText": "Book Your Slot"
+    },
+    {
+      "id": "example-announcement-3",
+      "visible": true,
+      "text": "Example announcement 3 - replace this with your new announcement text.",
+      "link": "/announcement/example-announcement-3",
+      "linkText": "Read More"
+    }
+  ]
 }
