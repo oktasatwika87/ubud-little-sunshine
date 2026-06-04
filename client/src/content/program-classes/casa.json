@@ -33,7 +33,7 @@
       "Comfortable shoes for movement"
     ]
   },
-  "name": "Casa dei Bambini",
+  "name": "Casa de Bambini",
   "fees": {
     "monthly": "9.000.000",
     "termly": "25.650.000",
@@ -53,17 +53,51 @@
     "/images/casa_daily_activity_2.png",
     "/images/casa_daily_activity_3.png"
   ],
+  "routine": [
+    { "time": "08:30", "title": "Welcoming & Morning Circle", "description": "Community greeting, calendar, songs, and daily overview" },
+    { "time": "09:00", "title": "First Work Cycle", "description": "Independent Montessori work choices from all curriculum areas" },
+    { "time": "10:00", "title": "Group Lessons", "description": "Teacher-led demonstrations on language, math, or cultural topics" },
+    { "time": "10:30", "title": "Outdoor Exploration", "description": "Garden play, nature walks, and gross motor activities" },
+    { "time": "11:00", "title": "Second Work Cycle", "description": "Continued child-led exploration and deepening of chosen work" },
+    { "time": "11:30", "title": "Snack & Social Time", "description": "Prepared snacks, family-style dining, and conversations" },
+    { "time": "12:30", "title": "Creative Arts", "description": "Art, music, movement, and cultural activities" },
+    { "time": "13:00", "title": "Story & Language Time", "description": "Reading, storytelling, and vocabulary building" },
+    { "time": "13:30", "title": "Grace & Courtesy", "description": "Social skills, community reflection, and closing circle" },
+    { "time": "14:00", "title": "Home Time", "description": "Gathering materials and graceful dismissal" }
+  ],
   "schedule": "Mon-Fri, 09:00–15:00",
   "curriculum": [
-    "Practical Life (food prep, polishing, sweeping, care of environment)",
-    "Sensorial (refining senses; foundations for math/language)",
-    "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
-    "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
-    "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
-    "Creative Arts & Music",
-    "Social & Emotional (leadership, conflict resolution, empathy)"
+    "Complex activities such as food preparation, polishing, sweeping",
+    "Care for the environment and classroom responsibilities",
+    "Refining order, sequencing, and coordination",
+    "Development of concentration and independence",
+    "Materials that refine all five senses",
+    "Foundations for mathematical and language concepts",
+    "Exploration of patterns, dimensions, shapes, textures",
+    "Building logical thinking and problem-solving",
+    "Phonetic awareness (pink–blue–green series)",
+    "Vocabulary expansion through real experiences",
+    "Writing before reading (Montessori approach)",
+    "Grammar and simple sentence formation",
+    "Reading comprehension and expression",
+    "Number recognition and quantity association",
+    "Golden Beads: units, tens, hundreds, thousands",
+    "Addition, subtraction, multiplication, division with concrete materials",
+    "Transition to abstract pencil-and-paper work through readiness",
+    "Land, air, water concepts",
+    "Continents, maps, cultures of the world",
+    "Botany and zoology materials",
+    "Simple experiments and nature exploration",
+    "Integration of Indonesian and Balinese culture",
+    "Drawing, painting, craft work",
+    "Rhythm, singing, basic music exploration",
+    "Encouraging imagination and confidence",
+    "Leadership roles: older children help younger peers",
+    "Grace & Courtesy: respect, empathy, communication",
+    "Problem-solving and peaceful conflict resolution",
+    "Building confidence, resilience, and responsibility"
   ],
   "id": "casa",
-  "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
+  "purpose": "The Casa dei Bambini, or 'Children's House,' is the heart of the Montessori early childhood environment. At this stage, children become increasingly independent, curious, responsible, and capable of more complex intellectual work. Our Casa program provides a rich and orderly learning environment where children develop foundational academic skills through hands-on exploration, purposeful activity, and joyful concentration.",
   "age": "3–6 years"
 }

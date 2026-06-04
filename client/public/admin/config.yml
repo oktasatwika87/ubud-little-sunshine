@@ -91,6 +91,19 @@ collections:
               - {label: "Description", name: "body", widget: "text"}
               - {label: "Gallery Images", name: "gallery", widget: "list", field: {label: "Image", name: "image", widget: "image"}}
 
+      - name: "announcementModal"
+        label: "Announcement Modal"
+        file: "client/src/content/announcement-modal.json"
+        fields:
+          - label: "Announcement Modal"
+            name: "announcementModal"
+            widget: "object"
+            fields:
+              - {label: "Visible", name: "visible", widget: "boolean", default: false}
+              - {label: "Image", name: "image", widget: "image"}
+              - {label: "Link URL", name: "link", widget: "string", default: "/announcement"}
+              - {label: "Alt Text", name: "alt", widget: "string", required: false}
+
   - name: "about"
     label: "About Page"
     files:

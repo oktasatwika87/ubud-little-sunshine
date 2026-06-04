@@ -32,15 +32,14 @@
     ]
   },
   "routine": [
-    "Warm welcome and arrival routine",
-    "Individual Montessori work time",
-    "Language (songs, storytelling, object naming)",
-    "Practical Life (pouring, transferring, self-feeding)",
-    "Outdoor play and gross motor",
-    "Snack time",
-    "Music and movement",
-    "Diapering/toileting based on readiness",
-    "Calm dismissal routine"
+    { "time": "08:30", "title": "Warm Welcome & Arrival", "description": "Gentle settling-in with families, greeting teachers and friends" },
+    { "time": "09:00", "title": "Individual Work Time", "description": "Child-chosen activities with Montessori materials" },
+    { "time": "10:00", "title": "Language Activities", "description": "Songs, storytelling, and object naming" },
+    { "time": "10:30", "title": "Practical Life", "description": "Pouring, posting, transferring, self-feeding activities" },
+    { "time": "11:00", "title": "Outdoor Play", "description": "Gross motor development in the garden" },
+    { "time": "11:30", "title": "Snack Time", "description": "Social moment with healthy snacks" },
+    { "time": "12:00", "title": "Music & Movement", "description": "Singing, dancing, and creative expression" },
+    { "time": "12:30", "title": "Calm Dismissal", "description": "Stories, goodbyes, and transition home" }
   ],
   "name": "Nursery",
   "fees": {
@@ -62,20 +61,30 @@
     "/images/nursery_daily_activity_3.png"
   ],
   "environment": [
-    "Low shelves, accessible materials",
+    "Low shelves and accessible materials",
     "Soft, safe, child-sized furnishings",
-    "Natural, beautiful elements",
-    "Calm atmosphere supporting focus and emotional security"
+    "Natural, beautiful elements that invite exploration",
+    "A calm atmosphere that supports focus and emotional security"
   ],
   "schedule": "Mon-Fri, 09:00–12:00",
   "id": "nursery",
   "development": [
-    "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
-    "Language (real objects, songs, conversations)",
-    "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
-    "Gross Motor (climbing, balancing, running outdoors)",
-    "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
+    "Carrying, pouring, scooping",
+    "Learning to tidy up",
+    "Self-feeding and drinking",
+    "Beginning care-of-self skills (handwashing, dressing steps)",
+    "Rich vocabulary through real objects",
+    "Songs, finger play, and simple conversations",
+    "Naming, matching, and identifying items in their environment",
+    "Posting, stacking, threading, sorting",
+    "Materials that support hand–eye coordination and concentration",
+    "Climbing, balancing, running, and natural movement outdoors",
+    "Activities that develop body awareness and confidence",
+    "Learning to separate gently from parents",
+    "Developing trust with teachers",
+    "Beginning to interact with peers, share space, and express needs",
+    "Guidance in grace and courtesy through modeling and gentle redirection"
   ],
-  "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
+  "purpose": "The Nursery Class at Ubud Little Sunshine offers a gentle and supportive introduction to school life for our youngest children. At this age, children are developing trust, independence, movement, language, and social–emotional awareness. Our Montessori environment is carefully prepared to meet their developmental needs, allowing them to explore safely and confidently at their own pace.",
   "age": "1.5–2.5 years"
 }

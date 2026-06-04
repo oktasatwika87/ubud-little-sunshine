@@ -32,10 +32,10 @@
   "home": {
     "welcome": {
       "title": "Welcome",
-      "body": "Welcome to Ubud Little Sunshine Montessori Learning Center.\n\nOur mission is to provide a thoughtfully prepared Montessori environment where children can explore, grow, and develop into confident, independent individuals who love learning. We value open communication and collaboration with families to support each child’s journey."
+      "body": "Welcome to Ubud Little Sunshine Montessori Learning Center.\n\nOur mission is to provide a thoughtfully prepared Montessori environment where children can explore, grow, and develop into confident, independent individuals who love learning. We value open communication and collaboration with families to support each child's journey."
     },
     "whatYouFind": {
-      "title": "What You’ll Find on This Website",
+      "title": "What You'll Find on This Website",
       "items": [
         {
           "label": "Who we are: philosophy, mission, vision, and values",
@@ -97,7 +97,7 @@
     },
     "mission": {
       "title": "Mission",
-      "body": "We provide a nurturing, safe, and purposeful Montessori environment where children are guided by their natural curiosity. We respect each child’s pace and support holistic development—intellectual, physical, social, emotional, and spiritual—rooted in nature and local culture."
+      "body": "We provide a nurturing, safe, and purposeful Montessori environment where children are guided by their natural curiosity. We respect each child's pace and support holistic development—intellectual, physical, social, emotional, and spiritual—rooted in nature and local culture."
     },
     "vision": {
       "title": "Vision",
@@ -176,8 +176,8 @@
     "why": {
       "title": "Why We Use Montessori at ULS",
       "items": [
-        "Builds independence (“help me do it myself”)",
-        "Follows each child’s pace",
+        "Builds independence ("help me do it myself")",
+        "Follows each child's pace",
         "Uses real, hands-on learning",
         "Nurtures emotional & social skills (Grace & Courtesy)",
         "Aligns with nature & local culture",
@@ -310,18 +310,18 @@
     "overview": "We offer three early-years Montessori programs:\n\n- Nursery (1.5–2.5 years)\n- Toddler (2.5–3.5 years)\n- Casa dei Bambini (3–6 years)",
     "fees": {
       "enrollment": "3.000.000",
-      "capitalLevy": "10.000.000",
+      "capitalLevy": "6.500.000",
       "toddlerCasa": {
+        "monthly": "9.000.000",
+        "termly": "25.650.000",
+        "semester": "48.600.000",
+        "annually": "91.800.000"
+      },
+      "nursery": {
         "monthly": "7.000.000",
         "termly": "19.950.000",
         "semester": "37.800.000",
         "annually": "71.400.000"
-      },
-      "nursery": {
-        "monthly": "5.000.000",
-        "termly": "14.250.000",
-        "semester": "27.000.000",
-        "annually": "51.000.000"
       }
     },
     "adaptation": {
@@ -389,30 +389,40 @@
         "name": "Nursery",
         "age": "1.5–2.5 years",
         "schedule": "Mon-Fri, 09:00–12:00",
-        "purpose": "A gentle introduction to school life, supporting early development (trust, independence, movement, language, social-emotional awareness) in a carefully prepared Montessori environment.",
+        "purpose": "The Nursery Class at Ubud Little Sunshine offers a gentle and supportive introduction to school life for our youngest children. At this age, children are developing trust, independence, movement, language, and social–emotional awareness. Our Montessori environment is carefully prepared to meet their developmental needs, allowing them to explore safely and confidently at their own pace.",
         "routine": [
           "Warm welcome and arrival routine",
-          "Individual Montessori work time",
-          "Language (songs, storytelling, object naming)",
-          "Practical Life (pouring, transferring, self-feeding)",
-          "Outdoor play and gross motor",
+          "Individual work time with Montessori materials",
+          "Language activities such as songs, storytelling, and object naming",
+          "Practical Life tasks (pouring, posting, transferring, self-feeding)",
+          "Outdoor play and gross motor development",
           "Snack time",
           "Music and movement",
-          "Diapering/toileting based on readiness",
+          "Diapering or toileting based on readiness",
           "Calm dismissal routine"
         ],
         "environment": [
-          "Low shelves, accessible materials",
+          "Low shelves and accessible materials",
           "Soft, safe, child-sized furnishings",
-          "Natural, beautiful elements",
-          "Calm atmosphere supporting focus and emotional security"
+          "Natural, beautiful elements that invite exploration",
+          "A calm atmosphere that supports focus and emotional security"
         ],
         "development": [
-          "Practical Life (carrying, pouring, tidy up, self-feeding, care-of-self)",
-          "Language (real objects, songs, conversations)",
-          "Sensorial & Fine Motor (posting, stacking, threading, sorting)",
-          "Gross Motor (climbing, balancing, running outdoors)",
-          "Social–Emotional (gentle separation, trust, early peer interaction, grace & courtesy)"
+          "Carrying, pouring, scooping",
+          "Learning to tidy up",
+          "Self-feeding and drinking",
+          "Beginning care-of-self skills (handwashing, dressing steps)",
+          "Rich vocabulary through real objects",
+          "Songs, finger play, and simple conversations",
+          "Naming, matching, and identifying items in their environment",
+          "Posting, stacking, threading, sorting",
+          "Materials that support hand–eye coordination and concentration",
+          "Climbing, balancing, running, and natural movement outdoors",
+          "Activities that develop body awareness and confidence",
+          "Learning to separate gently from parents",
+          "Developing trust with teachers",
+          "Beginning to interact with peers, share space, and express needs",
+          "Guidance in grace and courtesy through modeling and gentle redirection"
         ],
         "outcomes": [
           {
@@ -455,33 +465,44 @@
       },
       {
         "id": "toddler",
-        "name": "Toddler",
+        "name": "Toddler Class",
         "age": "2.5–3.5 years",
         "schedule": "Mon-Fri, 09:00–15:00",
-        "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
+        "purpose": "The Toddler Class at Ubud Little Sunshine supports children in a key stage of development often described as 'I can do it myself.' At this age, children are building independence, gaining confidence, strengthening language skills, and beginning to understand how to be part of a community. Our Montessori environment provides calm guidance, gentle structure, and joyful opportunities for purposeful learning.",
         "routine": [
           "Welcoming & arrival routine",
-          "Montessori work cycle with child-led choices",
-          "Language (stories, songs, naming and classification)",
-          "Practical life (preparing food, cleaning, setting up)",
+          "Montessori work cycle with child-led activity choices",
+          "Language activities: stories, songs, naming and classification",
+          "Practical life tasks: preparing food, cleaning, setting up materials",
           "Outdoor play & movement",
-          "Snack and social interaction",
+          "Snack and social interaction time",
           "Toileting & care routines",
-          "Group activities (grace & courtesy, creative arts, music)"
+          "Group activities: grace & courtesy, creative arts, music"
         ],
         "environment": [
           "Low shelves and accessible materials",
           "Clear work areas for self-chosen activities",
-          "Opportunities to care for self and environment",
-          "Peaceful atmosphere supporting emotional stability"
+          "Opportunities to care for themselves and the environment",
+          "A peaceful atmosphere that supports emotional stability"
         ],
         "development": [
-          "Practical Life (dressing frames, cleaning, watering, snack prep)",
-          "Sensorial (sorting by size/color/texture)",
-          "Language & Early Literacy (classification, matching, sound games)",
-          "Mathematical Concepts (counting, quantity comparison)",
-          "Movement (fine motor and gross motor)",
-          "Social–Emotional (cooperation, turn-taking, respectful communication)"
+          "Dressing frames (zippers, buttons, velcro)",
+          "Cleaning, watering plants, and organizing",
+          "Snack preparation and healthy independence",
+          "Sorting by size, color, texture",
+          "Materials that refine visual and tactile discrimination",
+          "Building focus and problem-solving",
+          "Vocabulary extension from real objects and real experiences",
+          "Classification and matching work",
+          "Early phonemic awareness through sound games and stories",
+          "One-to-one correspondence",
+          "Object counting and quantity comparison",
+          "Foundations of order and logic",
+          "Fine motor: threading, tongs, puzzles, transferring",
+          "Gross motor: balancing, climbing, coordinated movement",
+          "Grace & courtesy in daily activities",
+          "Learning cooperation, turn-taking, waiting patiently",
+          "Expressing needs with respectful communication"
         ],
         "outcomes": [
           {
@@ -526,18 +547,40 @@
       },
       {
         "id": "casa",
-        "name": "Casa dei Bambini",
+        "name": "Casa de Bambini",
         "age": "3–6 years",
         "schedule": "Mon-Fri, 09:00–15:00",
-        "purpose": "The heart of Montessori early childhood. Children deepen independence, responsibility, concentration, and build academic readiness through hands-on materials moving from concrete to abstract understanding.",
+        "purpose": "The Casa dei Bambini, or 'Children's House,' is the heart of the Montessori early childhood environment. At this stage, children become increasingly independent, curious, responsible, and capable of more complex intellectual work. Our Casa program provides a rich and orderly learning environment where children develop foundational academic skills through hands-on exploration, purposeful activity, and joyful concentration.",
         "curriculum": [
-          "Practical Life (food prep, polishing, sweeping, care of environment)",
-          "Sensorial (refining senses; foundations for math/language)",
-          "Language & Literacy (phonetic awareness, writing before reading, grammar basics)",
-          "Mathematics (Golden Beads, operations with concrete materials, transition to abstract)",
-          "Cultural Studies (geography, science, biology, nature exploration, Indonesian/Balinese culture)",
-          "Creative Arts & Music",
-          "Social & Emotional (leadership, conflict resolution, empathy)"
+          "Complex activities such as food preparation, polishing, sweeping",
+          "Care for the environment and classroom responsibilities",
+          "Refining order, sequencing, and coordination",
+          "Development of concentration and independence",
+          "Materials that refine all five senses",
+          "Foundations for mathematical and language concepts",
+          "Exploration of patterns, dimensions, shapes, textures",
+          "Building logical thinking and problem-solving",
+          "Phonetic awareness (pink–blue–green series)",
+          "Vocabulary expansion through real experiences",
+          "Writing before reading (Montessori approach)",
+          "Grammar and simple sentence formation",
+          "Reading comprehension and expression",
+          "Number recognition and quantity association",
+          "Golden Beads: units, tens, hundreds, thousands",
+          "Addition, subtraction, multiplication, division with concrete materials",
+          "Transition to abstract pencil-and-paper work through readiness",
+          "Land, air, water concepts",
+          "Continents, maps, cultures of the world",
+          "Botany and zoology materials",
+          "Simple experiments and nature exploration",
+          "Integration of Indonesian and Balinese culture",
+          "Drawing, painting, craft work",
+          "Rhythm, singing, basic music exploration",
+          "Encouraging imagination and confidence",
+          "Leadership roles: older children help younger peers",
+          "Grace & Courtesy: respect, empathy, communication",
+          "Problem-solving and peaceful conflict resolution",
+          "Building confidence, resilience, and responsibility"
         ],
         "outcomes": [
           {
@@ -562,7 +605,7 @@
           },
           {
             "title": "Social & Emotional Maturity",
-            "content": "Strengthens empathy, cooperation, peaceful conflict resolution, confidence, and readiness for primary education."
+            "content": "Practices grace and courtesy, conflict resolution, empathy, and collaborative learning within a supportive community."
           }
         ],
         "routine": [
@@ -576,7 +619,8 @@
         "details": {
           "bring": [
             "Water bottle",
-            "Extra clothing (as needed)",
+            "Extra clothes (labeled)",
+            "Hat for outdoor play",
             "Comfortable shoes for movement"
           ]
         },

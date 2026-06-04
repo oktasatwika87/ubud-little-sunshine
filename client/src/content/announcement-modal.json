@@ -1,0 +1,8 @@
+{
+  "announcementModal": {
+    "visible": true,
+    "image": "/images/nursery_daily_activity_2.png",
+    "link": "/announcement",
+    "alt": "Announcement"
+  }
+}

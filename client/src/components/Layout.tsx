@@ -1,11 +1,18 @@
 import { Link, useLocation } from "wouter";
 import { cn } from "@/lib/utils";
-import { Menu, X, Sun, Facebook, Instagram, Mail, Phone, MapPin } from "lucide-react";
+import { Menu, X, Sun, Facebook, Instagram, Mail, Phone, MapPin, ChevronDown } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { siteData } from "@/data";
 import { AnnouncementBar } from "./AnnouncementBar";
+import { AnnouncementModal } from "./AnnouncementModal";
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -36,6 +43,7 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
     { href: "/montessori", label: "Montessori" },
     { href: "/programs", label: "Programs" },
     { href: "/team", label: "Team" },
+    { href: "/partnership", label: "Partnership" },
   ];
 
   // Helper to get text colors based on variant and scroll state
@@ -114,19 +122,39 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
                 <NavLink key={link.href} {...link} />
               ))}
               <div className="flex gap-3">
-                <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer">
-                  <Button variant="outline" className={cn(
-                    "rounded-full px-6 font-bold shadow-sm transition-all hover:scale-105 border-2",
-                    scrolled ? "border-primary text-secondary hover:bg-primary/10" : 
-                    headerVariant === 'light' ? "border-white text-white hover:bg-white/10" : "border-primary text-secondary hover:bg-primary/10"
-                  )}>
-                    Book a Tour
-                  </Button>
-                </a>
+                <DropdownMenu>
+                  <DropdownMenuTrigger asChild>
+                    <Button variant="outline" className={cn(
+                      "rounded-full px-4 font-bold shadow-sm transition-all hover:scale-105 border-2 gap-1",
+                      scrolled ? "border-primary text-secondary hover:bg-primary/10" :
+                      headerVariant === 'light' ? "border-white text-white hover:bg-white/10" : "border-primary text-secondary hover:bg-primary/10"
+                    )}>
+                      Book a Tour
+                      <ChevronDown size={16} />
+                    </Button>
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent align="end" className="w-56">
+                    <DropdownMenuItem>
+                      <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer" className="w-full">
+                        School Tour
+                      </a>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem>
+                      <a href="https://form.jotform.com/info203_info_Info/Registrationform2025-26" target="_blank" rel="noopener noreferrer" className="w-full">
+                        Academic Year Registration
+                      </a>
+                    </DropdownMenuItem>
+                    <DropdownMenuItem>
+                      <a href="https://form.jotform.com/info203_info_Info/summercampform2025" target="_blank" rel="noopener noreferrer" className="w-full">
+                        Summer Camp
+                      </a>
+                    </DropdownMenuItem>
+                  </DropdownMenuContent>
+                </DropdownMenu>
                 <a href="https://form.jotform.com/info203_info_Info/Registrationform2025-26" target="_blank" rel="noopener noreferrer">
                   <Button className={cn(
                     "rounded-full px-6 font-bold shadow-lg transition-all hover:scale-105",
-                    scrolled ? "bg-primary text-secondary hover:bg-primary/90" : 
+                    scrolled ? "bg-primary text-secondary hover:bg-primary/90" :
                     headerVariant === 'light' ? "bg-white text-secondary hover:bg-white/90" : "bg-primary text-secondary hover:bg-primary/90"
                   )}>
                     Enroll Now
@@ -155,11 +183,30 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
                       <NavLink key={link.href} {...link} mobile />
                     ))}
                     <div className="flex flex-col gap-3 mt-4">
-                      <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer" className="w-full">
-                        <Button variant="outline" className="w-full border-2 border-primary text-secondary hover:bg-primary/10 rounded-full font-bold h-12 text-lg">
-                          Book a Tour
-                        </Button>
-                      </a>
+                      <DropdownMenu>
+                        <DropdownMenuTrigger asChild>
+                          <Button variant="outline" className="w-full border-2 border-primary text-secondary hover:bg-primary/10 rounded-full font-bold h-12 text-lg">
+                            Book a Tour
+                          </Button>
+                        </DropdownMenuTrigger>
+                        <DropdownMenuContent className="w-full">
+                          <DropdownMenuItem>
+                            <a href="https://form.jotform.com/info203_info_Info/schooltourappointment" target="_blank" rel="noopener noreferrer" className="w-full">
+                              School Tour
+                            </a>
+                          </DropdownMenuItem>
+                          <DropdownMenuItem>
+                            <a href="https://form.jotform.com/info203_info_Info/Registrationform2025-26" target="_blank" rel="noopener noreferrer" className="w-full">
+                              Academic Year Registration
+                            </a>
+                          </DropdownMenuItem>
+                          <DropdownMenuItem>
+                            <a href="https://form.jotform.com/info203_info_Info/summercampform2025" target="_blank" rel="noopener noreferrer" className="w-full">
+                              Summer Camp
+                            </a>
+                          </DropdownMenuItem>
+                        </DropdownMenuContent>
+                      </DropdownMenu>
                       <a href="https://form.jotform.com/info203_info_Info/Registrationform2025-26" target="_blank" rel="noopener noreferrer" className="w-full">
                         <Button className="w-full bg-primary text-secondary hover:bg-primary/90 rounded-full font-bold h-12 text-lg shadow-md">
                           Enroll Now
@@ -173,6 +220,7 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
           </div>
         </div>
         <AnnouncementBar />
+        <AnnouncementModal />
       </header>
 
       {/* Main Content */}

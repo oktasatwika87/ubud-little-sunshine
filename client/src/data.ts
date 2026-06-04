@@ -13,6 +13,7 @@ import teamData from './content/team.json';
 import teamPageData from './content/team-page.json';
 import announcementPageData from './content/announcement-page.json';
 import announcementBarData from './content/announcement-bar.json';
+import announcementModalData from './content/announcement-modal.json';
 
 export interface SiteContact {
   address: string;
@@ -198,9 +199,17 @@ export interface AnnouncementBar {
   linkText?: string;
 }
 
+export interface AnnouncementModal {
+  visible: boolean;
+  image: string;
+  link?: string;
+  alt?: string;
+}
+
 export interface AnnouncementData {
   announcementPage: AnnouncementPage;
   announcement: AnnouncementBar;
+  announcementModal: AnnouncementModal;
 }
 
 export type SiteData = GeneralData &
@@ -250,4 +259,5 @@ export const siteData: SiteData = {
   ...(teamPageData as TeamPageData),
   ...(announcementPageData as AnnouncementData),
   ...(announcementBarData as AnnouncementData),
+  ...(announcementModalData as AnnouncementData),
 };

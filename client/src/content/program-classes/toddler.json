@@ -34,16 +34,18 @@
     ]
   },
   "routine": [
-    "Welcoming & arrival routine",
-    "Montessori work cycle with child-led choices",
-    "Language (stories, songs, naming and classification)",
-    "Practical life (preparing food, cleaning, setting up)",
-    "Outdoor play & movement",
-    "Snack and social interaction",
-    "Toileting & care routines",
-    "Group activities (grace & courtesy, creative arts, music)"
+    { "time": "08:30", "title": "Welcoming & Arrival", "description": "Children arrive, settle in, and begin their day in a calm, nurturing environment" },
+    { "time": "09:00", "title": "Morning Circle", "description": "Group time for songs, greetings, and building community spirit" },
+    { "time": "09:30", "title": "Montessori Work Cycle", "description": "Child-led activities with purposeful materials and independent learning" },
+    { "time": "10:30", "title": "Language Activities", "description": "Stories, songs, naming and classification to expand vocabulary" },
+    { "time": "11:00", "title": "Outdoor Play", "description": "Fresh air, movement, and exploration in the garden" },
+    { "time": "11:30", "title": "Snack Time", "description": "Healthy break with social interaction and independence in food preparation" },
+    { "time": "12:00", "title": "Practical Life Work", "description": "Pouring, spooning, cleaning, and caring for the environment" },
+    { "time": "12:30", "title": "Creative Arts & Music", "description": "Art activities, songs, and creative expression" },
+    { "time": "13:00", "title": "Story Time & Reflection", "description": "End of day story and graceful transition to home" },
+    { "time": "13:30", "title": "Home Time", "description": "Gathering belongings and saying goodbye" }
   ],
-  "name": "Toddler",
+  "name": "Toddler Class",
   "fees": {
     "monthly": "9.000.000",
     "termly": "25.650.000",
@@ -65,19 +67,30 @@
   "environment": [
     "Low shelves and accessible materials",
     "Clear work areas for self-chosen activities",
-    "Opportunities to care for self and environment",
-    "Peaceful atmosphere supporting emotional stability"
+    "Opportunities to care for themselves and the environment",
+    "A peaceful atmosphere that supports emotional stability"
   ],
   "schedule": "Mon-Fri, 09:00–15:00",
   "id": "toddler",
   "development": [
-    "Practical Life (dressing frames, cleaning, watering, snack prep)",
-    "Sensorial (sorting by size/color/texture)",
-    "Language & Early Literacy (classification, matching, sound games)",
-    "Mathematical Concepts (counting, quantity comparison)",
-    "Movement (fine motor and gross motor)",
-    "Social–Emotional (cooperation, turn-taking, respectful communication)"
+    "Dressing frames (zippers, buttons, velcro)",
+    "Cleaning, watering plants, and organizing",
+    "Snack preparation and healthy independence",
+    "Sorting by size, color, texture",
+    "Materials that refine visual and tactile discrimination",
+    "Building focus and problem-solving",
+    "Vocabulary extension from real objects and real experiences",
+    "Classification and matching work",
+    "Early phonemic awareness through sound games and stories",
+    "One-to-one correspondence",
+    "Object counting and quantity comparison",
+    "Foundations of order and logic",
+    "Fine motor: threading, tongs, puzzles, transferring",
+    "Gross motor: balancing, climbing, coordinated movement",
+    "Grace & courtesy in daily activities",
+    "Learning cooperation, turn-taking, waiting patiently",
+    "Expressing needs with respectful communication"
   ],
-  "purpose": "Supports a key stage of independence (“I can do it myself”), building confidence, strengthening language, and learning to be part of a community with calm guidance and gentle structure.",
+  "purpose": "The Toddler Class at Ubud Little Sunshine supports children in a key stage of development often described as 'I can do it myself.' At this age, children are building independence, gaining confidence, strengthening language skills, and beginning to understand how to be part of a community. Our Montessori environment provides calm guidance, gentle structure, and joyful opportunities for purposeful learning.",
   "age": "2.5–3.5 years"
 }

@@ -12,6 +12,7 @@ import Programs from "@/pages/Programs";
 import ProgramDetail from "@/pages/ProgramDetail";
 import Team from "@/pages/Team";
 import AnnouncementPage from "@/pages/Announcement";
+import { Partnership } from "@/pages/Partnership";
 
 function Router() {
   return (
@@ -23,6 +24,7 @@ function Router() {
       <Route path="/programs/:id" component={ProgramDetail} />
       <Route path="/team" component={Team} />
       <Route path="/announcement" component={AnnouncementPage} />
+      <Route path="/partnership" component={Partnership} />
       <Route component={NotFound} />
     </Switch>
   );
