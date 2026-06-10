@@ -205,14 +205,6 @@ export default function ProgramDetail() {
                         <span className="font-bold text-secondary">IDR {fees.monthly}</span>
                       </div>
                       <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Termly (3 mos)</span>
-                        <span className="font-bold text-secondary">IDR {fees.termly}</span>
-                      </div>
-                      <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Semester (6 mos)</span>
-                        <span className="font-bold text-secondary">IDR {fees.semester}</span>
-                      </div>
-                      <div className="flex justify-between items-center text-sm">
                         <span className="text-muted-foreground">Annually</span>
                         <span className="font-bold text-secondary">IDR {fees.annually}</span>
                       </div>

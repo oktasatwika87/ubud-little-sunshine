@@ -42,6 +42,7 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
     { href: "/about", label: "About" },
     { href: "/montessori", label: "Montessori" },
     { href: "/programs", label: "Programs" },
+    { href: "/school-fee", label: "School Fee" },
     { href: "/team", label: "Team" },
     { href: "/partnership", label: "Partnership" },
   ];
