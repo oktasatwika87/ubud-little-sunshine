@@ -104,9 +104,6 @@ export interface ProgramFeesBreakdown {
   enrollment: string;
   capitalLevy: string;
   monthly: string;
-  termly: string;
-  semester: string;
-  annually: string;
 }
 
 

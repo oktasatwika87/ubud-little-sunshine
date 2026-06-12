@@ -43,10 +43,7 @@
   ],
   "name": "Nursery",
   "fees": {
-    "monthly": "7.000.000",
-    "termly": "19.950.000",
-    "semester": "37.800.000",
-    "annually": "71.400.000",
+    "monthly": "5.500.000",
     "enrollment": "3.000.000",
     "capitalLevy": "6.500.000"
   },

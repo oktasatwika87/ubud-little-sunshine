@@ -3,7 +3,7 @@ import { Section } from "@/components/Section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import { motion } from "framer-motion";
-import { DollarSign, AlertCircle, Check, Info, ChevronDown, ChevronUp, Clock } from "lucide-react";
+import { DollarSign, AlertCircle, Check, ChevronDown, ChevronUp, Clock } from "lucide-react";
 import { useState } from "react";
 
 export default function SchoolFee() {
@@ -13,27 +13,25 @@ export default function SchoolFee() {
     {
       title: "Enrollment Fee",
       amount: "3,000,000",
-      description: "One-time payment, non-refundable",
-      note: "50% discount for second child and subsequent child"
+      description: "One-time payment, non-refundable"
     },
     {
       title: "Capital Levy",
       amount: "6,500,000",
-      description: "Paid once per academic year, non-refundable",
-      note: "Applies to long-term students only. No sibling discount."
+      description: "Paid once per academic year, non-refundable"
     }
   ];
 
   const longTermFees = [
-    { program: "Nursery", schedule: "Half Day, 08:30 – 12:00", monthly: "5,500,000", yearly: "62,700,000" },
-    { program: "Toddler", schedule: "Full Day, 08:30 – 15:00", monthly: "7,700,000", yearly: "87,780,000" },
-    { program: "Casa dei Bambini", schedule: "Full Day, 08:30 – 15:00", monthly: "7,700,000", yearly: "87,780,000" }
+    { program: "Nursery", schedule: "Half Day 08:30 - 12:00", monthly: "5,500,000", yearly: "62,700,000" },
+    { program: "Toddler", schedule: "Full Day 08:30 - 15:00", monthly: "7,700,000", yearly: "87,780,000" },
+    { program: "Casa dei Bambini", schedule: "Full Day 08:30 - 15:00", monthly: "7,700,000", yearly: "87,780,000" }
   ];
 
   const shortTermFees = [
-    { program: "Nursery", schedule: "Half Day, 08:30 – 12:00", monthly: "7,000,000" },
-    { program: "Toddler", schedule: "Full Day, 08:30 – 15:00", monthly: "9,000,000" },
-    { program: "Casa dei Bambini", schedule: "Full Day, 08:30 – 15:00", monthly: "9,000,000" }
+    { program: "Nursery", schedule: "Half Day 08:30 - 12:00", monthly: "7,000,000" },
+    { program: "Toddler", schedule: "Full Day 08:30 - 15:00", monthly: "9,000,000" },
+    { program: "Casa dei Bambini", schedule: "Full Day 08:30 - 15:00", monthly: "9,000,000" }
   ];
 
   const terms = [
@@ -110,12 +108,6 @@ export default function SchoolFee() {
       {/* Section 1: One-Time & Annual Fees */}
       <Section className="py-16">
         <div className="max-w-4xl mx-auto">
-          <ScrollAnimation animation="fade" className="mb-10">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-2">
-              One-Time & Annual Fees
-            </h2>
-          </ScrollAnimation>
-
           <div className="grid md:grid-cols-2 gap-6">
             {oneTimeFees.map((fee, index) => (
               <ScrollAnimation key={fee.title} animation="fade" delay={index * 0.1}>
@@ -129,10 +121,6 @@ export default function SchoolFee() {
                       IDR {fee.amount}
                     </div>
                     <p className="text-muted-foreground text-sm">{fee.description}</p>
-                    <div className="flex items-start gap-2 bg-amber-50 p-3 rounded-lg">
-                      <Info size={16} className="text-amber-600 shrink-0 mt-0.5" />
-                      <p className="text-sm text-amber-700">{fee.note}</p>
-                    </div>
                   </CardContent>
                 </Card>
               </ScrollAnimation>
@@ -259,7 +247,7 @@ export default function SchoolFee() {
                     </div>
                     <div>
                       <h3 className="font-bold text-secondary mb-1">Enrollment Fee</h3>
-                      <p className="text-sm text-muted-foreground">Discount for second child and subsequent child</p>
+                      <p className="text-sm text-muted-foreground">50% discount on Enrollment Fee for the second child and subsequent child</p>
                     </div>
                   </div>
                 </CardContent>
@@ -275,7 +263,7 @@ export default function SchoolFee() {
                     </div>
                     <div>
                       <h3 className="font-bold text-secondary mb-1">Tuition Fee</h3>
-                      <p className="text-sm text-muted-foreground">Sibling discount for second child and subsequent child</p>
+                      <p className="text-sm text-muted-foreground">5% sibling discount applies to tuition fees for the second child and subsequent child</p>
                     </div>
                   </div>
                 </CardContent>
