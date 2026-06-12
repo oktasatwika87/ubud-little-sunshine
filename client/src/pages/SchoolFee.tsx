@@ -3,47 +3,36 @@ import { Section } from "@/components/Section";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import { motion } from "framer-motion";
-import { DollarSign, AlertCircle, Check, Info, ChevronDown, ChevronUp, Clock } from "lucide-react";
+import { DollarSign, AlertCircle, Check, ChevronDown, ChevronUp, Clock } from "lucide-react";
 import { useState } from "react";
+import schoolFeeData from "@/content/school-fee.json";
 
 export default function SchoolFee() {
   const [openTerms, setOpenTerms] = useState<number | null>(null);
 
+  const data = schoolFeeData;
+
   const oneTimeFees = [
     {
       title: "Enrollment Fee",
-      amount: "3,000,000",
-      description: "One-time payment, non-refundable",
-      note: "50% discount for second child and subsequent child"
+      amount: data.enrollmentFee.amount,
+      description: data.enrollmentFee.description
     },
     {
       title: "Capital Levy",
-      amount: "6,500,000",
-      description: "Paid once per academic year, non-refundable",
-      note: "Applies to long-term students only. No sibling discount."
+      amount: data.capitalLevy.amount,
+      description: data.capitalLevy.description
     }
-  ];
-
-  const longTermFees = [
-    { program: "Nursery", schedule: "Half Day, 08:30 – 12:00", monthly: "5,500,000", yearly: "62,700,000" },
-    { program: "Toddler", schedule: "Full Day, 08:30 – 15:00", monthly: "7,700,000", yearly: "87,780,000" },
-    { program: "Casa dei Bambini", schedule: "Full Day, 08:30 – 15:00", monthly: "7,700,000", yearly: "87,780,000" }
-  ];
-
-  const shortTermFees = [
-    { program: "Nursery", schedule: "Half Day, 08:30 – 12:00", monthly: "7,000,000" },
-    { program: "Toddler", schedule: "Full Day, 08:30 – 15:00", monthly: "9,000,000" },
-    { program: "Casa dei Bambini", schedule: "Full Day, 08:30 – 15:00", monthly: "9,000,000" }
   ];
 
   const terms = [
     {
       title: "1. Enrollment Fee",
-      content: "IDR 3,000,000 one-time non-refundable to secure placement. Enrollment confirmed only after fee received. 50% discount for second child and subsequent child."
+      content: `IDR ${data.enrollmentFee.amount} one-time non-refundable to secure placement. Enrollment confirmed only after fee received. 50% discount for second child and subsequent child.`
     },
     {
       title: "2. Capital Levy",
-      content: "IDR 6,500,000 per academic year, non-refundable. Supports school development, facilities, Montessori materials. Applies to long-term students only."
+      content: `IDR ${data.capitalLevy.amount} per academic year, non-refundable. Supports school development, facilities, Montessori materials. Applies to long-term students only.`
     },
     {
       title: "3. Tuition Fee",
@@ -83,7 +72,7 @@ export default function SchoolFee() {
     },
     {
       title: "12. Agreement",
-      content: "By enrolling, parents agree to all school fee policies for academic year 2026/2027."
+      content: `By enrolling, parents agree to all school fee policies for academic year ${data.academicYear}.`
     }
   ];
 
@@ -95,13 +84,13 @@ export default function SchoolFee() {
           <ScrollAnimation animation="fade">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-primary/20 text-secondary rounded-full text-sm font-bold mb-4">
               <DollarSign size={16} />
-              Academic Year 2026/2027
+              Academic Year {data.academicYear}
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-secondary mb-4">
               School Fee
             </h1>
             <p className="text-lg text-muted-foreground">
-              All amounts are listed in Indonesian Rupiah (IDR)
+              {data.currency}
             </p>
           </ScrollAnimation>
         </div>
@@ -110,12 +99,6 @@ export default function SchoolFee() {
       {/* Section 1: One-Time & Annual Fees */}
       <Section className="py-16">
         <div className="max-w-4xl mx-auto">
-          <ScrollAnimation animation="fade" className="mb-10">
-            <h2 className="text-2xl md:text-3xl font-bold text-secondary mb-2">
-              One-Time & Annual Fees
-            </h2>
-          </ScrollAnimation>
-
           <div className="grid md:grid-cols-2 gap-6">
             {oneTimeFees.map((fee, index) => (
               <ScrollAnimation key={fee.title} animation="fade" delay={index * 0.1}>
@@ -129,10 +112,6 @@ export default function SchoolFee() {
                       IDR {fee.amount}
                     </div>
                     <p className="text-muted-foreground text-sm">{fee.description}</p>
-                    <div className="flex items-start gap-2 bg-amber-50 p-3 rounded-lg">
-                      <Info size={16} className="text-amber-600 shrink-0 mt-0.5" />
-                      <p className="text-sm text-amber-700">{fee.note}</p>
-                    </div>
                   </CardContent>
                 </Card>
               </ScrollAnimation>
@@ -150,11 +129,11 @@ export default function SchoolFee() {
                 <Check size={20} className="text-primary" />
               </div>
               <h2 className="text-2xl md:text-3xl font-bold text-secondary">
-                Long-Term Program Fee
+                {data.longTerm.heading}
               </h2>
             </div>
             <p className="text-muted-foreground ml-13">
-              For families joining for more than 3 months or for the full academic year.
+              {data.longTerm.subtitle}
             </p>
           </ScrollAnimation>
 
@@ -173,12 +152,12 @@ export default function SchoolFee() {
                       </tr>
                     </thead>
                     <tbody>
-                      {longTermFees.map((fee, index) => (
-                        <tr key={fee.program} className={index % 2 === 0 ? "bg-white" : "bg-primary/5"}>
-                          <td className="p-4 font-medium text-secondary">{fee.program}</td>
-                          <td className="p-4 text-muted-foreground text-sm">{fee.schedule}</td>
-                          <td className="p-4 text-right font-bold text-primary">IDR {fee.monthly}</td>
-                          <td className="p-4 text-right font-bold text-secondary">IDR {fee.yearly}</td>
+                      {data.longTerm.programs.map((fee, index) => (
+                        <tr key={fee.name} className={index % 2 === 0 ? "bg-white" : "bg-primary/5"}>
+                          <td className="p-4 font-medium text-secondary">{fee.name}</td>
+                          <td className="p-4 text-muted-foreground text-sm">{fee.schedule} {fee.time}</td>
+                          <td className="p-4 text-right font-bold text-primary">IDR {fee.monthlyFee}</td>
+                          <td className="p-4 text-right font-bold text-secondary">IDR {fee.yearlyFee}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -187,7 +166,7 @@ export default function SchoolFee() {
               </CardContent>
             </Card>
             <p className="text-sm text-muted-foreground mt-4 text-center">
-              Yearly fee is calculated as 12 months of tuition with a 5% yearly payment discount.
+              {data.longTerm.yearlyNote}
             </p>
           </ScrollAnimation>
         </div>
@@ -202,11 +181,11 @@ export default function SchoolFee() {
                 <Clock size={20} className="text-secondary" />
               </div>
               <h2 className="text-2xl md:text-3xl font-bold text-secondary">
-                Short-Term Program Fee
+                {data.shortTerm.heading}
               </h2>
             </div>
             <p className="text-muted-foreground ml-13 text-sm">
-              For families joining for a minimum of 1 month and maximum of 3 months. Short-term students are not required to pay the Enrollment Fee or Capital Levy.
+              {data.shortTerm.subtitle}
             </p>
           </ScrollAnimation>
 
@@ -224,11 +203,11 @@ export default function SchoolFee() {
                       </tr>
                     </thead>
                     <tbody>
-                      {shortTermFees.map((fee, index) => (
-                        <tr key={fee.program} className={index % 2 === 0 ? "bg-white" : "bg-secondary/5"}>
-                          <td className="p-4 font-medium text-secondary">{fee.program}</td>
-                          <td className="p-4 text-muted-foreground text-sm">{fee.schedule}</td>
-                          <td className="p-4 text-right font-bold text-secondary">IDR {fee.monthly}</td>
+                      {data.shortTerm.programs.map((fee, index) => (
+                        <tr key={fee.name} className={index % 2 === 0 ? "bg-white" : "bg-secondary/5"}>
+                          <td className="p-4 font-medium text-secondary">{fee.name}</td>
+                          <td className="p-4 text-muted-foreground text-sm">{fee.schedule} {fee.time}</td>
+                          <td className="p-4 text-right font-bold text-secondary">IDR {fee.monthlyFee}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -259,7 +238,7 @@ export default function SchoolFee() {
                     </div>
                     <div>
                       <h3 className="font-bold text-secondary mb-1">Enrollment Fee</h3>
-                      <p className="text-sm text-muted-foreground">Discount for second child and subsequent child</p>
+                      <p className="text-sm text-muted-foreground">{data.siblingDiscount.enrollmentDiscount}</p>
                     </div>
                   </div>
                 </CardContent>
@@ -275,7 +254,7 @@ export default function SchoolFee() {
                     </div>
                     <div>
                       <h3 className="font-bold text-secondary mb-1">Tuition Fee</h3>
-                      <p className="text-sm text-muted-foreground">Sibling discount for second child and subsequent child</p>
+                      <p className="text-sm text-muted-foreground">{data.siblingDiscount.tuitionDiscount}</p>
                     </div>
                   </div>
                 </CardContent>
@@ -287,7 +266,7 @@ export default function SchoolFee() {
             <Card className="mt-4 bg-secondary/5 border-secondary/20">
               <CardContent className="p-4">
                 <p className="text-sm text-secondary font-medium">
-                  Sibling discounts do not apply to the Capital Levy.
+                  {data.siblingDiscount.capitalLevyNote}
                 </p>
               </CardContent>
             </Card>
@@ -312,22 +291,12 @@ export default function SchoolFee() {
           <ScrollAnimation animation="fade">
             <Card className="bg-gradient-to-br from-amber-100 to-yellow-100 border-amber-300 shadow-lg">
               <CardContent className="p-6 space-y-3">
-                <div className="flex items-start gap-3">
-                  <Check size={20} className="text-amber-700 shrink-0 mt-0.5" />
-                  <p className="text-amber-900">Long-term enrollment requires the Enrollment Fee and Capital Levy</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Check size={20} className="text-amber-700 shrink-0 mt-0.5" />
-                  <p className="text-amber-900">Short-term enrollment does NOT require the Enrollment Fee or Capital Levy</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Check size={20} className="text-amber-700 shrink-0 mt-0.5" />
-                  <p className="text-amber-900">Yearly fees reflect 12 months of tuition with a 5% yearly payment discount</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Check size={20} className="text-amber-700 shrink-0 mt-0.5" />
-                  <p className="text-amber-900">Sibling tuition discount is 5% for the second child and subsequent child</p>
-                </div>
+                {data.importantNotes.map((note, index) => (
+                  <div key={index} className="flex items-start gap-3">
+                    <Check size={20} className="text-amber-700 shrink-0 mt-0.5" />
+                    <p className="text-amber-900">{note}</p>
+                  </div>
+                ))}
               </CardContent>
             </Card>
           </ScrollAnimation>

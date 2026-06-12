@@ -10,6 +10,7 @@ import { PolaroidGallery } from "@/components/PolaroidGallery";
 import { DailyRoutineTimeline } from "@/components/DailyRoutineTimeline";
 import { IconCard, SectionWrapper } from "@/components/IconCard";
 import NotFound from "@/pages/not-found";
+import schoolFeeData from "@/content/school-fee.json";
 
 import natureTexture from "@assets/generated_images/soft_nature_texture_background.png";
 import geoShapes from "@assets/generated_images/soft_geometric_shapes_in_brand_colors.png";
@@ -35,7 +36,14 @@ export default function ProgramDetail() {
       .substring(0, 2);
   };
 
-  const fees = program.fees;
+  // Get fee data from school-fee.json based on program
+  const programFeeMap: Record<string, { monthlyFee: string; yearlyFee: string }> = {
+    nursery: schoolFeeData.longTerm.programs.find(p => p.name === "Nursery")!,
+    toddler: schoolFeeData.longTerm.programs.find(p => p.name === "Toddler")!,
+    casa: schoolFeeData.longTerm.programs.find(p => p.name === "Casa dei Bambini")!
+  };
+
+  const feeData = programFeeMap[program.id] || { monthlyFee: "-", yearlyFee: "-" };
   const scheduleTime = program.schedule?.split(', ')[1] ?? program.schedule;
 
   return (
@@ -191,22 +199,22 @@ export default function ProgramDetail() {
                     <div className="grid gap-2 pb-3 border-b border-secondary/10">
                       <div className="flex justify-between items-center text-sm">
                         <span className="text-muted-foreground">Enrollment Fee</span>
-                        <span className="font-bold text-secondary">IDR {fees.enrollment}</span>
+                        <span className="font-bold text-secondary">IDR {schoolFeeData.enrollmentFee.amount}</span>
                       </div>
                       <div className="flex justify-between items-center text-sm">
                         <span className="text-muted-foreground">Capital Levy</span>
-                        <span className="font-bold text-secondary">IDR {fees.capitalLevy}</span>
+                        <span className="font-bold text-secondary">IDR {schoolFeeData.capitalLevy.amount}</span>
                       </div>
                     </div>
 
                     <div className="grid gap-2 pt-1">
                       <div className="flex justify-between items-center text-sm">
                         <span className="text-muted-foreground">Monthly</span>
-                        <span className="font-bold text-secondary">IDR {fees.monthly}</span>
+                        <span className="font-bold text-secondary">IDR {feeData.monthlyFee}</span>
                       </div>
                       <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Annually</span>
-                        <span className="font-bold text-secondary">IDR {fees.annually}</span>
+                        <span className="text-muted-foreground">Yearly</span>
+                        <span className="font-bold text-secondary">IDR {feeData.yearlyFee}</span>
                       </div>
                     </div>
                   </div>

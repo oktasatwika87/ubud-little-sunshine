@@ -10,6 +10,7 @@ import toddlerImage from "@assets/generated_images/group_of_diverse_children_sit
 import casaImage from "@assets/generated_images/close_up_of_wooden_montessori_math_materials.png";
 import { EnrollmentTimeline } from "@/components/EnrollmentTimeline";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
+import schoolFeeData from "@/content/school-fee.json";
 
 // Backgrounds
 import leafPattern from "@assets/generated_images/subtle_green_leaf_pattern_background.png";
@@ -20,6 +21,13 @@ export default function Programs() {
     nursery: nurseryImage,
     toddler: toddlerImage,
     casa: casaImage
+  };
+
+  // Map program IDs to school fee data
+  const programFeeMap: Record<string, { monthlyFee: string; schedule: string; time: string }> = {
+    nursery: schoolFeeData.longTerm.programs.find(p => p.name === "Nursery")!,
+    toddler: schoolFeeData.longTerm.programs.find(p => p.name === "Toddler")!,
+    casa: schoolFeeData.longTerm.programs.find(p => p.name === "Casa dei Bambini")!
   };
 
   // Program-specific accent colors and icons
@@ -76,6 +84,7 @@ export default function Programs() {
         <div className="grid md:grid-cols-3 gap-8 relative z-10 mb-20">
           {siteData.programs.list.map((program, index) => {
             const accent = programAccents[program.id as keyof typeof programAccents];
+            const feeData = programFeeMap[program.id];
             return (
               <ScrollAnimation key={program.id} animation="fade" className="relative">
                 {/* Decorative corner accent */}
@@ -123,7 +132,7 @@ export default function Programs() {
                     <CardTitle className="text-2xl mb-2 text-secondary pr-10">{program.name}</CardTitle>
                     <div className="flex items-center gap-2 text-sm text-muted-foreground font-medium">
                       <Clock size={16} className="text-primary" />
-                      <span>{program.schedule}</span>
+                      <span>{feeData.schedule} {feeData.time}</span>
                     </div>
                   </CardHeader>
 
@@ -138,9 +147,9 @@ export default function Programs() {
                       {/* Fee items */}
                       <div className="space-y-3">
                         {[
-                          { label: "Enrollment", value: program.fees?.enrollment, highlight: false },
-                          { label: "Capital Levy", value: program.fees?.capitalLevy, highlight: false },
-                          { label: "Monthly", value: program.fees?.monthly, highlight: true }
+                          { label: "Enrollment", value: schoolFeeData.enrollmentFee.amount, highlight: false },
+                          { label: "Capital Levy", value: schoolFeeData.capitalLevy.amount, highlight: false },
+                          { label: "Monthly", value: feeData.monthlyFee, highlight: true }
                         ].map((fee) => (
                           <div
                             key={fee.label}

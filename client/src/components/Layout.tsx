@@ -39,11 +39,8 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
 
   const navLinks = [
     { href: "/", label: "Home" },
-    { href: "/about", label: "About" },
-    { href: "/montessori", label: "Montessori" },
     { href: "/programs", label: "Programs" },
     { href: "/school-fee", label: "School Fee" },
-    { href: "/team", label: "Team" },
     { href: "/partnership", label: "Partnership" },
   ];
 
@@ -61,9 +58,18 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
     }
   };
 
+  const aboutMenuItems = [
+    { href: "/about#philosophy", label: "Our Philosophy" },
+    { href: "/about#mission-vision", label: "Our Mission & Vision" },
+    { href: "/about#values", label: "Our Values" },
+    { href: "/about#history", label: "Our History" },
+    { href: "/team", label: "Our Team" },
+    { href: "/montessori", label: "Montessori" },
+  ];
+
   const NavLink = ({ href, label, mobile = false }: { href: string; label: string; mobile?: boolean }) => {
     // Handle nested routes for highlighting
-    const isActive = href === "/" ? location === "/" : location.startsWith(href);
+    const isActive = href === "/" ? location === "/" : location.startsWith(href.split('#')[0]);
     
     return (
       <Link href={href}>
@@ -122,6 +128,28 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
               {navLinks.map((link) => (
                 <NavLink key={link.href} {...link} />
               ))}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <span
+                    className={cn(
+                      "cursor-pointer transition-colors duration-200 font-bold text-sm tracking-wide flex items-center gap-1",
+                      getNavTextColor(location.startsWith("/about") || location === "/team" || location === "/montessori")
+                    )}
+                  >
+                    About Us
+                    <ChevronDown size={14} />
+                  </span>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-56">
+                  {aboutMenuItems.map((item) => (
+                    <DropdownMenuItem key={item.href}>
+                      <Link href={item.href}>
+                        <span className="w-full cursor-pointer">{item.label}</span>
+                      </Link>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
               <div className="flex gap-3">
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
@@ -182,6 +210,12 @@ export function Layout({ children, headerVariant = 'dark' }: LayoutProps) {
                     </div>
                     {navLinks.map((link) => (
                       <NavLink key={link.href} {...link} mobile />
+                    ))}
+                    <div className="py-3">
+                      <span className="text-xl font-bold text-secondary/50">About Us</span>
+                    </div>
+                    {aboutMenuItems.map((item) => (
+                      <NavLink key={item.href} href={item.href} label={`  ${item.label}`} mobile />
                     ))}
                     <div className="flex flex-col gap-3 mt-4">
                       <DropdownMenu>

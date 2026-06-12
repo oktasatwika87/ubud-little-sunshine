@@ -1,0 +1,75 @@
+{
+  "academicYear": "2026/2027",
+  "currency": "All amounts are listed in Indonesian Rupiah (IDR).",
+  "enrollmentFee": {
+    "amount": "3,000,000",
+    "description": "One-time payment, non-refundable"
+  },
+  "capitalLevy": {
+    "amount": "6,500,000",
+    "description": "Paid once per academic year, non-refundable"
+  },
+  "siblingDiscount": {
+    "enrollmentDiscount": "50% discount on Enrollment Fee for the second child and subsequent child.",
+    "tuitionDiscount": "5% sibling discount applies to tuition fees for the second child and subsequent child.",
+    "capitalLevyNote": "Sibling discounts do not apply to the Capital Levy."
+  },
+  "longTerm": {
+    "heading": "Long-Term Program Fee",
+    "subtitle": "For families joining for more than 3 months or for the full academic year.",
+    "programs": [
+      {
+        "name": "Nursery",
+        "schedule": "Half Day",
+        "time": "08:30 - 12:00",
+        "monthlyFee": "5,500,000",
+        "yearlyFee": "62,700,000"
+      },
+      {
+        "name": "Toddler",
+        "schedule": "Full Day",
+        "time": "08:30 - 15:00",
+        "monthlyFee": "7,700,000",
+        "yearlyFee": "87,780,000"
+      },
+      {
+        "name": "Casa dei Bambini",
+        "schedule": "Full Day",
+        "time": "08:30 - 15:00",
+        "monthlyFee": "7,700,000",
+        "yearlyFee": "87,780,000"
+      }
+    ],
+    "yearlyNote": "Yearly fee is calculated as 12 months of tuition with a 5% yearly payment discount."
+  },
+  "shortTerm": {
+    "heading": "Short-Term Program Fee",
+    "subtitle": "For families joining for a minimum of 1 month and maximum of 3 months. Short-term students are not required to pay the Enrollment Fee or Capital Levy.",
+    "programs": [
+      {
+        "name": "Nursery",
+        "schedule": "Half Day",
+        "time": "08:30 - 12:00",
+        "monthlyFee": "7,000,000"
+      },
+      {
+        "name": "Toddler",
+        "schedule": "Full Day",
+        "time": "08:30 - 15:00",
+        "monthlyFee": "9,000,000"
+      },
+      {
+        "name": "Casa dei Bambini",
+        "schedule": "Full Day",
+        "time": "08:30 - 15:00",
+        "monthlyFee": "9,000,000"
+      }
+    ]
+  },
+  "importantNotes": [
+    "Long-term enrollment requires the Enrollment Fee and Capital Levy.",
+    "Short-term enrollment does not require the Enrollment Fee or Capital Levy.",
+    "Yearly fees reflect 12 months of tuition with a 5% yearly payment discount.",
+    "Sibling tuition discount is 5% for the second child and subsequent child."
+  ]
+}

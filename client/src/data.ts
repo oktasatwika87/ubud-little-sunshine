@@ -7,6 +7,7 @@ import aboutValuesData from './content/about/about-values.json';
 import aboutPrinciplesData from './content/about/about-principles.json';
 import aboutPoliciesData from './content/about/about-policies.json';
 import aboutParentPartnershipData from './content/about/about-parentPartnership.json';
+import aboutHistoryData from './content/about/about-history.json';
 import montessoriData from './content/montessori.json';
 import programsData from './content/programs.json';
 import teamData from './content/team.json';
@@ -66,6 +67,7 @@ export interface AboutData {
     };
     mission: TitledText;
     vision: TitledText;
+    history: TitledText;
     policies: TitledText[];
     parentPartnership: {
       title: string;
@@ -247,6 +249,7 @@ const about = {
   ...(aboutPrinciplesData as AboutData).about,
   ...(aboutPoliciesData as AboutData).about,
   ...(aboutParentPartnershipData as AboutData).about,
+  ...(aboutHistoryData as AboutData).about,
 };
 
 export const siteData: SiteData = {

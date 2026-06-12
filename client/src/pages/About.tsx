@@ -63,6 +63,7 @@ export default function About() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
           className="max-w-4xl mx-auto text-center relative z-10"
+          id="philosophy"
         >
           <h1 className="text-4xl md:text-6xl mb-8 text-secondary font-bold">{siteData.about.philosophy.title}</h1>
           <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground font-medium">
@@ -87,9 +88,10 @@ export default function About() {
       </motion.div>
       </Section>
 
-      <Section 
+      <Section
         backgroundImage={geoShapes}
         overlayOpacity={0.9}
+        id="mission-vision"
       >
         <div className="grid md:grid-cols-2 gap-12 relative z-10">
           <motion.div 
@@ -122,9 +124,10 @@ export default function About() {
         </div>
       </Section>
 
-      <Section 
+      <Section
         backgroundImage={leafPattern}
         overlayOpacity={0.9}
+        id="values"
       >
         <h2 className="text-3xl md:text-4xl text-center mb-12 text-secondary font-bold relative z-10">{siteData.about.values.title}</h2>
         <motion.div
@@ -153,6 +156,27 @@ export default function About() {
             );
           })}
         </motion.div>
+      </Section>
+
+      <Section
+        backgroundImage={natureTexture}
+        overlayOpacity={0.9}
+        id="history"
+      >
+        <div className="max-w-4xl mx-auto relative z-10">
+          <h2 className="text-3xl md:text-4xl text-center mb-12 text-secondary font-bold">
+            {siteData.about.history.title}
+          </h2>
+          {siteData.about.history.body ? (
+            <p className="text-lg text-muted-foreground leading-relaxed text-center">
+              {siteData.about.history.body}
+            </p>
+          ) : (
+            <p className="text-lg text-muted-foreground leading-relaxed text-center italic">
+              Coming soon...
+            </p>
+          )}
+        </div>
       </Section>
 
       <Section>
