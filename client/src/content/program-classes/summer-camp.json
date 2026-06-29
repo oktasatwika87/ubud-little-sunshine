@@ -1,0 +1,226 @@
+{
+  "outcomes": [
+    {
+      "title": "Montessori Skills & Independence",
+      "content": "Develop self-reliance, problem-solving abilities, and confidence through hands-on Montessori activities designed for the camp theme."
+    },
+    {
+      "title": "Creative Expression",
+      "content": "Explore art, music, drama, and crafts while discovering new talents and expressing individuality through creative projects."
+    },
+    {
+      "title": "Physical Fitness & Outdoor Skills",
+      "content": "Engage in nature walks, gardening, yoga, and team sports that promote physical health and environmental awareness."
+    },
+    {
+      "title": "Social Skills & Friendship",
+      "content": "Build lasting friendships, learn cooperation, conflict resolution, and teamwork through group activities and games."
+    },
+    {
+      "title": "Cultural Appreciation",
+      "content": "Discover Balinese traditions, crafts, music, and nature through immersive cultural experiences and local excursions."
+    }
+  ],
+  "details": {
+    "toileting": "Readiness guides toileting. Staff provide gentle reminders and support as needed throughout the day.",
+    "bring": [
+      "Sunscreen and hat",
+      "Insect repellent",
+      "Water bottle",
+      "Comfortable play clothes",
+      "Change of clothes",
+      "Rain jacket (seasonal)",
+      "Closed-toe shoes for nature walks",
+      "Swimsuit and towel (water activities)",
+      "Sleeping bag or blanket (if overnight camp)"
+    ]
+  },
+  "routine": [
+    { "time": "08:00", "title": "Morning Gathering", "description": "Welcome circle, songs, and introducing the day's theme" },
+    { "time": "08:30", "title": "Montessori Activity Session", "description": "Hands-on learning activities themed around the camp focus" },
+    { "time": "10:00", "title": "Snack Break", "description": "Healthy snacks and socializing" },
+    { "time": "10:30", "title": "Creative Arts & Crafts", "description": "Art projects, painting, nature crafts, and music" },
+    { "time": "12:00", "title": "Lunch & Rest", "description": "Lunch together and quiet rest time" },
+    { "time": "13:30", "title": "Outdoor Adventure", "description": "Nature walks, gardening, sports, or water activities" },
+    { "time": "15:00", "title": "Cultural Experience", "description": "Balinese dance, gamelan, traditional crafts, or storytelling" },
+    { "time": "16:00", "title": "Afternoon Circle & Reflection", "description": "Sharing what we learned, song time, and goodbye" }
+  ],
+  "name": "Summer Camp",
+  "fees": {
+    "monthly": "N/A",
+    "termly": "N/A",
+    "semester": "N/A",
+    "annually": "N/A",
+    "enrollment": "N/A",
+    "capitalLevy": "N/A"
+  },
+  "order": 11,
+  "teachers": [
+    "TO_BE_ADDED"
+  ],
+  "gallery": [
+    "/images/summer_camp_1.png",
+    "/images/summer_camp_2.png",
+    "/images/summer_camp_3.png"
+  ],
+  "environment": [
+    "Air-conditioned classrooms with Montessori materials",
+    "Spacious outdoor garden and play areas",
+    "Nature trail and organic garden",
+    "Art and craft studio",
+    "Shaded rest areas",
+    "Safe swimming pool area (if applicable)"
+  ],
+  "schedule": "Mon-Fri, 08:00–16:00",
+  "id": "summer-camp",
+  "development": [
+    "Independence and self-care skills",
+    "Fine and gross motor development",
+    "Language and communication",
+    "Social-emotional growth",
+    "Cultural awareness and appreciation",
+    "Environmental consciousness",
+    "Creative and artistic expression",
+    "Physical fitness and coordination"
+  ],
+  "purpose": "Ubud Little Sunshine's Summer Camp offers an enriching and fun-filled experience for children during the school holidays. Our camp combines the best of Montessori education with exciting seasonal activities, cultural exploration, and outdoor adventures. Children will make new friends, discover new interests, and create lasting memories in a safe, nurturing environment.",
+  "age": "2–8 years",
+  "campDetails": {
+    "sessionDates": {
+      "session1": {
+        "name": "TO_BE_FILLED (e.g., Jungle Adventure)",
+        "startDate": "TO_BE_FILLED",
+        "endDate": "TO_BE_FILLED"
+      },
+      "session2": {
+        "name": "TO_BE_FILLED (e.g., Ocean Explorer)",
+        "startDate": "TO_BE_FILLED",
+        "endDate": "TO_BE_FILLED"
+      },
+      "session3": {
+        "name": "TO_BE_FILLED (e.g., Creative Arts)",
+        "startDate": "TO_BE_FILLED",
+        "endDate": "TO_BE_FILLED"
+      }
+    },
+    "duration": "1 week per session (5 days)",
+    "ageGroups": {
+      "group1": {
+        "name": "Little Explorers",
+        "ages": "2–4 years",
+        "ratio": "1 teacher : 4 children"
+      },
+      "group2": {
+        "name": "Adventurers",
+        "ages": "5–8 years",
+        "ratio": "1 teacher : 6 children"
+      }
+    },
+    "languages": "English (with Indonesian integration)",
+    "maxPerSession": "TO_BE_FILLED",
+    "minimumToRun": "TO_BE_FILLED"
+  },
+  "price": {
+    "perSession": "Contact Us",
+    "earlyBird": "Ask about early bird pricing",
+    "earlyBirdDeadline": "Limited spots available",
+    "siblingDiscount": "10% discount for siblings",
+    "includes": [
+      "Lunch and snacks",
+      "All materials and activities",
+      "Certificate of completion"
+    ],
+    "earlyDropOff": "Available upon request",
+    "latePickUp": "Available upon request"
+  },
+  "weeklyThemes": {
+    "theme1": {
+      "name": "TO_BE_FILLED",
+      "description": "TO_BE_FILLED",
+      "activities": [
+        "TO_BE_FILLED",
+        "TO_BE_FILLED",
+        "TO_BE_FILLED"
+      ],
+      "excursion": "TO_BE_FILLED (if applicable)"
+    },
+    "theme2": {
+      "name": "TO_BE_FILLED",
+      "description": "TO_BE_FILLED",
+      "activities": [
+        "TO_BE_FILLED",
+        "TO_BE_FILLED",
+        "TO_BE_FILLED"
+      ],
+      "excursion": "TO_BE_FILLED (if applicable)"
+    }
+  },
+  "activities": {
+    "montessori": [
+      "Practical life exercises",
+      "Sensorial materials exploration",
+      "Language and literacy activities",
+      "Mathematical concepts through hands-on play",
+      "Cultural studies and geography"
+    ],
+    "creative": [
+      "Painting and drawing",
+      "Crafts with natural materials",
+      "Music and movement",
+      "Drama and role-play",
+      "Storytelling and puppetry"
+    ],
+    "outdoor": [
+      "Nature walks and exploration",
+      "Organic gardening",
+      "Yoga and movement games",
+      "Water play (seasonal)",
+      "Scavenger hunts"
+    ],
+    "cultural": [
+      "Balinese dance basics",
+      "Gamelan music introduction",
+      "Traditional craft making (offerings, weaving)",
+      "Balinese cooking (simple recipes)",
+      "Hindu prayer and offerings demonstration"
+    ]
+  },
+  "testimonial": {
+    "quote": "TO_BE_FILLED",
+    "author": "TO_BE_FILLED",
+    "role": "Parent"
+  },
+  "testimonials": [
+    {
+      "quote": "TO_BE_FILLED",
+      "author": "TO_BE_FILLED",
+      "childName": "TO_BE_FILLED"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the teacher-to-child ratio?",
+      "answer": "TO_BE_FILLED"
+    },
+    {
+      "question": "Is lunch provided?",
+      "answer": "TO_BE_FILLED"
+    },
+    {
+      "question": "Can I register for only part of the camp?",
+      "answer": "TO_BE_FILLED"
+    },
+    {
+      "question": "What if my child has food allergies?",
+      "answer": "TO_BE_FILLED"
+    },
+    {
+      "question": "What should my child wear?",
+      "answer": "Comfortable, play-friendly clothing that can get dirty. Closed-toe shoes are required for outdoor activities."
+    },
+    {
+      "question": "Is there a refund policy if we need to cancel?",
+      "answer": "TO_BE_FILLED"
+    }
+  ]
+}

@@ -49,9 +49,9 @@
     "miss-yuni"
   ],
   "gallery": [
-    "/images/casa_daily_activity_1.png",
-    "/images/casa_daily_activity_2.png",
-    "/images/casa_daily_activity_3.png"
+    "/images/programs/casa/casa-activity-1.jpg",
+    "/images/programs/casa/casa-activity-2.jpg",
+    "/images/programs/casa/casa-activity-3.jpg"
   ],
   "routine": [
     { "time": "08:30", "title": "Welcoming & Morning Circle", "description": "Community greeting, calendar, songs, and daily overview" },

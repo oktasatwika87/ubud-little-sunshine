@@ -34,13 +34,10 @@ export function PolaroidGallery({ images = defaultImages, title = "Classroom Mom
               <div className="overflow-hidden rounded-sm">
                 <img
                   src={image.src}
-                  alt={image.caption}
+                  alt=""
                   className="w-full h-48 md:h-56 object-cover"
                 />
               </div>
-              <p className="absolute bottom-4 left-4 right-4 text-center text-sm text-gray-600 font-medium italic">
-                {image.caption}
-              </p>
             </div>
 
             <div className={`absolute -top-3 ${index % 2 === 0 ? 'left-1/2 -translate-x-1/2' : 'right-4'} w-12 h-4 bg-yellow-100/80 opacity-60 rotate-3 shadow-sm`} />

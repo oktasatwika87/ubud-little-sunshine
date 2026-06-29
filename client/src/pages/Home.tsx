@@ -8,7 +8,7 @@ import { siteData } from "@/data";
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles, Heart, Star, Sun, Quote, TreePine } from "lucide-react";
 import heroImage from "@assets/generated_images/abstract_warm_golden_bokeh_background_with_happy_sunlight_feel.png";
-import circleTimeImage from "@assets/generated_images/group_of_diverse_children_sitting_in_circle.png";
+import circleTimeImage from "/images/home/welcome-image.jpg";
 import gardenImage from "@assets/generated_images/preschool_garden_with_natural_playground.png";
 
 // Backgrounds
@@ -409,11 +409,12 @@ export default function Home() {
             <motion.div key={index} variants={itemVariants}>
               <Link href={item.href}>
                 <Card className="h-full border-2 border-transparent hover:border-primary/30 shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 bg-white/90 backdrop-blur-sm group overflow-hidden cursor-pointer">
-                  <CardContent className="p-6 flex items-start gap-4 relative z-10">
-                    <div className="w-10 h-10 rounded-full bg-primary/20 group-hover:bg-primary flex items-center justify-center text-secondary shrink-0 mt-0.5 transition-colors">
+                  <CardContent className="p-6 relative z-10">
+                    <div className="w-10 h-10 rounded-full bg-primary/20 group-hover:bg-primary flex items-center justify-center text-secondary shrink-0 transition-colors mb-3">
                       <ArrowRight size={20} />
                     </div>
-                    <p className="font-bold text-lg text-secondary/80 group-hover:text-secondary">{item.label}</p>
+                    <p className="font-bold text-lg text-secondary/80 group-hover:text-secondary mb-2">{item.label}</p>
+                    <p className="text-sm text-muted-foreground group-hover:text-secondary/70 transition-colors">{item.description}</p>
                   </CardContent>
                   <div className="absolute bottom-0 right-0 w-24 h-24 bg-primary/10 rounded-full translate-x-8 translate-y-8 group-hover:scale-150 transition-transform duration-500" />
                 </Card>

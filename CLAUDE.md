@@ -23,3 +23,15 @@
 3. Claude tanya konfirmasi
 4. Setelah saya setuju, baru eksekusi
 5. Setelah selesai, jelaskan apa yang sudah dilakukan
+
+## Strict Rules
+- Only edit files that are directly related to the task
+- Make minimal changes only - do not refactor or improve other code
+- Do NOT install new dependencies unless explicitly asked
+- Do NOT modify unrelated files
+- After finishing, tell me exactly which files you changed and what you changed
+- If unsure about something, ask first before making changes
+
+## Branch Info
+- main = production branch
+- Always work on a feature branch, never directly on main

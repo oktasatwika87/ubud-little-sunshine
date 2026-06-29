@@ -33,6 +33,7 @@ export interface GeneralData {
 
 export interface HomeItem {
   label: string;
+  description: string;
   href: string;
 }
 

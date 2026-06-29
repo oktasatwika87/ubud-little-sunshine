@@ -410,7 +410,7 @@ export function Partnership() {
           </motion.div>
 
           <motion.div
-            className="flex flex-col sm:flex-row gap-4 justify-center mt-10"
+            className="flex flex-col sm:flex-row gap-6 justify-center mt-12"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -420,7 +420,7 @@ export function Partnership() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.98 }}
-                className="bg-[#2D6E6E] text-white hover:bg-[#2D6E6E]/90 rounded-full px-8 font-bold w-full sm:w-auto"
+                className="bg-[#2D6E6E] text-white hover:bg-[#2D6E6E]/90 rounded-full px-10 py-5 font-bold text-lg w-full sm:w-auto shadow-xl flex items-center justify-center gap-3"
               >
                 Explore Family Stories in Bali
               </motion.button>
@@ -429,7 +429,7 @@ export function Partnership() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.98 }}
-                className="bg-primary text-secondary hover:bg-primary/90 rounded-full px-8 font-bold w-full sm:w-auto"
+                className="bg-primary text-secondary hover:bg-primary/90 rounded-full px-10 py-5 font-bold text-lg w-full sm:w-auto shadow-xl flex items-center justify-center gap-3"
               >
                 Watch Relocation Stories on YouTube
               </motion.button>

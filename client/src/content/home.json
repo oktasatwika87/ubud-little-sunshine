@@ -8,16 +8,35 @@
       "title": "What You’ll Find on This Website",
       "items": [
         {
-          "label": "Who we are: philosophy, mission, vision, and values",
+          "label": "Who We Are",
+          "description": "Our philosophy, mission, vision, and values",
           "href": "/about"
         },
-        { "label": "Our Montessori approach", "href": "/montessori" },
-        { "label": "Programs (Nursery, Toddler, Casa)", "href": "/programs" },
-        { "label": "Enrollment steps", "href": "/programs" },
-        { "label": "Fees and payment terms", "href": "/programs" },
-        { "label": "Adaptation Period", "href": "/programs" },
-        { "label": "After Class Activities", "href": "/programs" },
-        { "label": "School Guidelines and Policies", "href": "/about" }
+        {
+          "label": "Our Montessori Approach",
+          "description": "How we apply Montessori in every classroom",
+          "href": "/montessori"
+        },
+        {
+          "label": "Our Programs",
+          "description": "Nursery, Toddler, and Casa dei Bambini",
+          "href": "/programs"
+        },
+        {
+          "label": "Admission & Enrollment",
+          "description": "Steps, fees, and how to join our community",
+          "href": "/programs"
+        },
+        {
+          "label": "School Fees",
+          "description": "Tuition, payment plans, and sibling discounts",
+          "href": "/programs"
+        },
+        {
+          "label": "School Guidelines",
+          "description": "Policies, health, and community standards",
+          "href": "/about"
+        }
       ]
     }
   }

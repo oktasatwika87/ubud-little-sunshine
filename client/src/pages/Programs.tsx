@@ -8,6 +8,7 @@ import { ArrowRight, Clock, DollarSign, Baby, Palette, CheckCircle, AlertCircle 
 import nurseryImage from "@assets/generated_images/toddler_washing_hands_montessori_practical_life.png";
 import toddlerImage from "@assets/generated_images/group_of_diverse_children_sitting_in_circle.png";
 import casaImage from "@assets/generated_images/close_up_of_wooden_montessori_math_materials.png";
+import placeholderImage from "@assets/generated_images/soft_geometric_shapes_in_brand_colors.png";
 import { EnrollmentTimeline } from "@/components/EnrollmentTimeline";
 import { ScrollAnimation } from "@/components/ScrollAnimation";
 import schoolFeeData from "@/content/school-fee.json";
@@ -20,7 +21,9 @@ export default function Programs() {
   const images = {
     nursery: nurseryImage,
     toddler: toddlerImage,
-    casa: casaImage
+    casa: casaImage,
+    'first-aid': placeholderImage,
+    'summer-camp': placeholderImage
   };
 
   // Map program IDs to school fee data
@@ -31,7 +34,14 @@ export default function Programs() {
   };
 
   // Program-specific accent colors and icons
-  const programAccents = {
+  const programAccents: Record<string, {
+    gradient: string;
+    border: string;
+    badge: string;
+    icon: string;
+    theme: string;
+    barGradient: string;
+  }> = {
     nursery: {
       gradient: "from-amber-100 to-orange-50",
       border: "border-amber-200",
@@ -55,7 +65,36 @@ export default function Programs() {
       icon: "🌳",
       theme: "Learning & Growing",
       barGradient: "from-blue-400 via-indigo-400 to-blue-400"
+    },
+    'first-aid': {
+      gradient: "from-red-100 to-pink-50",
+      border: "border-red-200",
+      badge: "bg-red-100 text-red-700",
+      icon: "🏥",
+      theme: "Essential Skills",
+      barGradient: "from-red-400 via-pink-400 to-red-400"
+    },
+    'summer-camp': {
+      gradient: "from-amber-100 to-yellow-50",
+      border: "border-amber-200",
+      badge: "bg-amber-100 text-amber-700",
+      icon: "☀️",
+      theme: "Fun & Adventure",
+      barGradient: "from-amber-400 via-yellow-400 to-amber-400"
     }
+  };
+
+  // Check if it's a special program (not regular Montessori)
+  const isSpecialProgram = (id: string) => ['first-aid', 'summer-camp'].includes(id);
+
+  // Get accent or fallback
+  const getAccent = (id: string) => programAccents[id] || {
+    gradient: "from-gray-100 to-gray-50",
+    border: "border-gray-200",
+    badge: "bg-gray-100 text-gray-700",
+    icon: "📚",
+    theme: "Program",
+    barGradient: "from-gray-400 to-gray-500"
   };
 
   return (
@@ -83,12 +122,20 @@ export default function Programs() {
       >
         <div className="grid md:grid-cols-3 gap-8 relative z-10 mb-20">
           {siteData.programs.list.map((program, index) => {
-            const accent = programAccents[program.id as keyof typeof programAccents];
+            const accent = getAccent(program.id);
             const feeData = programFeeMap[program.id];
+            const isSpecial = isSpecialProgram(program.id);
+
             return (
               <ScrollAnimation key={program.id} animation="fade" className="relative">
                 {/* Decorative corner accent */}
-                <div className={`absolute -top-2 -right-2 w-16 h-16 bg-gradient-to-bl from-${program.id === 'nursery' ? 'amber' : program.id === 'toddler' ? 'green' : 'blue'}-200/30 to-transparent rounded-bl-full z-0`} />
+                <div className={`absolute -top-2 -right-2 w-16 h-16 bg-gradient-to-bl ${
+                  program.id === 'first-aid' ? 'from-red-200/30' :
+                  program.id === 'summer-camp' ? 'from-amber-200/30' :
+                  program.id === 'nursery' ? 'from-amber-200/30' :
+                  program.id === 'toddler' ? 'from-green-200/30' :
+                  'from-blue-200/30'
+                } to-transparent rounded-bl-full z-0`} />
 
                 <Card className="flex flex-col h-full transition-all duration-300 border-none shadow-lg overflow-hidden group bg-white hover:shadow-xl relative">
                   {/* Top decorative bar with gradient */}
@@ -132,40 +179,59 @@ export default function Programs() {
                     <CardTitle className="text-2xl mb-2 text-secondary pr-10">{program.name}</CardTitle>
                     <div className="flex items-center gap-2 text-sm text-muted-foreground font-medium">
                       <Clock size={16} className="text-primary" />
-                      <span>{feeData.schedule} {feeData.time}</span>
+                      <span>{program.schedule}</span>
                     </div>
                   </CardHeader>
 
                   <CardContent className="flex-grow space-y-4">
-                    {/* Tuition Section with Animation */}
-                    <div className={`pt-2 mb-2 p-4 rounded-xl bg-gradient-to-br ${accent.gradient} border ${accent.border}`}>
-                      <div className="flex items-center gap-2 mb-4">
-                        <DollarSign size={18} className="text-secondary" />
-                        <span className="font-bold text-secondary text-sm uppercase tracking-wider">Tuition & Fees</span>
+                    {/* Special Program Fee Display */}
+                    {isSpecial ? (
+                      <div className={`pt-2 mb-2 p-4 rounded-xl bg-gradient-to-br ${accent.gradient} border ${accent.border}`}>
+                        <div className="flex items-center gap-2 mb-4">
+                          <DollarSign size={18} className="text-secondary" />
+                          <span className="font-bold text-secondary text-sm uppercase tracking-wider">
+                            {program.id === 'first-aid' ? 'Workshop Fee' : 'Camp Fee'}
+                          </span>
+                        </div>
+                        <div className="text-center py-2">
+                          <span className="text-2xl font-bold text-primary">
+                            {(program as any).price?.amount || 'Coming Soon'}
+                          </span>
+                        </div>
+                        <p className="text-xs text-muted-foreground text-center">
+                          {(program as any).price?.includes || 'Contact us for details'}
+                        </p>
                       </div>
+                    ) : (
+                      <div className={`pt-2 mb-2 p-4 rounded-xl bg-gradient-to-br ${accent.gradient} border ${accent.border}`}>
+                        <div className="flex items-center gap-2 mb-4">
+                          <DollarSign size={18} className="text-secondary" />
+                          <span className="font-bold text-secondary text-sm uppercase tracking-wider">Tuition & Fees</span>
+                        </div>
 
-                      {/* Fee items */}
-                      <div className="space-y-3">
-                        {[
-                          { label: "Enrollment", value: schoolFeeData.enrollmentFee.amount, highlight: false },
-                          { label: "Capital Levy", value: schoolFeeData.capitalLevy.amount, highlight: false },
-                          { label: "Monthly", value: feeData.monthlyFee, highlight: true }
-                        ].map((fee) => (
-                          <div
-                            key={fee.label}
-                            className={`flex justify-between items-center p-2 rounded-lg ${fee.highlight ? 'bg-white/60' : 'hover:bg-white/40'} transition-colors`}
-                          >
-                            <span className={`text-sm ${fee.highlight ? 'text-secondary font-medium' : 'text-muted-foreground'}`}>
-                              {fee.label}
-                              {fee.highlight && <span className="text-xs text-primary ml-1">(Best Value)</span>}
-                            </span>
-                            <span className={`font-bold ${fee.highlight ? 'text-primary text-base' : 'text-secondary'}`}>
-                              IDR {fee.value}
-                            </span>
-                          </div>
-                        ))}
+                        {/* Fee items */}
+                        <div className="space-y-3">
+                          {[
+                            { label: "Enrollment", value: schoolFeeData.enrollmentFee.amount, highlight: false },
+                            { label: "Capital Levy", value: schoolFeeData.capitalLevy.amount, highlight: false },
+                            { label: "Monthly", value: feeData?.monthlyFee || '-', highlight: true }
+                          ].map((fee) => (
+                            <div
+                              key={fee.label}
+                              className={`flex justify-between items-center p-2 rounded-lg ${fee.highlight ? 'bg-white/60' : 'hover:bg-white/40'} transition-colors`}
+                            >
+                              <span className={`text-sm ${fee.highlight ? 'text-secondary font-medium' : 'text-muted-foreground'}`}>
+                                {fee.label}
+                                {fee.highlight && <span className="text-xs text-primary ml-1">(Best Value)</span>}
+                              </span>
+                              <span className={`font-bold ${fee.highlight ? 'text-primary text-base' : 'text-secondary'}`}>
+                                IDR {fee.value}
+                              </span>
+                            </div>
+                          ))}
+                        </div>
                       </div>
-                    </div>
+                    )}
 
                     {/* Purpose with fade effect */}
                     <div className="relative">
@@ -178,7 +244,9 @@ export default function Programs() {
                     {/* Read More Button */}
                     <div className="pt-2">
                       <Link href={`/programs/${program.id}`} className={`inline-flex items-center gap-1.5 text-sm font-bold transition-colors ${
-                        program.id === 'nursery'
+                        isSpecial
+                          ? 'text-primary hover:text-primary/80'
+                          : program.id === 'nursery'
                           ? 'text-amber-600 hover:text-amber-700'
                           : program.id === 'toddler'
                           ? 'text-green-600 hover:text-green-700'
@@ -196,14 +264,26 @@ export default function Programs() {
                       {[1, 2, 3].map((i) => (
                         <div
                           key={i}
-                          className={`w-1.5 h-1.5 rounded-full bg-${program.id === 'nursery' ? 'amber' : program.id === 'toddler' ? 'green' : 'blue'}-400`}
+                          className={`w-1.5 h-1.5 rounded-full ${
+                            isSpecial
+                              ? 'bg-primary'
+                              : program.id === 'nursery'
+                              ? 'bg-amber-400'
+                              : program.id === 'toddler'
+                              ? 'bg-green-400'
+                              : 'bg-blue-400'
+                          }`}
                         />
                       ))}
                     </div>
 
                     <Link href={`/programs/${program.id}`} className="w-full">
                       <Button className={`w-full flex items-center justify-center gap-2 py-3 px-6 rounded-xl font-bold text-base shadow-md transition-all duration-300 ${
-                        program.id === 'nursery'
+                        program.id === 'first-aid'
+                          ? 'bg-gradient-to-r from-red-400 to-pink-500 hover:shadow-lg hover:shadow-red-200 text-white'
+                          : program.id === 'summer-camp'
+                          ? 'bg-gradient-to-r from-amber-400 to-yellow-500 hover:shadow-lg hover:shadow-amber-200 text-secondary'
+                          : program.id === 'nursery'
                           ? 'bg-gradient-to-r from-amber-400 to-orange-400 hover:shadow-lg hover:shadow-amber-200 text-secondary'
                           : program.id === 'toddler'
                           ? 'bg-gradient-to-r from-green-400 to-emerald-500 hover:shadow-lg hover:shadow-green-200 text-white'

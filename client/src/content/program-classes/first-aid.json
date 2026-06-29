@@ -1,0 +1,118 @@
+{
+  "outcomes": [
+    {
+      "title": "Emergency Response Skills",
+      "content": "Learn how to assess and respond to common childhood emergencies including choking, burns, cuts, and allergic reactions."
+    },
+    {
+      "title": "CPR & AED Training",
+      "content": "Age-appropriate cardiopulmonary resuscitation (CPR) techniques for infants and children, including hands-on practice with training manikins."
+    },
+    {
+      "title": "First Aid Techniques",
+      "content": "Practical skills in bandaging, wound care, splinting, and when to seek professional medical help."
+    },
+    {
+      "title": "Child Safety Awareness",
+      "content": "Identify potential hazards in home and school environments, and learn preventive measures to keep children safe."
+    },
+    {
+      "title": "Confidence in Emergencies",
+      "content": "Build confidence to act quickly and calmly during medical emergencies, reducing panic and improving outcomes."
+    }
+  ],
+  "details": {
+    "toileting": "This is an adult-focused workshop. Participants will have regular breaks.",
+    "bring": [
+      "Notebook and pen",
+      "Comfortable clothing for hands-on practice",
+      "Water bottle",
+      "Snacks (if needed)"
+    ]
+  },
+  "routine": [
+    { "time": "08:30", "title": "Registration & Welcome", "description": "Check-in and introduction to the workshop" },
+    { "time": "09:00", "title": "Module 1: Assessing Emergencies", "description": "Learn the DRSABC action plan and how to assess a scene safely" },
+    { "time": "10:00", "title": "Module 2: CPR Demonstration", "description": "Watch live demonstration of infant and child CPR techniques" },
+    { "time": "10:30", "title": "Hands-On Practice", "description": "Practice CPR techniques on training manikins" },
+    { "time": "11:30", "title": "Module 3: First Aid Basics", "description": "Wound care, bandaging, and treating common injuries" },
+    { "time": "12:30", "title": "Lunch Break", "description": "Provided lunch and networking opportunity" },
+    { "time": "13:30", "title": "Module 4: Choking & Breathing Emergencies", "description": "Learn to help choking infants and children" },
+    { "time": "14:30", "title": "Module 5: Medical Conditions", "description": "Allergic reactions, asthma, fever management, and febrile seizures" },
+    { "time": "15:30", "title": "Q&A and Certificate Ceremony", "description": "Questions, review, and certificate distribution" }
+  ],
+  "name": "Pediatric First Aid Workshop",
+  "fees": {
+    "monthly": "N/A",
+    "termly": "N/A",
+    "semester": "N/A",
+    "annually": "N/A",
+    "enrollment": "N/A",
+    "capitalLevy": "N/A"
+  },
+  "order": 10,
+  "teachers": [
+    "TO_BE_ADDED"
+  ],
+  "gallery": [
+    "/images/first_aid_workshop_1.png",
+    "/images/first_aid_workshop_2.png",
+    "/images/first_aid_workshop_3.png"
+  ],
+  "environment": [
+    "Fully equipped first aid training room",
+    "Training manikins (infant, child, adult sizes)",
+    "First aid supplies and bandages for practice",
+    "Comfortable seating with breakout areas",
+    "Refreshments area"
+  ],
+  "schedule": "Sat-Sun, 09:00–16:00",
+  "id": "first-aid",
+  "development": [
+    "Emergency assessment and decision-making",
+    "CPR techniques for different age groups",
+    "Choking response procedures",
+    "Wound treatment and bandaging",
+    "Managing medical emergencies",
+    "When and how to call for help",
+    "Documentation and follow-up care"
+  ],
+  "purpose": "Our Pediatric First Aid Workshop equips parents, caregivers, and educators with essential life-saving skills tailored specifically to children's health emergencies. This comprehensive two-day workshop covers everything from basic first aid to CPR, giving you the confidence to handle medical situations with calm and competence.",
+  "age": "Parents, Caregivers & Educators (Adults)",
+  "price": {
+    "amount": "Contact Us",
+    "currency": "IDR",
+    "includes": "Training materials, certificate, lunch, and refreshments",
+    "earlyBird": "Contact for early bird pricing",
+    "earlyBirdDeadline": "Limited spots available"
+  },
+  "workshopDetails": {
+    "duration": "2 days (full-day workshop)",
+    "certification": "Certificate of Completion (valid for 2 years)",
+    "certificationBody": "TO_BE_FILLED (e.g., St. John Ambulance, Red Cross, etc.)",
+    "maxParticipants": "TO_BE_FILLED",
+    "language": "English",
+    "instructor": "TO_BE_FILLED",
+    "instructorCredentials": "TO_BE_FILLED"
+  },
+  "whatYouWillLearn": [
+    "Primary and secondary assessment of a sick or injured child",
+    "Cardiopulmonary resuscitation (CPR) for infants and children",
+    "Use of automated external defibrillator (AED)",
+    "Managing choking in conscious and unconscious victims",
+    "Treatment of wounds, bleeding, and shock",
+    "Burns, scalds, and electrical injury first aid",
+    "Head injuries and suspected fractures",
+    "Allergic reactions and anaphylaxis management",
+    "Asthma, breathing difficulties, and respiratory distress",
+    "Fever management and febrile seizures",
+    "Poisoning and toxic ingestion",
+    "Bites and stings",
+    "Eye and ear injuries"
+  ],
+  "testimonial": {
+    "quote": "TO_BE_FILLED",
+    "author": "TO_BE_FILLED",
+    "role": "TO_BE_FILLED"
+  }
+}

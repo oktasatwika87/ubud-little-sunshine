@@ -24,9 +24,20 @@ export default function ProgramDetail() {
 
   if (!program) return <NotFound />;
 
+  const isSpecialProgram = ['first-aid', 'summer-camp'].includes(program.id);
+
   const themeColor =
     program.id === 'nursery' ? 'text-secondary border-accent/20 bg-accent/10' :
-    program.id === 'toddler' ? 'text-secondary border-primary/20 bg-primary/10' : 'text-secondary border-secondary/20 bg-secondary/10';
+    program.id === 'toddler' ? 'text-secondary border-primary/20 bg-primary/10' :
+    program.id === 'casa' ? 'text-secondary border-secondary/20 bg-secondary/10' :
+    program.id === 'first-aid' ? 'text-red-600 border-red-200 bg-red-50' :
+    program.id === 'summer-camp' ? 'text-amber-600 border-amber-200 bg-amber-50' :
+    'text-secondary border-primary/20 bg-primary/10';
+
+  const themeIcon =
+    program.id === 'first-aid' ? '🏥' :
+    program.id === 'summer-camp' ? '☀️' :
+    null;
 
   const getInitials = (name: string) => {
     return name
@@ -56,14 +67,14 @@ export default function ProgramDetail() {
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 relative z-10">
           <div>
             <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-sm font-bold mb-4 ${themeColor}`}>
-              <User size={16} />
-              {program.age}
+              {themeIcon && <span className="text-lg">{themeIcon}</span>}
+              {isSpecialProgram ? (program.id === 'first-aid' ? 'Workshop' : 'Holiday Program') : <><User size={16} />{program.age}</>}
             </div>
             <h1 className="text-4xl md:text-5xl font-bold mb-4 text-secondary">{program.name}</h1>
             <div className="flex flex-wrap gap-4 text-muted-foreground font-medium">
               <div className="flex items-center gap-2">
                 <Calendar size={18} />
-                <span>Monday - Friday</span>
+                <span>{isSpecialProgram ? (program.id === 'first-aid' ? 'Weekend Workshop' : 'Holiday Camp') : 'Monday - Friday'}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Clock size={18} />
@@ -183,7 +194,11 @@ export default function ProgramDetail() {
           {/* Sidebar */}
           <div className="space-y-8">
             <Card className="bg-white border-none shadow-lg sticky top-24 overflow-hidden">
-              <div className="h-2 bg-primary w-full" />
+              <div className={`h-2 w-full ${
+                program.id === 'first-aid' ? 'bg-gradient-to-r from-red-400 to-pink-500' :
+                program.id === 'summer-camp' ? 'bg-gradient-to-r from-amber-400 to-yellow-500' :
+                'bg-primary'
+              }`} />
               <CardHeader>
                 <CardTitle className="flex items-center gap-2 text-secondary">
                   <Info size={20} />
@@ -191,34 +206,63 @@ export default function ProgramDetail() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-6">
-                <div>
-                  <h4 className="font-bold mb-4 text-sm uppercase tracking-wider text-muted-foreground flex items-center gap-2">
-                    <DollarSign size={16} /> Tuition & Fees
-                  </h4>
-                  <div className="space-y-3 bg-secondary/5 p-4 rounded-xl border border-secondary/10">
-                    <div className="grid gap-2 pb-3 border-b border-secondary/10">
-                      <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Enrollment Fee</span>
-                        <span className="font-bold text-secondary">IDR {schoolFeeData.enrollmentFee.amount}</span>
+                {/* Special Program Fee Display */}
+                {isSpecialProgram ? (
+                  <div>
+                    <h4 className="font-bold mb-4 text-sm uppercase tracking-wider text-muted-foreground flex items-center gap-2">
+                      <DollarSign size={16} /> {program.id === 'first-aid' ? 'Workshop' : 'Camp'} Fee
+                    </h4>
+                    <div className={`space-y-3 p-4 rounded-xl border ${program.id === 'first-aid' ? 'bg-red-50 border-red-100' : 'bg-amber-50 border-amber-100'}`}>
+                      <div className="text-center py-2">
+                        <span className="text-2xl font-bold text-primary">
+                          {(program as any).price?.amount || 'Coming Soon'}
+                        </span>
                       </div>
-                      <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Capital Levy</span>
-                        <span className="font-bold text-secondary">IDR {schoolFeeData.capitalLevy.amount}</span>
-                      </div>
+                      <p className="text-sm text-muted-foreground text-center">
+                        {(program as any).price?.includes || 'Contact us for details'}
+                      </p>
+                      {(program as any).price?.earlyBird && (
+                        <div className={`p-2 rounded-lg ${program.id === 'first-aid' ? 'bg-red-100' : 'bg-amber-100'}`}>
+                          <p className={`text-sm font-bold ${program.id === 'first-aid' ? 'text-red-700' : 'text-amber-700'}`}>
+                            🎉 Early Bird: IDR {(program as any).price.earlyBird}
+                          </p>
+                          <p className={`text-xs ${program.id === 'first-aid' ? 'text-red-600' : 'text-amber-600'}`}>
+                            Until {(program as any).price.earlyBirdDeadline}
+                          </p>
+                        </div>
+                      )}
                     </div>
-
-                    <div className="grid gap-2 pt-1">
-                      <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Monthly</span>
-                        <span className="font-bold text-secondary">IDR {feeData.monthlyFee}</span>
+                  </div>
+                ) : (
+                  <div>
+                    <h4 className="font-bold mb-4 text-sm uppercase tracking-wider text-muted-foreground flex items-center gap-2">
+                      <DollarSign size={16} /> Tuition & Fees
+                    </h4>
+                    <div className="space-y-3 bg-secondary/5 p-4 rounded-xl border border-secondary/10">
+                      <div className="grid gap-2 pb-3 border-b border-secondary/10">
+                        <div className="flex justify-between items-center text-sm">
+                          <span className="text-muted-foreground">Enrollment Fee</span>
+                          <span className="font-bold text-secondary">IDR {schoolFeeData.enrollmentFee.amount}</span>
+                        </div>
+                        <div className="flex justify-between items-center text-sm">
+                          <span className="text-muted-foreground">Capital Levy</span>
+                          <span className="font-bold text-secondary">IDR {schoolFeeData.capitalLevy.amount}</span>
+                        </div>
                       </div>
-                      <div className="flex justify-between items-center text-sm">
-                        <span className="text-muted-foreground">Yearly</span>
-                        <span className="font-bold text-secondary">IDR {feeData.yearlyFee}</span>
+
+                      <div className="grid gap-2 pt-1">
+                        <div className="flex justify-between items-center text-sm">
+                          <span className="text-muted-foreground">Monthly</span>
+                          <span className="font-bold text-secondary">IDR {feeData.monthlyFee}</span>
+                        </div>
+                        <div className="flex justify-between items-center text-sm">
+                          <span className="text-muted-foreground">Yearly</span>
+                          <span className="font-bold text-secondary">IDR {feeData.yearlyFee}</span>
+                        </div>
                       </div>
                     </div>
                   </div>
-                </div>
+                )}
 
                 {program.details?.bring && (
                   <div>
@@ -243,17 +287,36 @@ export default function ProgramDetail() {
 
                 <div>
                   <h4 className="font-bold mb-3 text-sm uppercase tracking-wider text-muted-foreground flex items-center gap-2">
-                    <FileText size={16} /> Class Details
+                    <FileText size={16} /> {isSpecialProgram ? (program.id === 'first-aid' ? 'Workshop Info' : 'Camp Info') : 'Class Details'}
                   </h4>
-                  <a
-                    href={program.id === 'nursery' ? "/documents/Nursery Class.pdf" : program.id === 'toddler' ? "/documents/Toddler Class (1).pdf" : "/documents/Casa de bambini (1) (1).pdf"}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 w-full py-3 px-4 bg-secondary text-white rounded-xl font-bold hover:bg-secondary/90 transition-colors shadow-sm"
-                  >
-                    <span>📄</span>
-                    <span>Download {program.name} PDF</span>
-                  </a>
+                  {isSpecialProgram ? (
+                    <div className="space-y-3">
+                      <a
+                        href="#register"
+                        className={`flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl font-bold transition-colors shadow-sm ${
+                          program.id === 'first-aid'
+                            ? 'bg-gradient-to-r from-red-400 to-pink-500 hover:opacity-90 text-white'
+                            : 'bg-gradient-to-r from-amber-400 to-yellow-500 hover:opacity-90 text-secondary'
+                        }`}
+                      >
+                        <span>📝</span>
+                        <span>{program.id === 'first-aid' ? 'Register for Workshop' : 'Register for Camp'}</span>
+                      </a>
+                      <p className="text-xs text-center text-muted-foreground">
+                        {program.id === 'first-aid' ? 'Limited spots available' : 'Early bird pricing available'}
+                      </p>
+                    </div>
+                  ) : (
+                    <a
+                      href={program.id === 'nursery' ? "/documents/Nursery Class.pdf" : program.id === 'toddler' ? "/documents/Toddler Class (1).pdf" : "/documents/Casa de bambini (1) (1).pdf"}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-2 w-full py-3 px-4 bg-secondary text-white rounded-xl font-bold hover:bg-secondary/90 transition-colors shadow-sm"
+                    >
+                      <span>📄</span>
+                      <span>Download {program.name} PDF</span>
+                    </a>
+                  )}
                 </div>
 
                 {program.teachers && (
